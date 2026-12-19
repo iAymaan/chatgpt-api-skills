@@ -23,6 +23,15 @@ An independent open-source collection of 14 Agent Skills for **Codex**, eligible
 
 See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to use them without a Skills tab.
 
+## GitHub skills reference | مرجع المهارات
+
+**[1,606 entries across 11 upstream GitHub repositories and this project](./CATALOG.md)**. Includes **14 project skills**, **4 reviewed and licensed mirrors**, and **1,588 upstream links**.
+
+- [Searchable Arabic/English catalog](./skill-catalog.html): download the HTML and open it in your browser.
+- [JSON index](./skills-index.json) · [Rebuild toolkit](./Skill-Catalog-Toolkit.zip)
+
+Reference links are not bundled, installed, or tested. Mirrors preserve original license notices and are not enabled in the main plugin. A public GitHub repository does not by itself grant rights to republish its contents.
+
 ## Install the Codex plugin
 
 Download and extract the full source ZIP, then open a terminal in the extracted **chatgpt-api-skills** folder:
