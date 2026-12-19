@@ -1,9 +1,9 @@
 # Agent Skills Catalog | فهرس المهارات
 
-**1,606 entries** across 11 upstream GitHub repositories and this project:
-**14 project skills**, **4 licensed mirror entries**, **1,588 upstream links**.
+**2,190 entries** across 32 upstream GitHub repositories and this project:
+**14 project skills**, **5 licensed mirror entries**, **2,171 upstream links**.
 
-[Download the searchable HTML file](./skill-catalog.html) · [Machine-readable JSON](./skills-index.json)
+[Download the searchable HTML file](./skill-catalog.html) · [Machine-readable JSON](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md)
 
 Arabic/English view, and filters by topic, status, and provider. For the interactive view, open the downloaded HTML in a browser.
 القائمة تجمع روابط مهارات GitHub. الإدراج ليس تثبيتًا ولا ضمانًا للتوافق مع ChatGPT. ملفات النسخ المرخصة منفصلة عن حزمة التثبيت.
@@ -29,7 +29,7 @@ GitHub sources were indexed from pinned trees; identical SKILL.md blobs are grou
 - [openai-offline-evals](./openai-offline-evals.zip) · AI & data · Project ZIP
 - [openai-usage-audit](./openai-usage-audit.zip) · AI & data · Project ZIP
 
-## anthropics/skills (19)
+## anthropics/skills (20)
 
 [Upstream repository](https://github.com/anthropics/skills) · [Pinned revision](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0)
 
@@ -48,6 +48,7 @@ GitHub sources were indexed from pinned trees; identical SKILL.md blobs are grou
 - [pptx](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/SKILL.md) · Documents & content
 - [skill-creator](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md) · Development & other
 - [slack-gif-creator](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator/SKILL.md) · Productivity
+- [template](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/template/SKILL.md) · Development & other
 - [theme-factory](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory/SKILL.md) · Development & other
 - [web-artifacts-builder](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder/SKILL.md) · Web & design
 - [webapp-testing](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/SKILL.md) · Web & design
@@ -1675,3 +1676,691 @@ GitHub sources were indexed from pinned trees; identical SKILL.md blobs are grou
 - [vercel-optimize](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/vercel-optimize/SKILL.md) · Development & other
 - [web-design-guidelines](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) · Web & design
 - [writing-guidelines](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/writing-guidelines/SKILL.md) · Documents & content
+
+## angular/skills (2)
+
+[Upstream repository](https://github.com/angular/skills) · [Pinned revision](https://github.com/angular/skills/tree/f78f1bb33185bb5a76035ce1b45be626d90188fb)
+
+- [angular-developer](https://github.com/angular/skills/blob/f78f1bb33185bb5a76035ce1b45be626d90188fb/angular-developer/SKILL.md) · Development & other
+- [angular-new-app](https://github.com/angular/skills/blob/f78f1bb33185bb5a76035ce1b45be626d90188fb/angular-new-app/SKILL.md) · Development & other
+
+## apollographql/skills (15)
+
+[Upstream repository](https://github.com/apollographql/skills) · [Pinned revision](https://github.com/apollographql/skills/tree/7bb6475737811c4e20d6cee177d582b091ad44e0)
+
+- [apollo-client](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-client/SKILL.md) · Development & other
+- [apollo-connectors](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-connectors/SKILL.md) · Development & other
+- [apollo-federation](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-federation/SKILL.md) · Development & other
+- [apollo-ios](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-ios/SKILL.md) · Development & other
+- [apollo-kotlin](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-kotlin/SKILL.md) · Development & other
+- [apollo-mcp-server](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-mcp-server/SKILL.md) · Development & other
+- [apollo-router](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-router/SKILL.md) · Development & other
+- [apollo-router-plugin-creator](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-router-plugin-creator/SKILL.md) · Development & other
+- [apollo-server](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/apollo-server/SKILL.md) · Development & other
+- [graphos-factory](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/graphos-factory/SKILL.md) · Development & other
+- [graphql-operations](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/graphql-operations/SKILL.md) · Development & other
+- [graphql-schema](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/graphql-schema/SKILL.md) · Development & other
+- [rover](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/rover/SKILL.md) · Development & other
+- [rust-best-practices](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/rust-best-practices/SKILL.md) · Development & other
+- [skill-creator](https://github.com/apollographql/skills/blob/7bb6475737811c4e20d6cee177d582b091ad44e0/skills/skill-creator/SKILL.md) · Development & other
+
+## aws/agent-toolkit-for-aws (173)
+
+[Upstream repository](https://github.com/aws/agent-toolkit-for-aws) · [Pinned revision](https://github.com/aws/agent-toolkit-for-aws/tree/2811a318fb6df2d47f7c39f0126e1937d3ed64ec)
+
+- [agent-advisor](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/agent-advisor/SKILL.md) · Development & other
+- [agents-build](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-build/SKILL.md) · Development & other
+- [agents-connect](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-connect/SKILL.md) · Development & other
+- [agents-debug](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-debug/SKILL.md) · Testing & quality
+- [agents-deploy](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-deploy/SKILL.md) · Cloud & operations
+- [agents-get-started](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-get-started/SKILL.md) · Development & other
+- [agents-harden](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-harden/SKILL.md) · Development & other
+- [agents-optimize](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-optimize/SKILL.md) · Development & other
+- [agents-pay](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-agents/skills/agents-pay/SKILL.md) · Development & other
+- [amazon-aurora-mysql](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-aurora-mysql/SKILL.md) · AI & data
+- [amazon-aurora-postgresql](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-aurora-postgresql/SKILL.md) · AI & data
+- [amazon-bedrock](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/amazon-bedrock/SKILL.md) · Development & other
+- [amazon-braket](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/quantum-computing-skills/amazon-braket/SKILL.md) · Development & other
+- [amazon-documentdb](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-documentdb/SKILL.md) · AI & data
+- [amazon-dynamodb](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-dynamodb/SKILL.md) · AI & data
+- [amazon-ec2-image-builder](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/ec2-skills/amazon-ec2-image-builder/SKILL.md) · Development & other
+- [amazon-elasticache](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-elasticache/SKILL.md) · AI & data
+- [amazon-eventbridge-event-bus](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/amazon-eventbridge-event-bus/SKILL.md) · Development & other
+- [amazon-keyspaces](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-keyspaces/SKILL.md) · AI & data
+- [amazon-neptune](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/amazon-neptune/SKILL.md) · AI & data
+- [amazon-opensearch-memory](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/analytics-skills/amazon-opensearch-memory/SKILL.md) · Development & other
+- [amazon-opensearch-service](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/amazon-opensearch-service/SKILL.md) · AI & data
+- [amazon-ses](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/customer-communications-skills/amazon-ses/SKILL.md) · Development & other
+- [amazon-workspaces-agent-access](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/end-user-computing-skills/amazon-workspaces-agent-access/SKILL.md) · Development & other
+- [arc-region-switch](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/arc-region-switch/SKILL.md) · Development & other
+- [architect-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/architect-for-startups/SKILL.md) · Development & other
+- [aurora-dsql](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/aurora-dsql/SKILL.md) · AI & data
+- [authoring-mwaa-workflow](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/authoring-mwaa-workflow/SKILL.md) · AI & data
+- [aws-ai-ml](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-ai-ml/SKILL.md) · AI & data
+- [aws-amplify](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-amplify/SKILL.md) · Development & other
+- [aws-app-monetization](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-app-monetization/SKILL.md) · Development & other
+- [aws-auth](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-auth/SKILL.md) · Development & other
+- [aws-billing-and-cost-management](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-billing-and-cost-management/SKILL.md) · Development & other
+- [aws-cdk](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-cdk/SKILL.md) · Development & other
+- [aws-cdk-blocks](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-cdk-blocks/SKILL.md) · Development & other
+- [aws-cleanrooms](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/analytics-skills/aws-cleanrooms/SKILL.md) · Development & other
+- [aws-cloudformation](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-cloudformation/SKILL.md) · Cloud & operations
+- [aws-compute](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-compute/SKILL.md) · Development & other
+- [aws-containers](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-containers/SKILL.md) · Development & other
+- [aws-context](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-context/skills/aws-context/SKILL.md) · Development & other
+- [aws-database](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-database/SKILL.md) · AI & data
+- [aws-deployment](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-deployment/SKILL.md) · Cloud & operations
+- [aws-emulator](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-emulator/SKILL.md) · Development & other
+- [aws-iam](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-iam/SKILL.md) · Development & other
+- [aws-investigation](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-investigation/SKILL.md) · Development & other
+- [aws-lambda-durable-functions](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/aws-lambda-durable-functions/SKILL.md) · Development & other
+- [aws-lambda-managed-instances](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/aws-lambda-managed-instances/SKILL.md) · Development & other
+- [aws-lambda-microvms](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/aws-lambda-microvms/SKILL.md) · Development & other
+- [aws-lambda-web-functions](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/aws-lambda-web-functions/SKILL.md) · Web & design
+- [aws-marketplace-agentic-commerce](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/aws-marketplace-skills/aws-marketplace-agentic-commerce/SKILL.md) · Development & other
+- [aws-marketplace-metering](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/aws-marketplace-skills/aws-marketplace-metering/SKILL.md) · Development & other
+- [aws-media-services](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/media-services-skills/aws-media-services/SKILL.md) · Development & other
+- [aws-messaging-and-streaming](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-messaging-and-streaming/SKILL.md) · Development & other
+- [aws-network-monitoring](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/aws-network-monitoring/SKILL.md) · Cloud & operations
+- [aws-networking](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-networking/SKILL.md) · Development & other
+- [aws-observability](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-observability/SKILL.md) · Cloud & operations
+- [aws-resilience-lifecycle](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/aws-resilience-lifecycle/SKILL.md) · Development & other
+- [aws-sdk-js-v3-usage](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-sdk-js-v3-usage/SKILL.md) · Development & other
+- [aws-sdk-python-usage](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-sdk-python-usage/SKILL.md) · Development & other
+- [aws-sdk-swift-usage](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-sdk-swift-usage/SKILL.md) · Development & other
+- [aws-secrets-manager](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-secrets-manager/SKILL.md) · Development & other
+- [aws-security](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-security/SKILL.md) · Development & other
+- [aws-serverless](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-serverless/SKILL.md) · Development & other
+- [aws-sms-voice](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/customer-communications-skills/aws-sms-voice/SKILL.md) · Development & other
+- [aws-social-messaging](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/customer-communications-skills/aws-social-messaging/SKILL.md) · Development & other
+- [aws-step-functions](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/aws-step-functions/SKILL.md) · Development & other
+- [aws-storage](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-storage/SKILL.md) · AI & data
+- [aws-systems-manager](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/aws-systems-manager/SKILL.md) · Development & other
+- [aws-transform](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/migration-and-modernization-skills/aws-transform/SKILL.md) · Development & other
+- [aws-user-notifications](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/aws-user-notifications/SKILL.md) · Development & other
+- [aws-well-architected-review](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/aws-well-architected-review/SKILL.md) · Testing & quality
+- [azure-to-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/azure-to-aws/SKILL.md) · Cloud & operations
+- [bedrock-migration-assessment](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/bedrock-migration-assessment/SKILL.md) · Development & other
+- [bedrock-model-access-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/bedrock-model-access-for-startups/SKILL.md) · AI & data
+- [claude-apps-to-bedrock](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/claude-apps-to-bedrock/SKILL.md) · Development & other
+- [cloudfront](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/cloudfront/SKILL.md) · Documents & content
+- [configuring-vpc-endpoints-for-private-aws-service-access](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/configuring-vpc-endpoints-for-private-aws-service-access/SKILL.md) · Documents & content
+- [connecting-lambda-to-api-gateway](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/connecting-lambda-to-api-gateway/SKILL.md) · Development & other
+- [connecting-lambda-to-dynamodb](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/connecting-lambda-to-dynamodb/SKILL.md) · Development & other
+- [connecting-to-data-source](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/connecting-to-data-source/SKILL.md) · AI & data
+- [connecting-vpcs-with-peering](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/connecting-vpcs-with-peering/SKILL.md) · Documents & content
+- [contextual-offers-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/contextual-offers-for-startups/SKILL.md) · Development & other
+- [cost-regression-check](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/cost-regression-check/SKILL.md) · Development & other
+- [creating-amazon-aurora-db-cluster-with-instances](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/creating-amazon-aurora-db-cluster-with-instances/SKILL.md) · AI & data
+- [creating-api-gateway-stage](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/creating-api-gateway-stage/SKILL.md) · Development & other
+- [creating-data-lake-table](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/creating-data-lake-table/SKILL.md) · AI & data
+- [creating-production-vpc-multi-az](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/creating-production-vpc-multi-az/SKILL.md) · Documents & content
+- [creating-secrets-using-best-practices](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/security-and-identity-skills/creating-secrets-using-best-practices/SKILL.md) · Development & other
+- [debugging-lambda-timeouts](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/debugging-lambda-timeouts/SKILL.md) · Testing & quality
+- [debugging-mwaa-workflow](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/debugging-mwaa-workflow/SKILL.md) · AI & data
+- [deploying-containers-to-amazon-lightsail](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/web-and-mobile-development/deploying-containers-to-amazon-lightsail/SKILL.md) · Web & design
+- [deploying-custom-domain-rest-api](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/deploying-custom-domain-rest-api/SKILL.md) · Cloud & operations
+- [developing-applications-on-managed-service-for-apache-flink](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/developing-applications-on-managed-service-for-apache-flink/SKILL.md) · AI & data
+- [directconnect](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/directconnect/SKILL.md) · Documents & content
+- [distributed-kv-caching](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/distributed-kv-caching/SKILL.md) · AI & data
+- [dms-schema-conversion](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/migration-and-modernization-skills/dms-schema-conversion/SKILL.md) · Development & other
+- [enabling-lambda-vpc-internet-access](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/enabling-lambda-vpc-internet-access/SKILL.md) · Documents & content
+- [estimating-aws-workload-costs](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/aws-billing-and-cost-management-skills/estimating-aws-workload-costs/SKILL.md) · Development & other
+- [exploring-data-catalog](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/exploring-data-catalog/SKILL.md) · AI & data
+- [exporting-rds-to-s3](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/exporting-rds-to-s3/SKILL.md) · AI & data
+- [finding-aws-customer-stories](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/business-research-skills/finding-aws-customer-stories/SKILL.md) · Development & other
+- [finding-data-lake-assets](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/finding-data-lake-assets/SKILL.md) · AI & data
+- [fixing-continuum-issues](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-continuum/skills/fixing-continuum-issues/SKILL.md) · Development & other
+- [gcp-to-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/gcp-to-aws/SKILL.md) · Development & other
+- [heroku-to-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/heroku-to-aws/SKILL.md) · Development & other
+- [ingesting-into-data-lake](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/ingesting-into-data-lake/SKILL.md) · AI & data
+- [knowledge-base-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/knowledge-base-for-startups/SKILL.md) · Development & other
+- [launch-with-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/launch-with-aws/SKILL.md) · Development & other
+- [launching-ec2-instance-with-best-practices](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/ec2-skills/launching-ec2-instance-with-best-practices/SKILL.md) · Development & other
+- [llm-to-bedrock](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/llm-to-bedrock/SKILL.md) · Development & other
+- [managing-amazon-kinesis-data-streams](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/analytics-skills/managing-amazon-kinesis-data-streams/SKILL.md) · AI & data
+- [managing-amazon-msk](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/managing-amazon-msk/SKILL.md) · AI & data
+- [managing-data-asset-access](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/managing-data-asset-access/SKILL.md) · AI & data
+- [managing-data-catalog](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/managing-data-catalog/SKILL.md) · AI & data
+- [managing-glue-jobs](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/managing-glue-jobs/SKILL.md) · AI & data
+- [migrate-to-amazon-mq-rabbitmq](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/analytics-skills/migrate-to-amazon-mq-rabbitmq/SKILL.md) · Development & other
+- [migrate-to-msk](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/migrate-to-msk/SKILL.md) · AI & data
+- [migrating-evaluators-to-agentcore](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/migrating-evaluators-to-agentcore/SKILL.md) · Development & other
+- [migrating-hive-tables-to-s3-tables](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/analytics-skills/migrating-hive-tables-to-s3-tables/SKILL.md) · Development & other
+- [migrating-to-amazon-redshift](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/analytics-skills/migrating-to-amazon-redshift/SKILL.md) · Development & other
+- [monetize-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/monetize-for-startups/SKILL.md) · Development & other
+- [ocr-document-processing-skill](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/ocr-document-processing-skill/SKILL.md) · Documents & content
+- [odb-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/odb-aws/SKILL.md) · AI & data
+- [operate-on-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/operate-on-aws/SKILL.md) · Development & other
+- [prefill-aws-activate-credits-application](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/prefill-aws-activate-credits-application/SKILL.md) · Development & other
+- [processing-s3-uploads-with-step-functions](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/serverless-skills/processing-s3-uploads-with-step-functions/SKILL.md) · Development & other
+- [prompt-library-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/prompt-library-for-startups/SKILL.md) · Development & other
+- [querying-aws-athena](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/system-table-skills/querying-aws-athena/SKILL.md) · Development & other
+- [querying-aws-catalog](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/system-table-skills/querying-aws-catalog/SKILL.md) · Development & other
+- [querying-aws-cloudwatch](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/system-table-skills/querying-aws-cloudwatch/SKILL.md) · Cloud & operations
+- [querying-aws-redshift](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/system-table-skills/querying-aws-redshift/SKILL.md) · Development & other
+- [querying-aws-s3](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/system-table-skills/querying-aws-s3/SKILL.md) · Development & other
+- [querying-aws-sagemaker-catalog](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/system-table-skills/querying-aws-sagemaker-catalog/SKILL.md) · Development & other
+- [querying-aws-sagemaker-unified-studio-system-tables](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/querying-aws-sagemaker-unified-studio-system-tables/SKILL.md) · AI & data
+- [querying-data-lake](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/querying-data-lake/SKILL.md) · AI & data
+- [rds-db2](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/rds-db2/SKILL.md) · AI & data
+- [rds-oracle](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/rds-oracle/SKILL.md) · AI & data
+- [rds-oss](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/rds-oss/SKILL.md) · AI & data
+- [rds-sqlserver](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/rds-sqlserver/SKILL.md) · AI & data
+- [recovery-controller-setup](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/recovery-controller-setup/SKILL.md) · Development & other
+- [redshift-guide](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/redshift-guide/SKILL.md) · AI & data
+- [render-to-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/render-to-aws/SKILL.md) · Development & other
+- [reporting-continuum-security](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-continuum/skills/reporting-continuum-security/SKILL.md) · Development & other
+- [resilience-hub-failure-mode-assessment](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/resilience-hub-failure-mode-assessment/SKILL.md) · Development & other
+- [resilience-hub-getting-started](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/resilience-hub-getting-started/SKILL.md) · Development & other
+- [resilience-hub-multi-account](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/resilience-hub-multi-account/SKILL.md) · Development & other
+- [resilience-program-design](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/resilience-skills/resilience-program-design/SKILL.md) · Web & design
+- [route53](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/route53/SKILL.md) · Documents & content
+- [securing-s3-buckets](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/storage-skills/securing-s3-buckets/SKILL.md) · AI & data
+- [self-hosted-llm-batch-inference](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/self-hosted-llm-batch-inference/SKILL.md) · Development & other
+- [setting-up-cloudtrail-multi-region](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/setting-up-cloudtrail-multi-region/SKILL.md) · Cloud & operations
+- [setting-up-cloudwatch-alarm-notifications](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/setting-up-cloudwatch-alarm-notifications/SKILL.md) · Cloud & operations
+- [setting-up-cloudwatch-observability](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/setting-up-cloudwatch-observability/SKILL.md) · Cloud & operations
+- [setting-up-continuum](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-continuum/skills/setting-up-continuum/SKILL.md) · Development & other
+- [setting-up-ec2-instance-profiles](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/ec2-skills/setting-up-ec2-instance-profiles/SKILL.md) · Testing & quality
+- [setting-up-workspaces-applications](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/end-user-computing-skills/setting-up-workspaces-applications/SKILL.md) · Development & other
+- [shieldadvanced](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/shieldadvanced/SKILL.md) · Documents & content
+- [signing-in-to-aws](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-core/skills/signing-in-to-aws/SKILL.md) · Development & other
+- [sitetositevpn](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/sitetositevpn/SKILL.md) · Documents & content
+- [start-building-for-startups](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/start-building-for-startups/SKILL.md) · Development & other
+- [storing-and-querying-vectors](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/storing-and-querying-vectors/SKILL.md) · AI & data
+- [testing-mwaa-workflow](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/testing-mwaa-workflow/SKILL.md) · AI & data
+- [tf-best-practices](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-startup-advisor/skills/tf-best-practices/SKILL.md) · Development & other
+- [timestream-influxdb](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/database-skills/timestream-influxdb/SKILL.md) · AI & data
+- [transitgateway](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/transitgateway/SKILL.md) · Documents & content
+- [troubleshoot-spark-job](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/troubleshoot-spark-job/SKILL.md) · AI & data
+- [troubleshooting-application-failures](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/operations-skills/troubleshooting-application-failures/SKILL.md) · Development & other
+- [troubleshooting-aws-device-farm-runs](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/web-and-mobile-development/troubleshooting-aws-device-farm-runs/SKILL.md) · Web & design
+- [troubleshooting-efs](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/storage-skills/troubleshooting-efs/SKILL.md) · AI & data
+- [troubleshooting-s3-files](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/storage-skills/troubleshooting-s3-files/SKILL.md) · AI & data
+- [upgrading-mwaa-environments](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/plugins/aws-data-analytics/skills/upgrading-mwaa-environments/SKILL.md) · AI & data
+- [waf](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/networking-and-content-delivery-skills/waf/SKILL.md) · Documents & content
+- [writing-agentcore-policy](https://github.com/aws/agent-toolkit-for-aws/blob/2811a318fb6df2d47f7c39f0126e1937d3ed64ec/skills/specialized-skills/writing-agentcore-policy/SKILL.md) · Documents & content
+
+## callstackincubator/agent-skills (10)
+
+[Upstream repository](https://github.com/callstackincubator/agent-skills) · [Pinned revision](https://github.com/callstackincubator/agent-skills/tree/59e9d17446a248b21d86f078fcd0bd2d36db1ca4)
+
+- [assess-react-native-migration](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/assess-react-native-migration/SKILL.md) · Web & design
+- [create-react-native-library](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/create-react-native-library/SKILL.md) · Web & design
+- [github-actions](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/github-actions/SKILL.md) · Development & other
+- [react-native-best-practices](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-native-best-practices/SKILL.md) · Web & design
+- [react-native-brownfield-migration](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-native-brownfield-migration/SKILL.md) · Web & design
+- [react-native-tv-best-practices](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-native-tv-best-practices/SKILL.md) · Web & design
+- [react-navigation](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/react-navigation/SKILL.md) · Web & design
+- [upgrading-react-native](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/upgrading-react-native/SKILL.md) · Web & design
+- [validate-skills](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/.claude/skills/validate-skills/SKILL.md) · Development & other
+- [writing-user-docs](https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/writing-user-docs/SKILL.md) · Documents & content
+
+## expo/skills (25)
+
+[Upstream repository](https://github.com/expo/skills) · [Pinned revision](https://github.com/expo/skills/tree/759923e0f388dbdab41d014a47fbf87a74bf6621)
+
+- [eas-app-stores](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-app-stores/SKILL.md) · Development & other
+- [eas-hosting](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-hosting/SKILL.md) · Development & other
+- [eas-observe](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-observe/SKILL.md) · Cloud & operations
+- [eas-simulator](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-simulator/SKILL.md) · Development & other
+- [eas-update](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-update/SKILL.md) · Development & other
+- [eas-update-insights](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-update-insights/SKILL.md) · Development & other
+- [eas-workflows](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/eas-workflows/SKILL.md) · Productivity
+- [expo-animation](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-animation/SKILL.md) · Development & other
+- [expo-app-clip](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-app-clip/SKILL.md) · Development & other
+- [expo-brownfield](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-brownfield/SKILL.md) · Development & other
+- [expo-data-fetching](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-data-fetching/SKILL.md) · AI & data
+- [expo-design-system](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-design-system/SKILL.md) · Web & design
+- [expo-dev-client](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-dev-client/SKILL.md) · Development & other
+- [expo-dom](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-dom/SKILL.md) · Development & other
+- [expo-examples](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-examples/SKILL.md) · Development & other
+- [expo-mascot](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo-experiments/skills/expo-mascot/SKILL.md) · Development & other
+- [expo-migrate-module](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo-experiments/skills/expo-migrate-module/SKILL.md) · Development & other
+- [expo-module](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-module/SKILL.md) · Development & other
+- [expo-native-ui](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-native-ui/SKILL.md) · Development & other
+- [expo-overview](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-overview/SKILL.md) · Development & other
+- [expo-project-structure](./expo-project-structure-reference-759923e.zip) · Development & other · Licensed reference ZIP · [Original](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-project-structure/SKILL.md)
+- [expo-router](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-router/SKILL.md) · Development & other
+- [expo-ui](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-ui/SKILL.md) · Development & other
+- [expo-upgrade](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-upgrade/SKILL.md) · Development & other
+- [expo-web-to-native](https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/plugins/expo/skills/expo-web-to-native/SKILL.md) · Web & design
+
+## google/skills (235)
+
+[Upstream repository](https://github.com/google/skills) · [Pinned revision](https://github.com/google/skills/tree/4f45609398939b38c39045e4c1d0a184b99838ac)
+
+- [agent-platform-access-audit](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-access-audit/SKILL.md) · Testing & quality
+- [agent-platform-agent-registry](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-agent-registry/SKILL.md) · Cloud & operations
+- [agent-platform-alert-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-alert-configuration/SKILL.md) · Cloud & operations
+- [agent-platform-architecture](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-architecture/SKILL.md) · Cloud & operations
+- [agent-platform-autorater-customization](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-autorater-customization/SKILL.md) · Cloud & operations
+- [agent-platform-deploy](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-deploy/SKILL.md) · Cloud & operations
+- [agent-platform-endpoint-management](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-endpoint-management/SKILL.md) · Cloud & operations
+- [agent-platform-eval-flywheel](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-eval-flywheel/SKILL.md) · Cloud & operations
+- [agent-platform-inference](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-inference/SKILL.md) · Cloud & operations
+- [agent-platform-migrate-from-ai-studio](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md) · AI & data
+- [agent-platform-model-registry](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-model-registry/SKILL.md) · AI & data
+- [agent-platform-prompt-management](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-prompt-management/SKILL.md) · Cloud & operations
+- [agent-platform-rag-engine-management](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-rag-engine-management/SKILL.md) · AI & data
+- [agent-platform-skill-registry](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-skill-registry/SKILL.md) · Cloud & operations
+- [agent-platform-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-troubleshooting/SKILL.md) · Cloud & operations
+- [agent-platform-tuning](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-tuning/SKILL.md) · Cloud & operations
+- [agent-platform-tuning-management](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/agent-platform-tuning-management/SKILL.md) · Cloud & operations
+- [alloydb-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/alloydb-basics/SKILL.md) · Cloud & operations
+- [api-gateway-backend-security-and-rate-limiting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/api-gateway-backend-security-and-rate-limiting/SKILL.md) · Cloud & operations
+- [api-gateway-mcp-server](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/api-gateway-mcp-server/SKILL.md) · Cloud & operations
+- [api-gateway-openapi-spec-authoring](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/api-gateway-openapi-spec-authoring/SKILL.md) · Cloud & operations
+- [api-gateway-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/api-gateway-troubleshooting/SKILL.md) · Cloud & operations
+- [apigee-agent-gateway-governance](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/apigee-agent-gateway-governance/SKILL.md) · Cloud & operations
+- [application-design-center-design-deploy](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/application-design-center-design-deploy/SKILL.md) · Web & design
+- [application-integration-authoring](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/application-integration-authoring/SKILL.md) · Cloud & operations
+- [application-integration-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/application-integration-basics/SKILL.md) · Cloud & operations
+- [application-integration-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/application-integration-troubleshooting/SKILL.md) · Cloud & operations
+- [artifact-registry-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/artifact-registry-troubleshooting/SKILL.md) · Cloud & operations
+- [assured-workloads-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/assured-workloads-basics/SKILL.md) · Cloud & operations
+- [assuredworkloads-environment-assessor](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/assuredworkloads-environment-assessor/SKILL.md) · Cloud & operations
+- [assuredworkloads-frameworks-author](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/assuredworkloads-frameworks-author/SKILL.md) · Cloud & operations
+- [assuredworkloads-frameworks-navigator](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/assuredworkloads-frameworks-navigator/SKILL.md) · Cloud & operations
+- [assuredworkloads-violation-assessor](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/assuredworkloads-violation-assessor/SKILL.md) · Cloud & operations
+- [assuredworkloads-violation-remediation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/assuredworkloads-violation-remediation/SKILL.md) · Cloud & operations
+- [bigquery-ai-ml](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-ai-ml/SKILL.md) · AI & data
+- [bigquery-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-basics/SKILL.md) · Cloud & operations
+- [bigquery-migration-data-exporter](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-migration-data-exporter/SKILL.md) · AI & data
+- [bigquery-migration-data-loader](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-migration-data-loader/SKILL.md) · AI & data
+- [bigquery-migration-metadata-extractor](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-migration-metadata-extractor/SKILL.md) · AI & data
+- [bigquery-migration-sql-translator](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-migration-sql-translator/SKILL.md) · AI & data
+- [bigquery-migration-validator](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-migration-validator/SKILL.md) · Cloud & operations
+- [bigquery-observability](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-observability/SKILL.md) · Cloud & operations
+- [bigquery-optimization](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-optimization/SKILL.md) · Cloud & operations
+- [bigquery-search](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-search/SKILL.md) · Cloud & operations
+- [bigquery-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-troubleshooting/SKILL.md) · Cloud & operations
+- [bigquery-udfs](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigquery-udfs/SKILL.md) · Cloud & operations
+- [bigtable-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/bigtable-basics/SKILL.md) · Cloud & operations
+- [cloud-armor-crs-rule-upgrader](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-armor-crs-rule-upgrader/SKILL.md) · Cloud & operations
+- [cloud-build-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-build-basics/SKILL.md) · Cloud & operations
+- [cloud-databases-onboarding](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-databases-onboarding/SKILL.md) · AI & data
+- [cloud-logging-configuration-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-logging-configuration-basics/SKILL.md) · Cloud & operations
+- [cloud-logging-cross-project-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-logging-cross-project-configuration/SKILL.md) · Cloud & operations
+- [cloud-logging-finops](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-logging-finops/SKILL.md) · Cloud & operations
+- [cloud-logging-query-generation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-logging-query-generation/SKILL.md) · Cloud & operations
+- [cloud-monitoring-alert-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-alert-configuration/SKILL.md) · Cloud & operations
+- [cloud-monitoring-chart-generation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-chart-generation/SKILL.md) · Cloud & operations
+- [cloud-monitoring-list-time-series-request](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-list-time-series-request/SKILL.md) · Cloud & operations
+- [cloud-monitoring-metric-anomaly](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-metric-anomaly/SKILL.md) · Cloud & operations
+- [cloud-monitoring-metric-selection](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-metric-selection/SKILL.md) · Cloud & operations
+- [cloud-monitoring-notification-channels-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-notification-channels-configuration/SKILL.md) · Cloud & operations
+- [cloud-monitoring-promql-query](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-monitoring-promql-query/SKILL.md) · Cloud & operations
+- [cloud-network-insights](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-network-insights/SKILL.md) · Cloud & operations
+- [cloud-operator](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-operator/SKILL.md) · Cloud & operations
+- [cloud-operator-admin-setup](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-operator-admin-setup/SKILL.md) · Cloud & operations
+- [cloud-operator-setup](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-operator-setup/SKILL.md) · Cloud & operations
+- [cloud-operator-share-context](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-operator-share-context/SKILL.md) · Cloud & operations
+- [cloud-run-alert-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-run-alert-configuration/SKILL.md) · Cloud & operations
+- [cloud-run-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-run-basics/SKILL.md) · Cloud & operations
+- [cloud-sql-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-sql-basics/SKILL.md) · AI & data
+- [cloud-trace-querying](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/cloud-trace-querying/SKILL.md) · Cloud & operations
+- [compute-future-reservations](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-future-reservations/SKILL.md) · Cloud & operations
+- [compute-host-events-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-host-events-troubleshooting/SKILL.md) · Cloud & operations
+- [compute-log-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-log-troubleshooting/SKILL.md) · Cloud & operations
+- [compute-mig-autoscaling-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-mig-autoscaling-troubleshooting/SKILL.md) · Cloud & operations
+- [compute-mig-healthcheck-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-mig-healthcheck-troubleshooting/SKILL.md) · Cloud & operations
+- [compute-on-demand-reservations](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-on-demand-reservations/SKILL.md) · Cloud & operations
+- [compute-resource-availability-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-resource-availability-troubleshooting/SKILL.md) · Cloud & operations
+- [compute-spot-capacity-advice](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-spot-capacity-advice/SKILL.md) · Cloud & operations
+- [compute-vm-creation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/compute-vm-creation/SKILL.md) · Cloud & operations
+- [data-manager-api-audience-ingestion](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/data-manager-api-audience-ingestion/SKILL.md) · AI & data
+- [data-manager-api-event-ingestion](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/data-manager-api-event-ingestion/SKILL.md) · AI & data
+- [data-manager-api-setup](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/data-manager-api-setup/SKILL.md) · AI & data
+- [data-manager-api-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/data-manager-api-troubleshooting/SKILL.md) · AI & data
+- [datalineage-bigquery-asset-impact-analysis](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/datalineage-bigquery-asset-impact-analysis/SKILL.md) · Cloud & operations
+- [datalineage-summary](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/datalineage-summary/SKILL.md) · Cloud & operations
+- [dbt-sf-to-bq-translator](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/dbt-sf-to-bq-translator/SKILL.md) · Cloud & operations
+- [detection-engineering-coverage-evaluation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/detection-engineering-coverage-evaluation/SKILL.md) · AI & data
+- [developer-device-platform-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developer-device-platform-basics/SKILL.md) · Cloud & operations
+- [developer-device-platform-device-run](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developer-device-platform-device-run/SKILL.md) · Cloud & operations
+- [developer-device-platform-device-streaming](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developer-device-platform-device-streaming/SKILL.md) · Cloud & operations
+- [developing-genkit-dart](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developing-genkit-dart/SKILL.md) · Cloud & operations
+- [developing-genkit-go](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developing-genkit-go/SKILL.md) · Cloud & operations
+- [developing-genkit-js](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developing-genkit-js/SKILL.md) · Cloud & operations
+- [developing-genkit-python](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/developing-genkit-python/SKILL.md) · Cloud & operations
+- [dpop-adoption](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/identity/dpop-adoption/SKILL.md) · Development & other
+- [earth-engine-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/earth-engine-basics/SKILL.md) · Cloud & operations
+- [finding-google-skills](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md) · Cloud & operations
+- [firebase-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/firebase-basics/SKILL.md) · Cloud & operations
+- [gcloud](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/plugins/cloud/google-cloud-developer/skills/gcloud/SKILL.md) · Cloud & operations
+- [gemini-agents-api](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gemini-agents-api/SKILL.md) · AI & data
+- [gemini-api](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gemini-api/SKILL.md) · AI & data
+- [gemini-interactions-api](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gemini-interactions-api/SKILL.md) · AI & data
+- [gemini-live-api](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gemini-live-api/SKILL.md) · AI & data
+- [gerrit-code-review](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/developers/gerrit-code-review/SKILL.md) · Testing & quality
+- [gke-ai-troubleshooting-handle-disruption-gpu-tpu](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-handle-disruption-gpu-tpu/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-jobset-interruption](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-jobset-interruption/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-node-unresponsive-timeout](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-node-unresponsive-timeout/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-dynamic-slices-monitoring](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-metrics-monitoring](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-metrics-monitoring/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-mxla-hang](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-mxla-hang/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-partition-overlap](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-partition-overlap/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-performance-degradation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-performance-degradation/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-reservation-stockout](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-reservation-stockout/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-slice-mig-stuck-updating](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-slice-mig-stuck-updating/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-vbar-oom](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-vbar-oom/SKILL.md) · AI & data
+- [gke-ai-troubleshooting-tpu-vm-repair-stuck](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-ai-troubleshooting-tpu-vm-repair-stuck/SKILL.md) · AI & data
+- [gke-alert-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-alert-configuration/SKILL.md) · Cloud & operations
+- [gke-app-onboarding](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-app-onboarding/SKILL.md) · Cloud & operations
+- [gke-backup-dr](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-backup-dr/SKILL.md) · Cloud & operations
+- [gke-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-basics/SKILL.md) · Cloud & operations
+- [gke-batch-hpc](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-batch-hpc/SKILL.md) · Cloud & operations
+- [gke-capacity-triage](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-capacity-triage/SKILL.md) · Cloud & operations
+- [gke-cluster-autoscaler](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-cluster-autoscaler/SKILL.md) · Cloud & operations
+- [gke-cluster-creation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-cluster-creation/SKILL.md) · Cloud & operations
+- [gke-compute-classes](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-compute-classes/SKILL.md) · Cloud & operations
+- [gke-cost-analysis](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-cost-analysis/SKILL.md) · Cloud & operations
+- [gke-cost-optimization](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-cost-optimization/SKILL.md) · Cloud & operations
+- [gke-custom-golden-image-discovery](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-custom-golden-image-discovery/SKILL.md) · Cloud & operations
+- [gke-golden-path](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-golden-path/SKILL.md) · Cloud & operations
+- [gke-inference](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-inference/SKILL.md) · Cloud & operations
+- [gke-kueue-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-kueue-troubleshooting/SKILL.md) · Cloud & operations
+- [gke-manifest-generation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-manifest-generation/SKILL.md) · Cloud & operations
+- [gke-multitenancy](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-multitenancy/SKILL.md) · Cloud & operations
+- [gke-networking](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-networking/SKILL.md) · Cloud & operations
+- [gke-node-notready](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-node-notready/SKILL.md) · Cloud & operations
+- [gke-observability](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-observability/SKILL.md) · Cloud & operations
+- [gke-platform-security](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-platform-security/SKILL.md) · Cloud & operations
+- [gke-productionize](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-productionize/SKILL.md) · Cloud & operations
+- [gke-reliability](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-reliability/SKILL.md) · Cloud & operations
+- [gke-service-networking](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-service-networking/SKILL.md) · Cloud & operations
+- [gke-statefulset-without-probes](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-statefulset-without-probes/SKILL.md) · Cloud & operations
+- [gke-storage](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-storage/SKILL.md) · AI & data
+- [gke-storage-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-storage-troubleshooting/SKILL.md) · AI & data
+- [gke-unprotected-statefulset](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-unprotected-statefulset/SKILL.md) · Cloud & operations
+- [gke-upgrades](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-upgrades/SKILL.md) · Cloud & operations
+- [gke-workload-identity](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-workload-identity/SKILL.md) · Cloud & operations
+- [gke-workload-scaling](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-workload-scaling/SKILL.md) · Cloud & operations
+- [gke-workload-scaling-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-workload-scaling-troubleshooting/SKILL.md) · Cloud & operations
+- [gke-workload-security](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-workload-security/SKILL.md) · Cloud & operations
+- [gke-workload-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/gke-workload-troubleshooting/SKILL.md) · Cloud & operations
+- [google-ads-api-account-diagnostics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-ads-api-account-diagnostics/SKILL.md) · Development & other
+- [google-ads-api-mcp-setup](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-ads-api-mcp-setup/SKILL.md) · Development & other
+- [google-ads-api-quickstart](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-ads-api-quickstart/SKILL.md) · Development & other
+- [google-ads-ios-app-promotion-developer](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-ads-ios-app-promotion-developer/SKILL.md) · Development & other
+- [google-agents-cli-onboarding](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-agents-cli-onboarding/SKILL.md) · Cloud & operations
+- [google-analytics-admin-api-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/analytics/google-analytics-admin-api-basics/SKILL.md) · Development & other
+- [google-analytics-data-api-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/analytics/google-analytics-data-api-basics/SKILL.md) · AI & data
+- [google-cicd-deploy](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cicd-deploy/SKILL.md) · Cloud & operations
+- [google-cicd-pipeline-design](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cicd-pipeline-design/SKILL.md) · Web & design
+- [google-cicd-release-orchestration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cicd-release-orchestration/SKILL.md) · Cloud & operations
+- [google-cicd-terraform](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cicd-terraform/SKILL.md) · Cloud & operations
+- [google-cloud-filestore-auditing](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-filestore-auditing/SKILL.md) · Testing & quality
+- [google-cloud-filestore-autoscale](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-filestore-autoscale/SKILL.md) · Cloud & operations
+- [google-cloud-filestore-log-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-filestore-log-troubleshooting/SKILL.md) · Cloud & operations
+- [google-cloud-filestore-nfs-browser](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-filestore-nfs-browser/SKILL.md) · Cloud & operations
+- [google-cloud-global-frontend-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-global-frontend-configuration/SKILL.md) · Web & design
+- [google-cloud-networking-observability](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-networking-observability/SKILL.md) · Cloud & operations
+- [google-cloud-recipe-auth](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-auth/SKILL.md) · Cloud & operations
+- [google-cloud-recipe-foundation-builder](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-recipe-foundation-builder/SKILL.md) · Cloud & operations
+- [google-cloud-recipe-onboarding](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/plugins/cloud/google-cloud-developer/skills/google-cloud-recipe-onboarding/SKILL.md) · Cloud & operations
+- [google-cloud-release-radar](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-release-radar/SKILL.md) · Cloud & operations
+- [google-cloud-scc-query](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-scc-query/SKILL.md) · Cloud & operations
+- [google-cloud-scc-remediation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-scc-remediation/SKILL.md) · Cloud & operations
+- [google-cloud-slo-alert-configuration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-slo-alert-configuration/SKILL.md) · Cloud & operations
+- [google-cloud-solution-agentic-ai-bidirectional-streaming](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-agentic-ai-bidirectional-streaming/SKILL.md) · AI & data
+- [google-cloud-solution-agentic-ai-borderless-data-lakehouse](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-agentic-ai-borderless-data-lakehouse/SKILL.md) · AI & data
+- [google-cloud-solution-agentic-ai-data-science-workflow](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow/SKILL.md) · AI & data
+- [google-cloud-solution-agentic-analytics-spark-knowledge-catalog](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-agentic-analytics-spark-knowledge-catalog/SKILL.md) · Cloud & operations
+- [google-cloud-solution-architecture](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-architecture/SKILL.md) · Cloud & operations
+- [google-cloud-solution-build-deploy-agents](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-build-deploy-agents/SKILL.md) · Cloud & operations
+- [google-cloud-solution-event-driven-decoupling](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-event-driven-decoupling/SKILL.md) · Cloud & operations
+- [google-cloud-solution-graph-ml](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-graph-ml/SKILL.md) · Cloud & operations
+- [google-cloud-solution-guided-gke-ai-migration](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-guided-gke-ai-migration/SKILL.md) · AI & data
+- [google-cloud-solution-hybrid-search-alloydb](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-hybrid-search-alloydb/SKILL.md) · Cloud & operations
+- [google-cloud-solution-multi-agent-security](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-multi-agent-security/SKILL.md) · Cloud & operations
+- [google-cloud-solution-n-tier-serverless-web-app](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-n-tier-serverless-web-app/SKILL.md) · Web & design
+- [google-cloud-solution-rag-enterprise-search-gke-sqldb](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-rag-enterprise-search-gke-sqldb/SKILL.md) · AI & data
+- [google-cloud-solution-telco-dtwin-readiness](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-solution-telco-dtwin-readiness/SKILL.md) · Cloud & operations
+- [google-cloud-storage-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-storage-basics/SKILL.md) · AI & data
+- [google-cloud-storage-bucket-architect](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-storage-bucket-architect/SKILL.md) · AI & data
+- [google-cloud-storage-diagnostic](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-storage-diagnostic/SKILL.md) · AI & data
+- [google-cloud-storage-fuse](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-storage-fuse/SKILL.md) · AI & data
+- [google-cloud-waf-cost-optimization](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-waf-cost-optimization/SKILL.md) · Cloud & operations
+- [google-cloud-waf-operational-excellence](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-waf-operational-excellence/SKILL.md) · Documents & content
+- [google-cloud-waf-performance-optimization](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-waf-performance-optimization/SKILL.md) · Cloud & operations
+- [google-cloud-waf-reliability](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-waf-reliability/SKILL.md) · Cloud & operations
+- [google-cloud-waf-security](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-waf-security/SKILL.md) · Cloud & operations
+- [google-cloud-waf-sustainability](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/google-cloud-waf-sustainability/SKILL.md) · Cloud & operations
+- [google-mobile-ads-android-migrate-to-next-gen](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-mobile-ads-android-migrate-to-next-gen/SKILL.md) · Development & other
+- [google-mobile-ads-banner](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-mobile-ads-banner/SKILL.md) · Development & other
+- [google-mobile-ads-get-started](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-mobile-ads-get-started/SKILL.md) · Development & other
+- [google-mobile-ads-interstitial](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-mobile-ads-interstitial/SKILL.md) · Development & other
+- [google-mobile-ads-rewarded](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-mobile-ads-rewarded/SKILL.md) · Development & other
+- [google-mobile-ads-validate](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-mobile-ads-validate/SKILL.md) · Development & other
+- [google-publisher-tag-migrate-to-setconfig](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md) · Development & other
+- [graph-flow-gnn](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/graph-flow-gnn/SKILL.md) · Cloud & operations
+- [iam-helper-for-code-aware-access](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/iam-helper-for-code-aware-access/SKILL.md) · Cloud & operations
+- [iam-helper-for-policy-management](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/iam-helper-for-policy-management/SKILL.md) · Cloud & operations
+- [iam-helper-for-policy-simulator](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/iam-helper-for-policy-simulator/SKILL.md) · Cloud & operations
+- [iam-helper-for-privileged-access-management](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/iam-helper-for-privileged-access-management/SKILL.md) · Cloud & operations
+- [iam-helper-for-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/iam-helper-for-troubleshooting/SKILL.md) · Cloud & operations
+- [iap-agent-platform-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/iap-agent-platform-troubleshooting/SKILL.md) · Cloud & operations
+- [ima-dai-sdk](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/ima-dai-sdk/SKILL.md) · AI & data
+- [ima-sdk-client-side](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/ads/ima-sdk-client-side/SKILL.md) · Development & other
+- [integration-connectors-network-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/integration-connectors-network-troubleshooting/SKILL.md) · Cloud & operations
+- [integration-connectors-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/integration-connectors-troubleshooting/SKILL.md) · Cloud & operations
+- [litert-google-tensor](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/platform-devices/litert-google-tensor/SKILL.md) · Development & other
+- [managed-airflow-dag-authoring](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/managed-airflow-dag-authoring/SKILL.md) · Cloud & operations
+- [managed-airflow-dag-troubleshooting](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/managed-airflow-dag-troubleshooting/SKILL.md) · Cloud & operations
+- [managed-airflow-migrations](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/managed-airflow-migrations/SKILL.md) · Cloud & operations
+- [managed-airflow-recommendations](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/managed-airflow-recommendations/SKILL.md) · Cloud & operations
+- [migrate-to-rust](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/developers/migrate-to-rust/SKILL.md) · Development & other
+- [mldiagnostics-byo-profile](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/mldiagnostics-byo-profile/SKILL.md) · Testing & quality
+- [mldiagnostics-infra-setup](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/mldiagnostics-infra-setup/SKILL.md) · Cloud & operations
+- [mldiagnostics-mlrun-discovery](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/mldiagnostics-mlrun-discovery/SKILL.md) · Cloud & operations
+- [mldiagnostics-profile-capture](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/mldiagnostics-profile-capture/SKILL.md) · Testing & quality
+- [pathways-workload](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/pathways-workload/SKILL.md) · Cloud & operations
+- [retrieving-developer-knowledge](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md) · Cloud & operations
+- [servicehealth-incident-correlation](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/servicehealth-incident-correlation/SKILL.md) · Cloud & operations
+- [sign-in-with-google-web](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/identity/sign-in-with-google-web/SKILL.md) · Web & design
+- [spanner-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/spanner-basics/SKILL.md) · Cloud & operations
+- [spanner-graph-query-tuning](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/spanner-graph-query-tuning/SKILL.md) · Cloud & operations
+- [spanner-graph-schema-best-practices](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/spanner-graph-schema-best-practices/SKILL.md) · Cloud & operations
+- [spanner-relational-to-graph](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/spanner-relational-to-graph/SKILL.md) · Cloud & operations
+- [workload-manager-basics](https://github.com/google/skills/blob/4f45609398939b38c39045e4c1d0a184b99838ac/skills/cloud/workload-manager-basics/SKILL.md) · Cloud & operations
+
+## honojs/skills (3)
+
+[Upstream repository](https://github.com/honojs/skills) · [Pinned revision](https://github.com/honojs/skills/tree/e54ce51f6effaeb574ebd2629e89e086e14a2db3)
+
+- [hono](https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono/SKILL.md) · Development & other
+- [hono-jsx](https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-jsx/SKILL.md) · Development & other
+- [hono-void](https://github.com/honojs/skills/blob/e54ce51f6effaeb574ebd2629e89e086e14a2db3/skills/hono-void/SKILL.md) · Development & other
+
+## mattpocock/skills (39)
+
+[Upstream repository](https://github.com/mattpocock/skills) · [Pinned revision](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb)
+
+- [ask-matt](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/ask-matt/SKILL.md) · Development & other
+- [claude-handoff](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/claude-handoff/SKILL.md) · Development & other
+- [code-review](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/code-review/SKILL.md) · Testing & quality
+- [codebase-design](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/codebase-design/SKILL.md) · Web & design
+- [diagnosing-bugs](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/diagnosing-bugs/SKILL.md) · Development & other
+- [domain-modeling](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/domain-modeling/SKILL.md) · AI & data
+- [ea](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/ea/SKILL.md) · Development & other
+- [git-guardrails-claude-code](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/misc/git-guardrails-claude-code/SKILL.md) · Development & other
+- [grill-me](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/grill-me/SKILL.md) · Development & other
+- [grill-with-docs](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/grill-with-docs/SKILL.md) · Documents & content
+- [grilling](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/grilling/SKILL.md) · Development & other
+- [handoff](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/handoff/SKILL.md) · Development & other
+- [implement](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/implement/SKILL.md) · Development & other
+- [implement-spec](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/implement-spec/SKILL.md) · Development & other
+- [improve-codebase-architecture](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/improve-codebase-architecture/SKILL.md) · Development & other
+- [loop-me](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/loop-me/SKILL.md) · Development & other
+- [migrate-to-shoehorn](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/misc/migrate-to-shoehorn/SKILL.md) · Development & other
+- [perfect-docs](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/perfect-docs/SKILL.md) · Documents & content
+- [pr](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/pr/SKILL.md) · Development & other
+- [prototype](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/prototype/SKILL.md) · Development & other
+- [research](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/research/SKILL.md) · Development & other
+- [retro](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/retro/SKILL.md) · Development & other
+- [scaffold-exercises](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/misc/scaffold-exercises/SKILL.md) · Development & other
+- [setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/setup-matt-pocock-skills/SKILL.md) · Development & other
+- [setup-ts-deep-modules](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/setup-ts-deep-modules/SKILL.md) · Development & other
+- [software-factory](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/software-factory/SKILL.md) · Development & other
+- [tdd](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/tdd/SKILL.md) · Development & other
+- [teach](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/teach/SKILL.md) · Development & other
+- [to-questionnaire](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/to-questionnaire/SKILL.md) · Development & other
+- [to-spec](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/to-spec/SKILL.md) · Development & other
+- [to-tickets](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/to-tickets/SKILL.md) · Development & other
+- [triage](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/triage/SKILL.md) · Development & other
+- [wait-what](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/wait-what/SKILL.md) · Development & other
+- [wayfinder](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/wayfinder/SKILL.md) · Development & other
+- [wizard](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/wizard/SKILL.md) · Development & other
+- [writing-beats](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/writing-beats/SKILL.md) · Documents & content
+- [writing-for-agents](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/writing-for-agents/SKILL.md) · Documents & content
+- [writing-fragments](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/writing-fragments/SKILL.md) · AI & data
+- [writing-shape](https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/writing-shape/SKILL.md) · Documents & content
+
+## microsoft/playwright-cli (2)
+
+[Upstream repository](https://github.com/microsoft/playwright-cli) · [Pinned revision](https://github.com/microsoft/playwright-cli/tree/d699ce8a1bab86b75e25caf3c465b821b1ca24a1)
+
+- [dev](https://github.com/microsoft/playwright-cli/blob/d699ce8a1bab86b75e25caf3c465b821b1ca24a1/.claude/skills/dev/SKILL.md) · Development & other
+- [playwright-cli](https://github.com/microsoft/playwright-cli/blob/d699ce8a1bab86b75e25caf3c465b821b1ca24a1/skills/playwright-cli/SKILL.md) · Testing & quality
+
+## mongodb/agent-skills (10)
+
+[Upstream repository](https://github.com/mongodb/agent-skills) · [Pinned revision](https://github.com/mongodb/agent-skills/tree/8ac2ad547e92e29c2c4e4ceb692088a214e14967)
+
+- [mongodb](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb/SKILL.md) · Development & other
+- [mongodb-atlas-stream-processing](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-atlas-stream-processing/SKILL.md) · Development & other
+- [mongodb-connection](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-connection/SKILL.md) · Development & other
+- [mongodb-mcp-setup](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb/skills/mongodb-mcp-setup/SKILL.md) · Development & other
+- [mongodb-natural-language-querying](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-natural-language-querying/SKILL.md) · Development & other
+- [mongodb-qe-size-estimation](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-qe-size-estimation/SKILL.md) · Development & other
+- [mongodb-query-optimizer](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-query-optimizer/SKILL.md) · Development & other
+- [mongodb-schema-design](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-schema-design/SKILL.md) · Web & design
+- [mongodb-search-and-ai](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/plugins/mongodb-atlas/skills/mongodb-search-and-ai/SKILL.md) · Development & other
+- [review-skill](https://github.com/mongodb/agent-skills/blob/8ac2ad547e92e29c2c4e4ceb692088a214e14967/tools/review-skill/SKILL.md) · Testing & quality
+
+## neondatabase/agent-skills (7)
+
+[Upstream repository](https://github.com/neondatabase/agent-skills) · [Pinned revision](https://github.com/neondatabase/agent-skills/tree/49da82f58bd3e9d5dd843129597d34393cb7a0c8)
+
+- [neon](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon/SKILL.md) · Development & other
+- [neon-ai-gateway](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon-ai-gateway/SKILL.md) · AI & data
+- [neon-auth](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon-auth/SKILL.md) · Development & other
+- [neon-functions](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon-functions/SKILL.md) · Development & other
+- [neon-object-storage](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon-object-storage/SKILL.md) · AI & data
+- [neon-postgres](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon-postgres/SKILL.md) · Development & other
+- [neon-realtime](https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/antigravity/skills/neon-realtime/SKILL.md) · Development & other
+
+## neondatabase/postgres-skills (1)
+
+[Upstream repository](https://github.com/neondatabase/postgres-skills) · [Pinned revision](https://github.com/neondatabase/postgres-skills/tree/63c9c429b5363ab9328bf881b37012fa6ca833b1)
+
+- [postgres-best-practices](https://github.com/neondatabase/postgres-skills/blob/63c9c429b5363ab9328bf881b37012fa6ca833b1/skills/postgres-best-practices/SKILL.md) · Development & other
+
+## prisma/skills (11)
+
+[Upstream repository](https://github.com/prisma/skills) · [Pinned revision](https://github.com/prisma/skills/tree/76973cd0a86111a590b20fa3a2f7549b2eba0988)
+
+- [prisma-cli](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-cli/SKILL.md) · Development & other
+- [prisma-client-api](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-client-api/SKILL.md) · Development & other
+- [prisma-compute](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-compute/SKILL.md) · Development & other
+- [prisma-database-setup](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-database-setup/SKILL.md) · AI & data
+- [prisma-driver-adapter-implementation](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-driver-adapter-implementation/SKILL.md) · Development & other
+- [prisma-mongodb-upgrade](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-mongodb-upgrade/SKILL.md) · Development & other
+- [prisma-orm-setup](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-orm-setup/SKILL.md) · Development & other
+- [prisma-postgres](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-postgres/SKILL.md) · Development & other
+- [prisma-postgres-setup](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-postgres-setup/SKILL.md) · Development & other
+- [prisma-postgres-upgrade](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-postgres-upgrade/SKILL.md) · Development & other
+- [prisma-upgrade-v7](https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-upgrade-v7/SKILL.md) · Development & other
+
+## railwayapp/railway-skills (1)
+
+[Upstream repository](https://github.com/railwayapp/railway-skills) · [Pinned revision](https://github.com/railwayapp/railway-skills/tree/a4064f24f16d856f74d4183abacb876533776c82)
+
+- [use-railway](https://github.com/railwayapp/railway-skills/blob/a4064f24f16d856f74d4183abacb876533776c82/plugins/railway/skills/use-railway/SKILL.md) · Development & other
+
+## remotion-dev/skills (14)
+
+[Upstream repository](https://github.com/remotion-dev/skills) · [Pinned revision](https://github.com/remotion-dev/skills/tree/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a)
+
+- [remotion-best-practices](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-best-practices/SKILL.md) · Development & other
+- [remotion-captions](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-captions/SKILL.md) · Development & other
+- [remotion-create](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-create/SKILL.md) · Development & other
+- [remotion-docs](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-docs/SKILL.md) · Documents & content
+- [remotion-elements](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-elements/SKILL.md) · Development & other
+- [remotion-interactivity](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-interactivity/SKILL.md) · Development & other
+- [remotion-license](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-license/SKILL.md) · Development & other
+- [remotion-maps](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-maps/SKILL.md) · Development & other
+- [remotion-markup](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-markup/SKILL.md) · Development & other
+- [remotion-multimedia](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-multimedia/SKILL.md) · Development & other
+- [remotion-render](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-render/SKILL.md) · Development & other
+- [remotion-saas](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-saas/SKILL.md) · Development & other
+- [remotion-studio](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-studio/SKILL.md) · Development & other
+- [remotion-upgrade](https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-upgrade/SKILL.md) · Development & other
+
+## shadcn-ui/ui (2)
+
+[Upstream repository](https://github.com/shadcn-ui/ui) · [Pinned revision](https://github.com/shadcn-ui/ui/tree/b37b8de86abf8da35698ac8a0249118959330ed6)
+
+- [migrate-radix-to-base](https://github.com/shadcn-ui/ui/blob/b37b8de86abf8da35698ac8a0249118959330ed6/skills/migrate-radix-to-base/SKILL.md) · Development & other
+- [shadcn](https://github.com/shadcn-ui/ui/blob/b37b8de86abf8da35698ac8a0249118959330ed6/skills/shadcn/SKILL.md) · Development & other
+
+## shopify/shopify-ai-toolkit (2)
+
+[Upstream repository](https://github.com/shopify/shopify-ai-toolkit) · [Pinned revision](https://github.com/shopify/shopify-ai-toolkit/tree/edc77e437888c56fb9960f862858792056c8d196)
+
+- [shopify](https://github.com/shopify/shopify-ai-toolkit/blob/edc77e437888c56fb9960f862858792056c8d196/skills/shopify/SKILL.md) · Development & other
+- [ucp](https://github.com/shopify/shopify-ai-toolkit/blob/edc77e437888c56fb9960f862858792056c8d196/skills/ucp/SKILL.md) · Development & other
+
+## stripe/ai (11)
+
+[Upstream repository](https://github.com/stripe/ai) · [Pinned revision](https://github.com/stripe/ai/tree/8d96446740143586ef7f4d88e65873669764ab8b)
+
+- [connect-recommend](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/connect-recommend/SKILL.md) · Development & other
+- [connect-required-verification-information](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/connect-required-verification-information/SKILL.md) · Development & other
+- [metronome](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/metronome/SKILL.md) · Development & other
+- [stripe-apps](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-apps/SKILL.md) · Development & other
+- [stripe-best-practices](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-best-practices/SKILL.md) · Development & other
+- [stripe-bfcm-dashboard](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-bfcm-dashboard/SKILL.md) · Development & other
+- [stripe-directory](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-directory/SKILL.md) · Development & other
+- [stripe-docs](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-docs/SKILL.md) · Documents & content
+- [stripe-implementation-planner](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-implementation-planner/SKILL.md) · Productivity
+- [stripe-pay](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-pay/SKILL.md) · Development & other
+- [stripe-projects](https://github.com/stripe/ai/blob/8d96446740143586ef7f4d88e65873669764ab8b/providers/agent-plugins/plugin/skills/stripe-projects/SKILL.md) · Development & other
+
+## supabase/agent-skills (2)
+
+[Upstream repository](https://github.com/supabase/agent-skills) · [Pinned revision](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7)
+
+- [supabase](https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase/SKILL.md) · Development & other
+- [supabase-postgres-best-practices](https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md) · Development & other
+
+## sveltejs/ai-tools (5)
+
+[Upstream repository](https://github.com/sveltejs/ai-tools) · [Pinned revision](https://github.com/sveltejs/ai-tools/tree/32e081d9b0e5f444bbdfda1cdad6a67a57275692)
+
+- [svelte-code-writer](https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/packages/opencode/skills/svelte-code-writer/SKILL.md) · Development & other
+- [svelte-core-bestpractices](https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/packages/opencode/skills/svelte-core-bestpractices/SKILL.md) · Development & other
+- [svelte-mcp-feedback](https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/tools/skills/svelte-mcp-feedback/SKILL.md) · Development & other
+- [writing-great-skills](https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/.agents/skills/writing-great-skills/SKILL.md) · Documents & content
+- [writing-opencode-plugins](https://github.com/sveltejs/ai-tools/blob/32e081d9b0e5f444bbdfda1cdad6a67a57275692/.agents/skills/writing-opencode-plugins/SKILL.md) · Documents & content
+
+## vercel/ai (13)
+
+[Upstream repository](https://github.com/vercel/ai) · [Pinned revision](https://github.com/vercel/ai/tree/94bffe07b2a3de442ad262d1e245940f1172fe86)
+
+- [add-function-examples](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/add-function-examples/SKILL.md) · Development & other
+- [add-guideline](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/add-guideline/SKILL.md) · Development & other
+- [add-harness-package](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/add-harness-package/SKILL.md) · Development & other
+- [add-provider-package](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/add-provider-package/SKILL.md) · Development & other
+- [adr-skill](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/adr-skill/SKILL.md) · Development & other
+- [ai-sdk](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/ai-sdk/SKILL.md) · AI & data
+- [capture-api-response-test-fixture](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/capture-api-response-test-fixture/SKILL.md) · Testing & quality
+- [develop-ai-functions-example](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/develop-ai-functions-example/SKILL.md) · AI & data
+- [list-npm-package-content](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/list-npm-package-content/SKILL.md) · Documents & content
+- [major-version-mode](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/major-version-mode/SKILL.md) · Development & other
+- [migrate-ai-sdk-v6-to-v7](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/migrate-ai-sdk-v6-to-v7/SKILL.md) · AI & data
+- [update-harness-dependencies](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/update-harness-dependencies/SKILL.md) · Development & other
+- [update-provider-models](https://github.com/vercel/ai/blob/94bffe07b2a3de442ad262d1e245940f1172fe86/skills/update-provider-models/SKILL.md) · AI & data
