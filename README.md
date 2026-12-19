@@ -25,7 +25,7 @@ See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to
 
 ## GitHub skills reference | مرجع المهارات
 
-**[2,190 entries across 32 upstream GitHub repositories and this project](./CATALOG.md)**. Includes **14 project skills**, **5 reviewed and licensed mirrors**, and **2,171 upstream links**.
+**[10,417 entries across 71 upstream GitHub repositories and this project](./CATALOG.md)**. Includes **14 project skills**, **5 reviewed and licensed mirrors**, and **10,398 upstream links**.
 
 - [Searchable Arabic/English catalog](./skill-catalog.html): download the HTML and open it in your browser.
 - [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md) · [Rebuild toolkit](./Skill-Catalog-Toolkit.zip)

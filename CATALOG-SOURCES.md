@@ -1,6 +1,6 @@
 # Catalog sources | مصادر الفهرس
 
-**2,190 entries** across 32 upstream GitHub repositories and this project.
+**10,417 entries** across 71 upstream GitHub repositories and this project.
 
 Source counts exclude exact duplicate SKILL.md blobs; alternate origins are recorded in the JSON.
 Reference-only entries carry no claim of license review, runtime compatibility, or safety to install.
@@ -40,3 +40,42 @@ Reference-only entries carry no claim of license review, runtime compatibility, 
 | [supabase/agent-skills](https://github.com/supabase/agent-skills) | 2 | 0 | [c9be0e9](https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7) |
 | [sveltejs/ai-tools](https://github.com/sveltejs/ai-tools) | 5 | 0 | [32e081d](https://github.com/sveltejs/ai-tools/tree/32e081d9b0e5f444bbdfda1cdad6a67a57275692) |
 | [vercel/ai](https://github.com/vercel/ai) | 13 | 0 | [94bffe0](https://github.com/vercel/ai/tree/94bffe07b2a3de442ad262d1e245940f1172fe86) |
+| [mohitagw15856/pm-claude-skills](https://github.com/mohitagw15856/pm-claude-skills) | 1,830 | 0 | [f9cee40](https://github.com/mohitagw15856/pm-claude-skills/tree/f9cee40042d92508aa5812ecc6c1e8851db92b9b) |
+| [polar-bear-org/claude-skills](https://github.com/polar-bear-org/claude-skills) | 969 | 0 | [95f0180](https://github.com/polar-bear-org/claude-skills/tree/95f01806ca43f6ee788d0579743e35853b695930) |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 214 | 0 | [40b19f3](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61) |
+| [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) | 339 | 0 | [98fdb70](https://github.com/davila7/claude-code-templates/tree/98fdb7011376923435410664bda4f85e8f7c3e6f) |
+| [Jeffallan/claude-skills](https://github.com/Jeffallan/claude-skills) | 55 | 0 | [f652480](https://github.com/Jeffallan/claude-skills/tree/f6524807ae001ede7b1e4bc637eccd1835054f14) |
+| [Methedrone/astro-skills](https://github.com/Methedrone/astro-skills) | 41 | 0 | [2aec0ba](https://github.com/Methedrone/astro-skills/tree/2aec0ba8e342d804bf9386a354dd735fbae84cee) |
+| [LambdaTest/agent-skills](https://github.com/LambdaTest/agent-skills) | 89 | 0 | [255b20e](https://github.com/LambdaTest/agent-skills/tree/255b20e66d02f44c40c832b7712272ce76b9fd81) |
+| [OneWave-AI/claude-skills](https://github.com/OneWave-AI/claude-skills) | 215 | 0 | [57e9c62](https://github.com/OneWave-AI/claude-skills/tree/57e9c62bc97c0e941c79811f2a460bcb109bfa72) |
+| [Emmraan/agent-skills](https://github.com/Emmraan/agent-skills) | 116 | 0 | [4c2ea06](https://github.com/Emmraan/agent-skills/tree/4c2ea06aa2aba5465a0f088228283f34fc9dae5b) |
+| [astDeniss/business-skills](https://github.com/astDeniss/business-skills) | 64 | 0 | [208245b](https://github.com/astDeniss/business-skills/tree/208245b7066f1101b09fbfd728a53717a47837d4) |
+| [aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 115 | 0 | [2091b68](https://github.com/aaron-he-zhu/aaron-marketing-skills/tree/2091b682f094c8a1d8f65e3f451fedc5455e8155) |
+| [indranilbanerjee/digital-marketing-pro](https://github.com/indranilbanerjee/digital-marketing-pro) | 147 | 0 | [6842faa](https://github.com/indranilbanerjee/digital-marketing-pro/tree/6842faa0029d1361d357a3dd5c11bd3df216e763) |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | 40 | 0 | [c9308d8](https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241) |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 1 | 0 | [46fe6de](https://github.com/pbakaus/impeccable/tree/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6) |
+| [viggyv/claude-skills](https://github.com/viggyv/claude-skills) | 192 | 0 | [5240e40](https://github.com/viggyv/claude-skills/tree/5240e4091367183914d543401d7ba1e8556417d7) |
+| [wshobson/agents](https://github.com/wshobson/agents) | 145 | 0 | [ec7a90c](https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53) |
+| [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit) | 14 | 0 | [3027f20](https://github.com/softaworks/agent-toolkit/tree/3027f20f3181758385a1bb8c022d4041dfb4de84) |
+| [Wallstreetrenegade/opendesign](https://github.com/Wallstreetrenegade/opendesign) | 136 | 0 | [52611c0](https://github.com/Wallstreetrenegade/opendesign/tree/52611c07dbf922b775d813d6af1323c40fe20a52) |
+| [jeffreytse/grimoire-core](https://github.com/jeffreytse/grimoire-core) | 1,311 | 0 | [d538f71](https://github.com/jeffreytse/grimoire-core/tree/d538f7104cc89f22452b86a1c7c6e8a66353c975) |
+| [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 16 | 0 | [be2a406](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907dbc61b73e6827ded415c96139d13a2) |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 1,306 | 0 | [85e53c5](https://github.com/sickn33/agentic-awesome-skills/tree/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e) |
+| [nicepkg/ai-workflow](https://github.com/nicepkg/ai-workflow) | 43 | 0 | [d167b41](https://github.com/nicepkg/ai-workflow/tree/d167b41af7f013d3d3c35dca87a6cc72817721d2) |
+| [erphq/skills](https://github.com/erphq/skills) | 101 | 0 | [eaa34a7](https://github.com/erphq/skills/tree/eaa34a70a3bcd8a82aad118d10fbb084cdc1363a) |
+| [aws-samples/sample-apex-skills](https://github.com/aws-samples/sample-apex-skills) | 27 | 0 | [4f9ef7a](https://github.com/aws-samples/sample-apex-skills/tree/4f9ef7a34f832a161f1fbd9efcc9ef2e70afe82a) |
+| [shrek-abaper/sap-functional-skill](https://github.com/shrek-abaper/sap-functional-skill) | 3 | 0 | [a51ff7a](https://github.com/shrek-abaper/sap-functional-skill/tree/a51ff7a454b179dd9c54bdd679f3d29595f517c7) |
+| [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills) | 4 | 0 | [43d0e1f](https://github.com/kepano/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5) |
+| [browserbase/skills](https://github.com/browserbase/skills) | 18 | 0 | [bac30e2](https://github.com/browserbase/skills/tree/bac30e266488dc133cb8fa6d45638a05600acfe4) |
+| [khasky/awesome-agent-skills](https://github.com/khasky/awesome-agent-skills) | 48 | 0 | [f901706](https://github.com/khasky/awesome-agent-skills/tree/f9017069c71faf8eff1b78a71a541becbe854166) |
+| [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | 9 | 0 | [84cf74b](https://github.com/google-gemini/gemini-cli/tree/84cf74b131c2fce9c57d6f7aa7fff2602149b146) |
+| [hashicorp/agent-skills](https://github.com/hashicorp/agent-skills) | 20 | 0 | [5e30fa5](https://github.com/hashicorp/agent-skills/tree/5e30fa5c867ba6777c37e4206babfd08049c396f) |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 4 | 0 | [8e8e3f9](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8e8e3f93225267bf1e3fc11809c111a8e289f943) |
+| [w95/awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) | 64 | 0 | [fa794a3](https://github.com/w95/awesome-claude-corporate-skills/tree/fa794a30d7eb47037aac4b1e40e24c75bb8617af) |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 297 | 0 | [edf092b](https://github.com/MengTo/Skills/tree/edf092b8dcd15d886a0e0c213bde7f0bb5d34d33) |
+| [dineshrevunuru/SuperSkills](https://github.com/dineshrevunuru/SuperSkills) | 79 | 0 | [cd16eb6](https://github.com/dineshrevunuru/SuperSkills/tree/cd16eb6958d2a601ccd1339cbf7e88349fc68ab4) |
+| [mahirautela2020-design/claude-skills-ux](https://github.com/mahirautela2020-design/claude-skills-ux) | 22 | 0 | [fae2f0b](https://github.com/mahirautela2020-design/claude-skills-ux/tree/fae2f0be141b4df010c10c7395a32c8fc1773782) |
+| [larsdecker/agents-skills](https://github.com/larsdecker/agents-skills) | 6 | 0 | [4129b8b](https://github.com/larsdecker/agents-skills/tree/4129b8b9ce5ff5a24c1fb8055aec8ef84bee912a) |
+| [GhostNight13/infinit-claud-skills](https://github.com/GhostNight13/infinit-claud-skills) | 62 | 0 | [f285b84](https://github.com/GhostNight13/infinit-claud-skills/tree/f285b84627fb082ec60d78947bb539ee507eb482) |
+| [renky1025/agent-skills](https://github.com/renky1025/agent-skills) | 30 | 0 | [e15ba90](https://github.com/renky1025/agent-skills/tree/e15ba9063a909bb5d2b393d21df5ee2309c6fb88) |
+| [sanky369/vibe-building-skills](https://github.com/sanky369/vibe-building-skills) | 35 | 0 | [e9714d8](https://github.com/sanky369/vibe-building-skills/tree/e9714d8decbc9a76eaab3bd85866117b8010e9bc) |
