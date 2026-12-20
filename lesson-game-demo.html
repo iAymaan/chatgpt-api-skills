@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Close the Circuit</title>
+<style>
+*{box-sizing:border-box}body{font:1rem/1.6 system-ui;background:#f0f5f3;color:#152c29;margin:0}main{width:min(38rem,100%);margin:auto;padding:1.15rem}article{background:#fff;border:1px solid #a3bab4;border-radius:.8rem;padding:1rem}button{font:inherit;padding:.55rem .8rem;margin:.3rem;min-height:44px;color:#17362f;background:#f6fbf8;border:1px solid #48766b;border-radius:.6rem}button:focus-visible{outline:3px solid #a84b15}button:disabled{color:#596864}#lamp{display:inline-block;font-weight:750;padding:.4rem .8rem;border-radius:2rem;background:#dde6e1}#lamp.on{background:#ffdb5c}p{margin-block:.6rem}
+</style>
+<main><button type="button" id="lang">العربية</button><article>
+<h1 id="title"></h1><p id="intro"></p><p id="lamp" aria-live="polite"></p>
+<p><button id="a" type="button"></button><button id="b" type="button"></button></p>
+<p id="feedback" role="status"></p><button id="rewind" type="button"></button><button id="restart" type="button"></button>
+</article></main>
+<script>
+const copy={
+en:{title:'Close the circuit',intro:'You have two moves to turn on the lamp. Both series switches must be closed.',on:'Lamp on',off:'Lamp off',toggle:'Toggle switch',closed:'closed',open:'open',win:'Both switches are closed, so the lamp lights.',lose:'No moves left; an open switch breaks the path. Rewind and try a different choice.',ready:'Choose a switch.',go:'One move left. The lamp is off because the other switch is open.',rewind:'Rewind one move',restart:'Restart',lang:'العربية'},
+ar:{title:'أغلق الدائرة',intro:'عندك حركتان لإضاءة المصباح. لازم يكون المفتاحان على التوالي مغلقين.',on:'المصباح مضيء',off:'المصباح مطفأ',toggle:'غيّر المفتاح',closed:'مغلق',open:'مفتوح',win:'المفتاحان مغلقان، فالمصباح يضيء.',lose:'الحركات خلصت. المفتاح المفتوح يقطع المسار. ارجع حركة وجرّب اختيار تاني.',ready:'اختار مفتاح.',go:'فاضلة حركة. المصباح مطفأ لأن المفتاح التاني مفتوح.',rewind:'ارجع حركة',restart:'ابدأ من جديد',lang:'English'}};
+const by=id=>document.getElementById(id);
+const fresh=()=>({a:false,b:false,moves:2});
+const next=(s,key)=>({...s,[key]:!s[key],moves:s.moves-1});
+let s=fresh(),history=[],lang='en';
+function render(){
+ const w=copy[lang],on=s.a&&s.b;
+ document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ for(const id of ['title','intro','lang','rewind','restart']) by(id).textContent=w[id];
+ by('lamp').textContent=on?w.on:w.off;by('lamp').classList.toggle('on',on);
+ by('feedback').textContent=on?w.win:s.moves===0?w.lose:s.moves===1?w.go:w.ready;
+ for(const key of ['a','b']){const b=by(key);b.textContent=w.toggle+' '+key.toUpperCase()+' ('+(s[key]?w.closed:w.open)+')';b.disabled=on||s.moves===0;b.setAttribute('aria-pressed',String(s[key]));}
+ by('rewind').disabled=!history.length;
+}
+for(const key of ['a','b'])by(key).onclick=()=>{if(!s.moves||(s.a&&s.b))return;history.push(s);s=next(s,key);render();};
+by('rewind').onclick=()=>{if(history.length)s=history.pop();render();};
+by('restart').onclick=()=>{s=fresh();history=[];render();};
+by('lang').onclick=()=>{lang=lang==='en'?'ar':'en';render();};
+render();
+</script></html>

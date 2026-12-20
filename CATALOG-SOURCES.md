@@ -1,13 +1,13 @@
 # Catalog sources | مصادر الفهرس
 
-**10,417 entries** across 71 upstream GitHub repositories and this project.
+**10,420 entries** across 72 upstream GitHub repositories and this project.
 
 Source counts exclude exact duplicate SKILL.md blobs; alternate origins are recorded in the JSON.
 Reference-only entries carry no claim of license review, runtime compatibility, or safety to install.
 
 | Source | Distinct listed entries | Licensed mirror entries | Pinned snapshot |
 |---|---:|---:|---|
-| [iAymaan/chatgpt-api-skills](https://github.com/iAymaan/chatgpt-api-skills) | 14 | 0 | Current project bundle |
+| [iAymaan/chatgpt-api-skills](https://github.com/iAymaan/chatgpt-api-skills) | 16 | 0 | Current project bundle |
 | [anthropics/skills](https://github.com/anthropics/skills) | 20 | 2 | [c82f95b](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) |
 | [cloudflare/skills](https://github.com/cloudflare/skills) | 25 | 0 | [632f781](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad) |
 | [getsentry/skills](https://github.com/getsentry/skills) | 32 | 0 | [c6bfe45](https://github.com/getsentry/skills/tree/c6bfe453920f579a497019f3b03e8adbf182c32d) |
@@ -79,3 +79,4 @@ Reference-only entries carry no claim of license review, runtime compatibility, 
 | [GhostNight13/infinit-claud-skills](https://github.com/GhostNight13/infinit-claud-skills) | 62 | 0 | [f285b84](https://github.com/GhostNight13/infinit-claud-skills/tree/f285b84627fb082ec60d78947bb539ee507eb482) |
 | [renky1025/agent-skills](https://github.com/renky1025/agent-skills) | 30 | 0 | [e15ba90](https://github.com/renky1025/agent-skills/tree/e15ba9063a909bb5d2b393d21df5ee2309c6fb88) |
 | [sanky369/vibe-building-skills](https://github.com/sanky369/vibe-building-skills) | 35 | 0 | [e9714d8](https://github.com/sanky369/vibe-building-skills/tree/e9714d8decbc9a76eaab3bd85866117b8010e9bc) |
+| [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 1 | 0 | [bbae0f1](https://github.com/HKUDS/Game-Anything/tree/bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d) |

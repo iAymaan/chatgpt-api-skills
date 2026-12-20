@@ -359,9 +359,38 @@
       "id": "sanky369/vibe-building-skills",
       "url": "https://github.com/sanky369/vibe-building-skills",
       "commit": "e9714d8decbc9a76eaab3bd85866117b8010e9bc"
+    },
+    {
+      "id": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "commit": "bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d"
     }
   ],
   "entries": [
+    {
+      "name": "lesson-to-game",
+      "source": "iAymaan/chatgpt-api-skills",
+      "path": "skills/lesson-to-game/SKILL.md",
+      "url": "lesson-to-game.zip",
+      "category": "Education & research",
+      "status": "local"
+    },
+    {
+      "name": "game-anything",
+      "source": "HKUDS/Game-Anything",
+      "path": "modes/guided/skills/game-anything/SKILL.md",
+      "url": "https://github.com/HKUDS/Game-Anything/blob/bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d/modes/guided/skills/game-anything/SKILL.md",
+      "category": "Education & research",
+      "status": "reference"
+    },
+    {
+      "name": "openai-batch-recovery",
+      "source": "iAymaan/chatgpt-api-skills",
+      "path": "skills/openai-batch-recovery/SKILL.md",
+      "url": "openai-batch-recovery.zip",
+      "category": "AI & data",
+      "status": "local"
+    },
     {
       "name": "chatgpt-debug-proof",
       "source": "iAymaan/chatgpt-api-skills",

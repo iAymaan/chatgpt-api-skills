@@ -1,13 +1,13 @@
 # Agent Skills Catalog | فهرس المهارات
 
-**10,417 entries** across 71 upstream GitHub repositories and this project.
+**10,420 entries** across 72 upstream GitHub repositories and this project.
 
-**14 project skills**, **5 licensed mirror entries**, **10,398 upstream links**.
+**16 project skills**, **5 licensed mirror entries**, **10,399 upstream links**.
 
-- [Search the Arabic/English index](./skill-catalog.html): download the HTML file and open it in your browser.
+- [Search the Arabic/English index online](https://iaymaan.github.io/chatgpt-api-skills/) or [download the offline HTML](./skill-catalog.html).
 - [Browse counts and pinned repositories](./CATALOG-SOURCES.md).
 - [Download all entries as JSON](./skills-index.json).
-- [Download the catalog toolkit and complete Markdown list](./Skill-Catalog-Toolkit.zip).
+- [Download the earlier 10,417-entry toolkit snapshot](./Skill-Catalog-Toolkit.zip).
 
 واجهة عربي وإنجليزي للبحث والتصفية حسب الموضوع والمصدر. قائمة المهارات الكاملة موجودة في ملف JSON وداخل الحزمة.
 
