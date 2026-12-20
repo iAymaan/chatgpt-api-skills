@@ -29,7 +29,7 @@ h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{displa
 <input id="q" name="q" type="search" dir="auto" placeholder="Try Codex or Game-Anything">
 <button class="action" type="submit" data-t="search">Search</button>
 </form>
-<p class="all"><a href="./skill-catalog.html" data-t="all">Browse all skills</a></p>
+<p class="all"><a href="./skill-catalog.html?described=1" data-t="described">Browse skills with descriptions</a> · <a href="./skill-catalog.html" data-t="all">Browse all skills</a></p>
 </section>
 <section class="section" aria-labelledby="categories">
 <h2 id="categories" data-t="categories">Browse by category</h2>
@@ -56,7 +56,7 @@ h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{displa
 </footer>
 </main>
 <script>
-const t={eyebrow:'دليل مهارات مجتمعي',title:'اعثر على المهارة اللي تحتاجها.',lead:'مهارات لـ ChatGPT وCodex وواجهة OpenAI API. ابحث بالاسم أو ابدأ من قسم.',label:'اسم المهارة',search:'بحث',all:'كل المهارات',categories:'تصفّح الأقسام',ai:'الذكاء الاصطناعي والبيانات',dev:'التطوير',web:'الويب والتصميم',docs:'المستندات والمحتوى',testing:'الاختبار والجودة',edu:'التعليم والبحث',featured:'مهارات مختارة',codex:'توفير استهلاك كودكس',codexdesc:'قلّل الشغل غير الضروري في مهام البرمجة.',evals:'اختبار النتائج محليًا',evalsdesc:'قارن مخرجات النماذج من غير استدعاء الـ API.',lesson:'حوّل الدرس إلى لعبة',lessondesc:'جرّب درسًا قصيرًا وارجع عن اختيارك.',download:'نزّل المهارات · v0.5.0'};
+const t={eyebrow:'دليل مهارات مجتمعي',title:'اعثر على المهارة اللي تحتاجها.',lead:'مهارات لـ ChatGPT وCodex وواجهة OpenAI API. ابحث بالاسم أو ابدأ من قسم.',label:'اسم المهارة',search:'بحث',all:'كل المهارات',described:'مهارات لها وصف',categories:'تصفّح الأقسام',ai:'الذكاء الاصطناعي والبيانات',dev:'التطوير',web:'الويب والتصميم',docs:'المستندات والمحتوى',testing:'الاختبار والجودة',edu:'التعليم والبحث',featured:'مهارات مختارة',codex:'توفير استهلاك كودكس',codexdesc:'قلّل الشغل غير الضروري في مهام البرمجة.',evals:'اختبار النتائج محليًا',evalsdesc:'قارن مخرجات النماذج من غير استدعاء الـ API.',lesson:'حوّل الدرس إلى لعبة',lessondesc:'جرّب درسًا قصيرًا وارجع عن اختيارك.',download:'نزّل المهارات · v0.5.0'};
 if(new URLSearchParams(location.search).get('lang')==='ar'){
  document.documentElement.lang='ar'; document.documentElement.dir='rtl';
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t[el.dataset.t]);
