@@ -1,8 +1,8 @@
 # ChatGPT API Skills
 
-An independent open-source collection of 14 Agent Skills for **Codex**, eligible **ChatGPT** workspaces, and developers using the **OpenAI API**. Examples are generic and do not rely on any private project or user data.
+An independent open-source collection of 15 Agent Skills for **Codex**, eligible **ChatGPT** workspaces, and developers using the **OpenAI API**. Examples are generic and do not rely on any private project or user data.
 
-**[Download the complete v0.3.0 source package](./ChatGPT-API-Skills-v0.3.0.zip)** · Apache-2.0
+**[Download the complete v0.4.0 source package](./ChatGPT-API-Skills-v0.4.0.zip)** · Apache-2.0
 
 | Skill | Download | Purpose |
 |---|---|---|
@@ -20,12 +20,13 @@ An independent open-source collection of 14 Agent Skills for **Codex**, eligible
 | Office and PDF review | [ZIP](./chatgpt-office-review.zip) | Review Word, Excel, PowerPoint and PDF outputs before sharing. |
 | Skill authoring | [ZIP](./chatgpt-skill-authoring.zip) | Test routing and package a basic Agent Skill. |
 | Debugging evidence | [ZIP](./chatgpt-debug-proof.zip) | Record what failed before the fix and what actually passed afterward. |
+| Batch recovery | [ZIP](./openai-batch-recovery.zip) | Match Batch API results to original requests and prepare an offline review file for explicit expirations. |
 
 See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to use them without a Skills tab.
 
 ## GitHub skills reference | مرجع المهارات
 
-**[10,417 entries across 71 upstream GitHub repositories and this project](./CATALOG.md)**. Includes **14 project skills**, **5 reviewed and licensed mirrors**, and **10,398 upstream links**.
+**[10,417 entries across 71 upstream GitHub repositories and this project](./CATALOG.md)**. This catalog snapshot includes **14 project skills**, **5 reviewed and licensed mirrors**, and **10,398 upstream links**.
 
 - [Searchable Arabic/English catalog](./skill-catalog.html): download the HTML and open it in your browser.
 - [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md) · [Rebuild toolkit](./Skill-Catalog-Toolkit.zip)
@@ -45,4 +46,4 @@ API examples need a separate OpenAI project key for live requests. The package w
 
 ## بالعربي
 
-الحزمة مفتوحة لأي مطوّر، وفيها 14 مهارة وأمثلة عامة. نزّل ملف المصدر الكامل وفكّه للتثبيت في Codex. لو عندك خيار رفع المهارات داخل ChatGPT، نزّل ZIP المهارة المطلوبة من الجدول. لو خيار المهارات غير متاح، فكّ الضغط وأرفق ملف SKILL.md في محادثة عادية كتعليمات للمهمة. ده استخدام يدوي، مش تثبيت دائم. المشروع مستقل وغير تابع لـOpenAI.
+الحزمة مفتوحة لأي مطوّر، وفيها 15 مهارة وأمثلة عامة. نزّل ملف المصدر الكامل وفكّه للتثبيت في Codex. لو عندك خيار رفع المهارات داخل ChatGPT، نزّل ZIP المهارة المطلوبة من الجدول. لو خيار المهارات غير متاح، فكّ الضغط وأرفق ملف SKILL.md في محادثة عادية كتعليمات للمهمة. ده استخدام يدوي، مش تثبيت دائم. المشروع مستقل وغير تابع لـOpenAI.
