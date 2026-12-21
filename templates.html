@@ -102,7 +102,76 @@ Example: On the Arabic catalog, a two-word query should return the same matching
 - [ ] Test the user-facing path in Arabic and English, including a mobile check.
 - [ ] Verify the deployment, not just the source commit.
 - [ ] Keep a rollback reference: [previous release or commit].
-- [ ] Report what passed, what was not tested, and the live link.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div></details></article></div>
+- [ ] Report what passed, what was not tested, and the live link.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div></details></article><article class="kit-card" id="evidence-brief" data-search="evidence-brief Research evidence brief مذكرة بحث بالأدلة Tie each claim to the exact passage that supports it. يربط كل ادعاء بالمقطع الذي يسنده ويبيّن الثغرات. Fill-in Markdown نموذج Markdown"><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2 data-en="Research evidence brief" data-ar="مذكرة بحث بالأدلة">Research evidence brief</h2><p data-en="Tie each claim to the exact passage that supports it." data-ar="يربط كل ادعاء بالمقطع الذي يسنده ويبيّن الثغرات.">Tie each claim to the exact passage that supports it.</p><details><summary data-en="Open resource" data-ar="افتح المحتوى">Open resource</summary><pre class="resource-body" dir="auto" data-en="Decision this brief supports: [decision]
+Scope and cutoff: [markets / dates / exclusions]
+Claim 1: [one falsifiable sentence]
+- Source: [publisher, title, URL, publication date]
+- Evidence: [section, table or short excerpt]
+- Strength: [direct / indirect / conflicting]
+- Limitation: [what this evidence does not establish]
+Repeat for each material claim. Separate findings, inferences and open questions.
+Recommendation: [one choice and the evidence that tipped it]
+Example: A published launch plan supports an announced date, not actual availability." data-ar="القرار الذي تخدمه المذكرة: [القرار]
+النطاق وآخر تاريخ للمراجعة: [الأسواق / التواريخ / الاستثناءات]
+الادعاء 1: [جملة واحدة يمكن التحقق منها]
+- المصدر: [الناشر، العنوان، الرابط، تاريخ النشر]
+- الدليل: [قسم أو جدول أو مقتطف قصير]
+- القوة: [مباشر / غير مباشر / متعارض]
+- القيد: [ما لا يثبته الدليل]
+كرّر لكل ادعاء جوهري، وافصل النتائج عن الاستنتاجات والأسئلة المفتوحة.
+التوصية: [اختيار واحد والدليل الذي رجّحه]
+مثال: إعلان موعد الإطلاق دليل على الموعد المعلن، مش على التوفر الفعلي.">Decision this brief supports: [decision]
+Scope and cutoff: [markets / dates / exclusions]
+Claim 1: [one falsifiable sentence]
+- Source: [publisher, title, URL, publication date]
+- Evidence: [section, table or short excerpt]
+- Strength: [direct / indirect / conflicting]
+- Limitation: [what this evidence does not establish]
+Repeat for each material claim. Separate findings, inferences and open questions.
+Recommendation: [one choice and the evidence that tipped it]
+Example: A published launch plan supports an announced date, not actual availability.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span data-en="Related resources:" data-ar="موارد مرتبطة:">Related resources:</span><a class="chip" data-local href="./workflows.html#claim-evidence-audit" data-en="Workflow" data-ar="مسار العمل">Workflow</a><a class="chip" data-local href="./agents.html#evidence-checker" data-en="Agent profile" data-ar="تعليمات الوكيل">Agent profile</a><a class="chip" data-local href="./prompts.html#compare-source-claims" data-en="Prompt" data-ar="البرومبت">Prompt</a></div></details></article><article class="kit-card" id="dataset-contract" data-search="dataset-contract Dataset handoff contract مواصفات تسليم ملف بيانات Define fields, missing values, joins and checks before import. يحدد الأعمدة والقيم الناقصة ومفاتيح الربط وفحوصات الاستيراد. Fill-in Markdown نموذج Markdown"><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2 data-en="Dataset handoff contract" data-ar="مواصفات تسليم ملف بيانات">Dataset handoff contract</h2><p data-en="Define fields, missing values, joins and checks before import." data-ar="يحدد الأعمدة والقيم الناقصة ومفاتيح الربط وفحوصات الاستيراد.">Define fields, missing values, joins and checks before import.</p><details><summary data-en="Open resource" data-ar="افتح المحتوى">Open resource</summary><pre class="resource-body" dir="auto" data-en="Dataset: [name and source]  |  Snapshot: [date/time and timezone]
+Grain: [what one row represents]  |  Primary key: [columns or none]
+For each column: [name | type | units/format | nullable? | allowed values | example]
+Joins: [other dataset, key, expected 1:1 / 1:N cardinality]
+Missing values: [differentiate unknown, not collected and zero]
+Checks: [row count, key uniqueness, date range, null threshold, totals reconciliation]
+Access and retention: [approved audience, expiration, redactions]
+Example: order_id is text; &quot;000742&quot; must not become 742." data-ar="ملف البيانات: [الاسم والمصدر]  |  وقت الاستخراج: [الوقت والمنطقة الزمنية]
+وحدة الصف: [ما الذي يمثله الصف؟]  |  المعرّف الفريد: [الأعمدة أو لا يوجد]
+لكل عمود: [الاسم | النوع | الوحدة أو الصيغة | هل يقبل الفراغ؟ | القيم المسموحة | مثال]
+الربط: [الملف الآخر، مفتاح الربط، هل العلاقة واحد لواحد أم واحد لمتعدد؟]
+الناقص: [فرّق بين مجهول، لم يُجمع، وصفر]
+التحقق: [عدد الصفوف، تفرد المفاتيح، نطاق التواريخ، حد القيم الناقصة، مطابقة الإجماليات]
+الوصول والاحتفاظ: [من يُسمح له بالاطلاع، المدة، ما يجب حجبه]
+مثال: معرّف الطلب نص؛ «000742» لا يتحوّل إلى 742.">Dataset: [name and source]  |  Snapshot: [date/time and timezone]
+Grain: [what one row represents]  |  Primary key: [columns or none]
+For each column: [name | type | units/format | nullable? | allowed values | example]
+Joins: [other dataset, key, expected 1:1 / 1:N cardinality]
+Missing values: [differentiate unknown, not collected and zero]
+Checks: [row count, key uniqueness, date range, null threshold, totals reconciliation]
+Access and retention: [approved audience, expiration, redactions]
+Example: order_id is text; &quot;000742&quot; must not become 742.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span data-en="Related resources:" data-ar="موارد مرتبطة:">Related resources:</span><a class="chip" data-local href="./workflows.html#validate-data-migration" data-en="Workflow" data-ar="مسار العمل">Workflow</a><a class="chip" data-local href="./agents.html#data-quality-reviewer" data-en="Agent profile" data-ar="تعليمات الوكيل">Agent profile</a><a class="chip" data-local href="./prompts.html#spreadsheet-reconcile" data-en="Prompt" data-ar="البرومبت">Prompt</a></div></details></article><article class="kit-card" id="media-creative-brief" data-search="media-creative-brief Media production brief موجز إنتاج صورة أو فيديو Specify protected references, required formats and acceptance checks. يحدد المراجع المصرح بها والمقاسات وشروط قبول الناتج. Fill-in Markdown نموذج Markdown"><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2 data-en="Media production brief" data-ar="موجز إنتاج صورة أو فيديو">Media production brief</h2><p data-en="Specify protected references, required formats and acceptance checks." data-ar="يحدد المراجع المصرح بها والمقاسات وشروط قبول الناتج.">Specify protected references, required formats and acceptance checks.</p><details><summary data-en="Open resource" data-ar="افتح المحتوى">Open resource</summary><pre class="resource-body" dir="auto" data-en="Deliverable: [still/video, size, aspect ratios, duration]
+Audience and placement: [who, where]  |  One idea to communicate: [idea]
+Approved references: [link/file | allowed purpose | what must stay unchanged]
+Visual direction: [framing, lighting, palette, typography or motion]
+Must not change: [subject geometry, required text, marks or colors]
+Delivery: [formats, naming, safe area and editable layers]
+Reject if: [3 visible failures]
+Example: 4:5 and 9:16; both keep the caption area clear and show the entire product." data-ar="التسليم: [صورة أو فيديو، المقاس، نسب الأبعاد، المدة]
+الجمهور ومكان العرض: [لمن وأين؟]  |  الفكرة الواحدة: [الفكرة]
+المراجع المصرح بها: [الملف أو الرابط | غرض الاستخدام | ما يجب الحفاظ عليه]
+الاتجاه البصري: [الكادر، الإضاءة، الألوان، الخط أو الحركة]
+ممنوع تغيير: [الشكل، النص المطلوب، العلامات أو الألوان]
+الملفات المطلوبة: [الصيغ، التسمية، المساحة الآمنة، الطبقات القابلة للتعديل]
+ارفض الناتج لو: [3 عيوب واضحة]
+مثال: مقاسان 4:5 و9:16، وفي الاثنين المنتج كامل ومساحة الكتابة فاضية.">Deliverable: [still/video, size, aspect ratios, duration]
+Audience and placement: [who, where]  |  One idea to communicate: [idea]
+Approved references: [link/file | allowed purpose | what must stay unchanged]
+Visual direction: [framing, lighting, palette, typography or motion]
+Must not change: [subject geometry, required text, marks or colors]
+Delivery: [formats, naming, safe area and editable layers]
+Reject if: [3 visible failures]
+Example: 4:5 and 9:16; both keep the caption area clear and show the entire product.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span data-en="Related resources:" data-ar="موارد مرتبطة:">Related resources:</span><a class="chip" data-local href="./workflows.html#reference-safe-media" data-en="Workflow" data-ar="مسار العمل">Workflow</a><a class="chip" data-local href="./agents.html#media-acceptance-reviewer" data-en="Agent profile" data-ar="تعليمات الوكيل">Agent profile</a></div></details></article></div>
 <footer><a data-local href="./"><span  data-en="Back to home" data-ar="الصفحة الرئيسية">Back to home</span></a><a href="https://github.com/iAymaan/chatgpt-api-skills">GitHub</a></footer>
 </main><script>
 const ar=new URLSearchParams(location.search).get('lang')==='ar', loc=ar?'ar':'en';
@@ -132,4 +201,7 @@ for(const card of cards){
  const md='# '+card.querySelector('h2').textContent+'\n\n'+body.textContent;
  a.href='data:text/markdown;charset=utf-8,'+encodeURIComponent(md);a.download=card.id+'-'+loc+'.md';
 }
+
+function openLinkedCard(){const target=document.getElementById(location.hash.slice(1));if(target?.classList.contains('kit-card')){const details=target.querySelector('details');if(details)details.open=true;}}
+window.addEventListener('hashchange',openLinkedCard);openLinkedCard();
 </script></body></html>
