@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Ready-to-copy files and forms you can fill in."><meta name="theme-color" content="#f8f7f2"><title>Templates | AI Workkit</title>
-<link rel="icon" href="./skills-logo.svg" type="image/svg+xml"><style>
+<link rel="icon" href="./skills-logo.svg?v=2" type="image/svg+xml"><style>
 :root{color-scheme:light;--paper:#f8f7f2;--white:#fffefa;--ink:#152f28;--muted:#4a6158;--line:#d4ded5;--green:#0c5948;--light:#e9f2e9}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}a{color:var(--green);text-underline-offset:4px}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #067c65;outline-offset:3px}.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}
 header{border-block-end:1px solid var(--line)}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:64px}.brand{font-weight:750;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.6rem}.mark{width:36px;height:36px;flex:none}.lang{border:1px solid var(--line);background:var(--white);border-radius:24px;color:var(--ink);padding:.35rem .8rem}
@@ -14,11 +14,13 @@ nav.kit-nav{display:flex;gap:.4rem;flex-wrap:wrap;margin-block:1rem}.kit-nav a[a
 .kit-hero{margin-block:1.1rem;padding:clamp(1rem,3vw,2rem);background:var(--light);border:1px solid var(--line);border-radius:20px}.kit-hero h1{margin-block-end:.4rem}.kit-hero .lead{margin:0}
 .toolbar{display:flex;align-items:center;gap:.8rem;margin-block:1rem;flex-wrap:wrap}.toolbar input{width:min(100%,27rem);padding:.6rem .75rem;border-radius:9px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
 .kit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-block:0 2rem;align-items:start}.kit-card{padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--white);min-width:0}.kit-card[hidden]{display:none}.kit-card h2{margin:0}.kit-meta,.copy-status{font-size:.9rem;color:var(--muted)}.kit-card summary{cursor:pointer;color:var(--green);font-weight:700}.kit-card p{margin-block:.35rem .7rem}.resource-body{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);padding:.8rem;border-radius:8px;font:inherit;font-size:.93rem;unicode-bidi:plaintext}.kit-actions,.related{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-block:.6rem}.tag{font-size:.8rem;padding:.2rem .5rem;background:var(--light);border-radius:20px;display:inline-block;margin-block:.25rem .5rem}.mark{width:36px;height:36px;flex:none}@media(max-width:42rem){.kit-grid{grid-template-columns:1fr}}
-</style></head>
-<body data-title-en="Templates" data-title-ar="القوالب"><header><div class="wrap top">
-<a class="brand" data-local href="./"><img class="mark" src="./skills-logo.svg" width="36" height="36" alt=""><bdi  data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a>
+</style>
+<link rel="stylesheet" href="./workkit-theme.css?v=navy1">
+</head>
+<body class="kit-page" data-title-en="Templates" data-title-ar="القوالب"><header><div class="wrap top">
+<a class="brand" data-local href="./"><img class="mark" src="./skills-logo.svg?v=2" width="36" height="36" alt=""><bdi  data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a>
 <a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header><main class="wrap">
-<nav class="kit-nav"><a class="chip" data-local href="./skill-catalog.html" data-en="Skills" data-ar="المهارات">Skills</a><a class="chip" data-local href="./templates.html" aria-current="page" data-en="Templates" data-ar="القوالب">Templates</a><a class="chip" data-local href="./workflows.html" data-en="Workflows" data-ar="مسارات العمل">Workflows</a><a class="chip" data-local href="./agents.html" data-en="Agents" data-ar="الوكلاء">Agents</a></nav>
+<nav class="kit-nav"><a class="chip" data-local href="./skill-catalog.html" data-en="Skills" data-ar="المهارات">Skills</a><a class="chip" data-local href="./prompts.html" data-en="Prompts" data-ar="البرومبتات">Prompts</a><a class="chip" data-local href="./templates.html" aria-current="page" data-en="Templates" data-ar="القوالب">Templates</a><a class="chip" data-local href="./workflows.html" data-en="Workflows" data-ar="مسارات العمل">Workflows</a><a class="chip" data-local href="./agents.html" data-en="Agents" data-ar="الوكلاء">Agents</a></nav>
 <section class="kit-hero"><h1  data-en="Templates" data-ar="القوالب">Templates</h1><p class="lead" data-en="Ready-to-copy files and forms you can fill in." data-ar="نماذج جاهزة للنسخ والتعبئة بدل البدء من الصفر.">Ready-to-copy files and forms you can fill in.</p></section>
 <div class="toolbar"><label class="sr" for="search-kit" data-en="Search resources" data-ar="ابحث في الموارد">Search resources</label><input type="search" id="search-kit" dir="auto"><span id="result-count" class="kit-meta" aria-live="polite"></span></div>
 <p id="empty" hidden data-en="No matching resources." data-ar="مافيش موارد مطابقة.">No matching resources.</p>

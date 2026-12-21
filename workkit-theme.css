@@ -1,0 +1,27 @@
+:root{
+ color-scheme:light;
+ --paper:#f6f2eb;--white:#fffdf9;--surface:#fffdf9;--ink:#182b45;
+ --muted:#4c5869;--line:#d9d4ca;--accent:#23476a;--green:#23476a;
+ --light:#e9eff5;--copper:#854820;--copper-bg:#f4e4d4;
+}
+body{background:var(--paper);color:var(--ink)}
+:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #9c572a;outline-offset:3px}
+.brand{font-weight:800}.brand img,#brand img{display:block}
+.workkit-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,10.75rem),1fr));gap:.65rem}
+.workkit-grid .pick,.kit-card,.card{border-radius:14px;box-shadow:0 2px 7px #182b4508}
+.workkit-grid .pick{border-block-start:3px solid #c28a5c;min-height:6.15rem;padding:.75rem .85rem}
+.workkit-grid strong{font-size:1rem}.workkit-grid small{font-size:.84rem;line-height:1.45}
+.home-page .hero,.kit-page .kit-hero{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(105deg,#e8eff6,#f2ebe0 88%)}
+.home-page .hero::after,.kit-page .kit-hero::after{content:"";position:absolute;z-index:-1;inset-inline-end:clamp(1rem,4vw,3.8rem);inset-block-start:18%;width:clamp(4rem,12vw,11rem);height:62%;transform:skewY(-11deg);border-inline-end:2px solid #be875888;border-block-start:2px solid #be875888;border-radius:15px;box-shadow:9px -9px 0 -7px #be875888;pointer-events:none}
+.home-page .eyebrow,.kit-card .tag,.card .badge{color:var(--copper);background:var(--copper-bg)}
+.home-page .eyebrow{display:inline-block;padding:.25rem .55rem;border-radius:6px;letter-spacing:0}
+.home-page .hero{margin-block:1.5rem 1.25rem}
+.hero input[type=search],.toolbar input,#query,.filters select{border-color:#737e8b}
+.action{background:#182b45;border-color:#182b45;color:#fff}.action:hover{background:#294667}
+.chip:hover,.pick:hover{background:#e8eff6;border-color:#8eabc6}
+.kit-card summary{padding-block:.2rem}.kit-card .resource-body{border-inline-start:3px solid #bd8c63}
+.filters{border-radius:14px}.card .badge{border:0}.card h2 a{color:#23476a}
+.prompt-filter{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-block:0 .35rem}
+.prompt-filter select{border:1px solid #737e8b;border-radius:9px;background:var(--surface);color:var(--ink);padding:.54rem .65rem;font:inherit}
+@media(max-width:35rem){.home-page .hero::after,.kit-page .kit-hero::after{display:none}.home-page .hero{margin-block:1rem 1.1rem}.workkit-grid .pick{min-height:5rem}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
