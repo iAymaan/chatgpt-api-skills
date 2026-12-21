@@ -1,8 +1,8 @@
 # ChatGPT API Skills
 
-An independent open-source collection of 16 Agent Skills for **Codex**, eligible **ChatGPT** workspaces, and developers using the **OpenAI API**. Examples are generic and do not rely on any private project or user data.
+An independent open-source collection of 17 Agent Skills for **Codex**, eligible **ChatGPT** workspaces, and developers using the **OpenAI API**. Examples are generic and do not rely on any private project or user data.
 
-**[Download the complete v0.5.0 source package](./ChatGPT-API-Skills-v0.5.0.zip)** · Apache-2.0
+**[Download the complete v0.6.0 source package](./ChatGPT-API-Skills-v0.6.0.zip)** · Apache-2.0
 
 | Skill | Download | Purpose |
 |---|---|---|
@@ -22,6 +22,7 @@ An independent open-source collection of 16 Agent Skills for **Codex**, eligible
 | Debugging evidence | [ZIP](./chatgpt-debug-proof.zip) | Record what failed before the fix and what actually passed afterward. |
 | Batch recovery | [ZIP](./openai-batch-recovery.zip) | Match Batch API results to original requests and prepare an offline review file for explicit expirations. |
 | Lesson to game | [ZIP](./lesson-to-game.zip) | Turn a lesson into a playable game with feedback and rewind. |
+| Response contract | [ZIP](./openai-response-contract.zip) | Hold refusals, incomplete output, invalid JSON, and failed business checks before saving records. |
 
 [Open the bilingual catalog website](https://iaymaan.github.io/chatgpt-api-skills/) · [Try the lesson game](https://iaymaan.github.io/chatgpt-api-skills/lesson-game-demo.html) · [Game-Anything upstream reference](https://github.com/HKUDS/Game-Anything/tree/bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d)
 
@@ -29,7 +30,7 @@ See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to
 
 ## GitHub skills reference | مرجع المهارات
 
-**[10,417 entries across 71 upstream GitHub repositories and this project](./CATALOG.md)**. This catalog snapshot includes **16 project skills**, **5 reviewed and licensed mirrors**, and **10,399 upstream links**.
+The [live catalog](./skill-catalog.html) lists **10,421 entries**: **17 project skills**, **5 licensed mirrors**, and **10,399 upstream links**. The [research notes](./CATALOG.md) describe an earlier snapshot.
 
 - [Search the Arabic/English catalog online](https://iaymaan.github.io/chatgpt-api-skills/) or [download the offline HTML](./skill-catalog.html).
 - [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md) · [Earlier 10,417-entry toolkit snapshot](./Skill-Catalog-Toolkit.zip)
@@ -49,4 +50,4 @@ API examples need a separate OpenAI project key for live requests. The package w
 
 ## بالعربي
 
-الحزمة مفتوحة لأي مطوّر، وفيها 16 مهارة وأمثلة عامة. نزّل ملف المصدر الكامل وفكّه للتثبيت في Codex. لو عندك خيار رفع المهارات داخل ChatGPT، نزّل ZIP المهارة المطلوبة من الجدول. لو خيار المهارات غير متاح، فكّ الضغط وأرفق ملف SKILL.md في محادثة عادية كتعليمات للمهمة. ده استخدام يدوي، مش تثبيت دائم. المشروع مستقل وغير تابع لـOpenAI.
+الحزمة مفتوحة لأي مطوّر، وفيها 17 مهارة وأمثلة عامة. نزّل ملف المصدر الكامل وفكّه للتثبيت في Codex. لو عندك خيار رفع المهارات داخل ChatGPT، نزّل ZIP المهارة المطلوبة من الجدول. لو خيار المهارات غير متاح، فكّ الضغط وأرفق ملف SKILL.md في محادثة عادية كتعليمات للمهمة. ده استخدام يدوي، مش تثبيت دائم. المشروع مستقل وغير تابع لـOpenAI.

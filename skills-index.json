@@ -368,6 +368,14 @@
   ],
   "entries": [
     {
+      "name": "openai-response-contract",
+      "source": "iAymaan/chatgpt-api-skills",
+      "path": "skills/openai-response-contract/SKILL.md",
+      "url": "openai-response-contract.zip",
+      "category": "Development & other",
+      "status": "local"
+    },
+    {
       "name": "lesson-to-game",
       "source": "iAymaan/chatgpt-api-skills",
       "path": "skills/lesson-to-game/SKILL.md",
