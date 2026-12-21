@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Follow a sequence with clear inputs, steps and completion checks."><meta name="theme-color" content="#f8f7f2"><title>Workflows | AI Workkit</title>
+<link rel="icon" href="./skills-logo.svg" type="image/svg+xml"><style>
+:root{color-scheme:light;--paper:#f8f7f2;--white:#fffefa;--ink:#152f28;--muted:#4a6158;--line:#d4ded5;--green:#0c5948;--light:#e9f2e9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}a{color:var(--green);text-underline-offset:4px}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #067c65;outline-offset:3px}.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}
+header{border-block-end:1px solid var(--line)}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:64px}.brand{font-weight:750;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.6rem}.mark{width:36px;height:36px;flex:none}.lang{border:1px solid var(--line);background:var(--white);border-radius:24px;color:var(--ink);padding:.35rem .8rem}
+.hero{margin-block:2rem 1.8rem;padding:clamp(1.25rem,4vw,3rem);border:1px solid var(--line);border-radius:24px;background:var(--light)}.eyebrow{font-size:.8rem;letter-spacing:.045em;font-weight:750;margin:0 0 .55rem;color:var(--green)}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.13;margin:0 0 .65rem;max-width:16ch;letter-spacing:-.035em}html[lang=ar] h1{letter-spacing:normal;max-width:22ch}.lead{color:var(--muted);max-width:55ch;margin:0 0 1.35rem}.search{display:flex;gap:.5rem;max-width:40rem}.search input[type=search]{min-width:0;flex:1;padding:.75rem;border-radius:11px;border:1px solid #a8bcb0;background:var(--white);color:var(--ink);font-size:16px}.action{background:var(--green);color:white;border:1px solid var(--green);border-radius:11px;padding:.65rem 1.05rem;font-weight:700;white-space:nowrap}.action:hover{background:#073e34}.all{margin-block:.85rem 0;font-size:.94rem;font-weight:650}
+h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{display:flex;gap:.5rem;flex-wrap:wrap}.chip{padding:.42rem .78rem;background:var(--white);border:1px solid var(--line);border-radius:100px;text-decoration:none;color:var(--ink);font-size:.91rem}.chip:hover,.pick:hover{border-color:var(--green);background:var(--light)}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}.pick{display:block;padding:.75rem .9rem;background:var(--white);border:1px solid var(--line);border-radius:12px;text-decoration:none}.pick strong{display:block}.pick small{display:block;color:var(--muted);margin-block-start:.15rem}footer{display:flex;gap:.65rem 1.25rem;flex-wrap:wrap;border-block-start:1px solid var(--line);padding-block:1rem 1.6rem;font-size:.9rem}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:36rem){.hero{margin-block:1rem 1.3rem;border-radius:18px}.picks{grid-template-columns:1fr}.section{margin-block-end:1.25rem}}
+
+nav.kit-nav{display:flex;gap:.4rem;flex-wrap:wrap;margin-block:1rem}.kit-nav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+.kit-hero{margin-block:1.1rem;padding:clamp(1rem,3vw,2rem);background:var(--light);border:1px solid var(--line);border-radius:20px}.kit-hero h1{margin-block-end:.4rem}.kit-hero .lead{margin:0}
+.toolbar{display:flex;align-items:center;gap:.8rem;margin-block:1rem;flex-wrap:wrap}.toolbar input{width:min(100%,27rem);padding:.6rem .75rem;border-radius:9px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
+.kit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-block:0 2rem;align-items:start}.kit-card{padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--white);min-width:0}.kit-card[hidden]{display:none}.kit-card h2{margin:0}.kit-meta,.copy-status{font-size:.9rem;color:var(--muted)}.kit-card summary{cursor:pointer;color:var(--green);font-weight:700}.kit-card p{margin-block:.35rem .7rem}.resource-body{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);padding:.8rem;border-radius:8px;font:inherit;font-size:.93rem;unicode-bidi:plaintext}.kit-actions,.related{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-block:.6rem}.tag{font-size:.8rem;padding:.2rem .5rem;background:var(--light);border-radius:20px;display:inline-block;margin-block:.25rem .5rem}.mark{width:36px;height:36px;flex:none}@media(max-width:42rem){.kit-grid{grid-template-columns:1fr}}
+</style></head>
+<body data-title-en="Workflows" data-title-ar="مسارات العمل"><header><div class="wrap top">
+<a class="brand" data-local href="./"><img class="mark" src="./skills-logo.svg" width="36" height="36" alt=""><bdi  data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a>
+<a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header><main class="wrap">
+<nav class="kit-nav"><a class="chip" data-local href="./skill-catalog.html" data-en="Skills" data-ar="المهارات">Skills</a><a class="chip" data-local href="./templates.html" data-en="Templates" data-ar="القوالب">Templates</a><a class="chip" data-local href="./workflows.html" aria-current="page" data-en="Workflows" data-ar="مسارات العمل">Workflows</a><a class="chip" data-local href="./agents.html" data-en="Agents" data-ar="الوكلاء">Agents</a></nav>
+<section class="kit-hero"><h1  data-en="Workflows" data-ar="مسارات العمل">Workflows</h1><p class="lead" data-en="Follow a sequence with clear inputs, steps and completion checks." data-ar="خطوات مترتبة من المدخلات لحد النتيجة وطريقة التحقق.">Follow a sequence with clear inputs, steps and completion checks.</p></section>
+<div class="toolbar"><label class="sr" for="search-kit" data-en="Search resources" data-ar="ابحث في الموارد">Search resources</label><input type="search" id="search-kit" dir="auto"><span id="result-count" class="kit-meta" aria-live="polite"></span></div>
+<p id="empty" hidden data-en="No matching resources." data-ar="مافيش موارد مطابقة.">No matching resources.</p>
+<div class="kit-grid" id="kit"><article class="kit-card" id="rtl-page-check" data-search="rtl-page-check Review an Arabic Web Page راجع صفحة عربية قبل النشر Check direction, mixed text, mobile layout, and a real interaction. يفحص الاتجاه والنص المختلط والموبايل وتفاعلًا فعليًا."><span class="tag" data-en="Step-by-step recipe" data-ar="خطوات قابلة للتطبيق">Step-by-step recipe</span><h2  data-en="Review an Arabic Web Page" data-ar="راجع صفحة عربية قبل النشر">Review an Arabic Web Page</h2><p  data-en="Check direction, mixed text, mobile layout, and a real interaction." data-ar="يفحص الاتجاه والنص المختلط والموبايل وتفاعلًا فعليًا.">Check direction, mixed text, mobile layout, and a real interaction.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="Input: an Arabic page and an English equivalent when available.
+
+1. Check the Arabic document language and RTL direction; compare shared layout with English.
+2. Inspect Arabic text beside IDs, URLs, dates, and English product names.
+3. At mobile width, look for clipped text, overflow, and overlapping controls.
+4. Use one real search, filter, or form action and note expected vs observed results.
+5. Report issues with location, evidence, severity, and reproduction steps. Mark untested items.
+
+Done when both locales preserve content and navigation, and the recorded interaction works." data-ar="المدخل: صفحة عربية ونسخة إنجليزية مقابلة إن وجدت.
+
+1. افحص لغة المستند واتجاه RTL، وقارن التخطيط بالإنجليزية.
+2. افحص ترتيب العربي بجوار المعرّفات والروابط والتواريخ والأسماء الأجنبية.
+3. على عرض الموبايل، راقب القص والعناصر المتداخلة والتمرير العرضي غير المقصود.
+4. جرّب بحثًا أو فلترًا أو إجراءً فعليًا وسجّل المتوقع وما ظهر.
+5. اكتب العيوب حسب الشدة، مع المكان والدليل وخطوات التكرار. ميّز ما لم تختبره.
+
+الاكتمال: المحتوى والتنقل سليمين في اللغتين والتفاعل المسجل ينجح.">Input: an Arabic page and an English equivalent when available.
+
+1. Check the Arabic document language and RTL direction; compare shared layout with English.
+2. Inspect Arabic text beside IDs, URLs, dates, and English product names.
+3. At mobile width, look for clipped text, overflow, and overlapping controls.
+4. Use one real search, filter, or form action and note expected vs observed results.
+5. Report issues with location, evidence, severity, and reproduction steps. Mark untested items.
+
+Done when both locales preserve content and navigation, and the recorded interaction works.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span  data-en="Related skills:" data-ar="مهارات مرتبطة:">Related skills:</span><a class="chip" data-local href="./skill-catalog.html?q=chatgpt-webapp-checks"><bdi>chatgpt-webapp-checks</bdi></a><a class="chip" data-local href="./skill-catalog.html?q=verification-before-completion"><bdi>verification-before-completion</bdi></a></div></details></article><article class="kit-card" id="brief-to-lesson" data-search="brief-to-lesson Turn a Brief into a Lesson حوّل موجزًا إلى درس Go from the brief to a lesson plan and a matching assessment. يحوّل الموجز لخطة تدريس وتقييم يقيس نفس الأهداف."><span class="tag" data-en="Step-by-step recipe" data-ar="خطوات قابلة للتطبيق">Step-by-step recipe</span><h2  data-en="Turn a Brief into a Lesson" data-ar="حوّل موجزًا إلى درس">Turn a Brief into a Lesson</h2><p  data-en="Go from the brief to a lesson plan and a matching assessment." data-ar="يحوّل الموجز لخطة تدريس وتقييم يقيس نفس الأهداف.">Go from the brief to a lesson plan and a matching assessment.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="Input: topic, learner level, session length, and permitted materials.
+
+1. Write 2–3 observable objectives.
+2. Draft an opening check, a guided example, independent practice, and an exit ticket.
+3. Map every question to one objective and put answers in a separate section.
+4. Estimate total class time; cut one activity if it exceeds the session.
+5. Flag materials or permissions that must be confirmed before class.
+
+Output: a timed plan plus printable questions and answer key." data-ar="المدخل: الموضوع، مستوى الطلبة، زمن الحصة، والمواد المسموح بها.
+
+1. اكتب 2–3 أهداف قابلة للملاحظة.
+2. جهّز سؤالًا تمهيديًا ومثالًا موجّهًا ونشاطًا مستقلًا وتذكرة خروج.
+3. اربط كل سؤال بهدف واحد وضع الإجابات في جزء منفصل.
+4. اجمع زمن الأنشطة واحذف نشاطًا لو تجاوزت زمن الحصة.
+5. حدّد المواد أو الموافقات اللي لازم تتأكد منها قبل الدرس.
+
+الناتج: خطة بالتوقيت وأسئلة للطباعة ومفتاح إجابة.">Input: topic, learner level, session length, and permitted materials.
+
+1. Write 2–3 observable objectives.
+2. Draft an opening check, a guided example, independent practice, and an exit ticket.
+3. Map every question to one objective and put answers in a separate section.
+4. Estimate total class time; cut one activity if it exceeds the session.
+5. Flag materials or permissions that must be confirmed before class.
+
+Output: a timed plan plus printable questions and answer key.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span  data-en="Related skills:" data-ar="مهارات مرتبطة:">Related skills:</span><a class="chip" data-local href="./skill-catalog.html?q=isd-assessment-blueprint"><bdi>isd-assessment-blueprint</bdi></a><a class="chip" data-local href="./skill-catalog.html?q=lesson-to-game"><bdi>lesson-to-game</bdi></a></div></details></article><article class="kit-card" id="spreadsheet-cleanup" data-search="spreadsheet-cleanup Clean a Spreadsheet Safely نظّف جدول بيانات بدون فقد Protect original rows and quantify every adjustment. يحافظ على البيانات الأصلية ويوضح عدد التغييرات."><span class="tag" data-en="Step-by-step recipe" data-ar="خطوات قابلة للتطبيق">Step-by-step recipe</span><h2  data-en="Clean a Spreadsheet Safely" data-ar="نظّف جدول بيانات بدون فقد">Clean a Spreadsheet Safely</h2><p  data-en="Protect original rows and quantify every adjustment." data-ar="يحافظ على البيانات الأصلية ويوضح عدد التغييرات.">Protect original rows and quantify every adjustment.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="Input: a copy of a workbook or CSV, plus intended column meanings.
+
+1. Record row and column totals and preserve the original.
+2. Check separator, encoding, missing values, and mixed types. Treat IDs as text, preserving leading zeros.
+3. Define a duplicate key with the owner; if none is agreed, flag candidates without dropping rows.
+4. Apply changes only to the copy; add a change log and reconciliation counts.
+5. Open the result in the intended app and check sample Arabic text, IDs, and totals." data-ar="المدخل: نسخة من المصنف أو CSV ومعنى الأعمدة المطلوب.
+
+1. سجّل عدد الصفوف والأعمدة واحتفظ بالأصل.
+2. افحص الفاصل والترميز والفراغات وأنواع القيم. تعامل مع المعرفات كنص للحفاظ على الأصفار الأولى.
+3. حدّد مفتاح التكرار مع صاحب الملف؛ من غير اتفاق علّم الحالات المحتملة ولا تحذف صفوفًا.
+4. نفّذ على النسخة فقط واكتب سجلًا للتغييرات ومقارنةً للأعداد.
+5. افتح النتيجة في البرنامج المطلوب وراجع عينة من العربي والمعرّفات والإجماليات.">Input: a copy of a workbook or CSV, plus intended column meanings.
+
+1. Record row and column totals and preserve the original.
+2. Check separator, encoding, missing values, and mixed types. Treat IDs as text, preserving leading zeros.
+3. Define a duplicate key with the owner; if none is agreed, flag candidates without dropping rows.
+4. Apply changes only to the copy; add a change log and reconciliation counts.
+5. Open the result in the intended app and check sample Arabic text, IDs, and totals.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span  data-en="Related skills:" data-ar="مهارات مرتبطة:">Related skills:</span><a class="chip" data-local href="./skill-catalog.html?q=chatgpt-office-review"><bdi>chatgpt-office-review</bdi></a></div></details></article><article class="kit-card" id="small-bug-fix" data-search="small-bug-fix Fix and Verify a Small Bug أصلح خطأ صغير وتحقّق منه Go from a repeatable symptom to verified behavior. ينقل الخطأ من عرض متكرر لحل مختبَر بالأدلة."><span class="tag" data-en="Step-by-step recipe" data-ar="خطوات قابلة للتطبيق">Step-by-step recipe</span><h2  data-en="Fix and Verify a Small Bug" data-ar="أصلح خطأ صغير وتحقّق منه">Fix and Verify a Small Bug</h2><p  data-en="Go from a repeatable symptom to verified behavior." data-ar="ينقل الخطأ من عرض متكرر لحل مختبَر بالأدلة.">Go from a repeatable symptom to verified behavior.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="Input: bug report, relevant files, and an expected behavior.
+
+1. Identify the affected entry point and run the smallest safe reproduction.
+2. Add a regression check that fails before the fix when possible.
+3. Make the smallest focused change; avoid unrelated cleanup.
+4. Run the regression check and the project’s relevant test suite.
+5. Verify the same user-facing path and report verified, failed, and untested claims separately." data-ar="المدخل: تقرير خطأ، الملفات المعنية، والسلوك المتوقع.
+
+1. حدّد نقطة الدخول وجرّب أصغر حالة آمنة تظهر الخطأ.
+2. أضف اختبارًا يفشل قبل الإصلاح إن أمكن.
+3. اعمل أقل تعديل يحل المشكلة من غير تنظيف خارج النطاق.
+4. شغّل اختبار الحالة والاختبارات الأخرى ذات الصلة.
+5. جرّب نفس المسار اللي يستخدمه الزائر، وافصل ما نجح وما فشل وما لم يُختبر.">Input: bug report, relevant files, and an expected behavior.
+
+1. Identify the affected entry point and run the smallest safe reproduction.
+2. Add a regression check that fails before the fix when possible.
+3. Make the smallest focused change; avoid unrelated cleanup.
+4. Run the regression check and the project’s relevant test suite.
+5. Verify the same user-facing path and report verified, failed, and untested claims separately.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div><div class="related"><span  data-en="Related skills:" data-ar="مهارات مرتبطة:">Related skills:</span><a class="chip" data-local href="./skill-catalog.html?q=test-driven-development"><bdi>test-driven-development</bdi></a><a class="chip" data-local href="./skill-catalog.html?q=chatgpt-debug-proof"><bdi>chatgpt-debug-proof</bdi></a></div></details></article></div>
+<footer><a data-local href="./"><span  data-en="Back to home" data-ar="الصفحة الرئيسية">Back to home</span></a><a href="https://github.com/iAymaan/chatgpt-api-skills">GitHub</a></footer>
+</main><script>
+const ar=new URLSearchParams(location.search).get('lang')==='ar', loc=ar?'ar':'en';
+document.documentElement.lang=loc;document.documentElement.dir=ar?'rtl':'ltr';
+document.title=(ar?document.body.dataset.titleAr:document.body.dataset.titleEn)+' | '+(ar?'عُدّة AI':'AI Workkit');
+for(const el of document.querySelectorAll('[data-en][data-ar]')) el.textContent=el.dataset[loc];
+for(const el of document.querySelectorAll('a[data-local]')){const u=new URL(el.getAttribute('href'),location.href);u.searchParams.set('lang',loc);el.href=u.href;}
+const l=document.getElementById('language'), other=new URL(location.href);other.searchParams.set('lang',ar?'en':'ar');l.href=other.href;l.lang=ar?'en':'ar';l.textContent=ar?'English':'العربية';
+const search=document.getElementById('search-kit'), cards=[...document.querySelectorAll('.kit-card')];
+search.placeholder=ar?'ابحث بالاسم أو الوصف':'Search by name or description';
+function normalize(s){return s.normalize('NFKC').normalize('NFD').replace(/\p{M}/gu,'').replace(/[أإآٱ]/g,'ا').toLocaleLowerCase().trim();}
+function filter(){const q=normalize(search.value);let n=0;
+ for(const c of cards){c.hidden=!!q&&!normalize(c.dataset.search).includes(q);if(!c.hidden)n++}
+ document.getElementById('empty').hidden=n>0;
+ document.getElementById('result-count').textContent=ar? n+' من '+cards.length : n+' of '+cards.length;
+}
+search.value=new URLSearchParams(location.search).get('q')||'';search.addEventListener('input',filter);filter();
+document.getElementById('kit').addEventListener('click',async e=>{
+ const b=e.target.closest('.copy');if(!b)return;
+ const c=b.closest('.kit-card'), txt=c.querySelector('.resource-body').textContent;
+ const status=c.querySelector('.copy-status');
+ try{await navigator.clipboard.writeText(txt);status.textContent=ar?'تم النسخ':'Copied';}
+ catch{const sel=getSelection(), range=document.createRange();range.selectNodeContents(c.querySelector('.resource-body'));sel.removeAllRanges();sel.addRange(range);status.textContent=ar?'حددنا النص؛ انسخه يدويًا أو نزّله.':'Text selected. Copy it manually or use Download.';}
+});
+for(const card of cards){
+ const body=card.querySelector('.resource-body'), a=card.querySelector('.download');
+ const md='# '+card.querySelector('h2').textContent+'\n\n'+body.textContent;
+ a.href='data:text/markdown;charset=utf-8,'+encodeURIComponent(md);a.download=card.id+'-'+loc+'.md';
+}
+</script></body></html>

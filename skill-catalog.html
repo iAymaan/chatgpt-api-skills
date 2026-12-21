@@ -40,7 +40,7 @@ aside li{margin-block:.35rem}
 </head>
 <body>
 <div class="wrap">
-<header><a id="brand" href="./" aria-label="ChatGPT API Skills home" style="display:inline-flex;align-items:center;gap:.55rem"><img src="./skills-logo.svg" width="34" height="34" alt="">ChatGPT API Skills</a><button type="button" id="language" lang="ar">العربية</button></header>
+<header><a id="brand" href="./" aria-label="AI Workkit home" style="display:inline-flex;align-items:center;gap:.55rem"><img src="./skills-logo.svg" width="34" height="34" alt=""><bdi id="workkit-name">AI Workkit</bdi></a><button type="button" id="language" lang="ar">العربية</button></header>
 <main>
 <section class="hero"><h1 id="heading">Agent skills directory</h1><p id="subtitle">Browse portable skills and pinned upstream references. A reference is a link, not an installed or redistributed skill.</p></section>
 <p><a id="home" href="./">Back to home</a></p>
@@ -177,8 +177,9 @@ function localize() {
  byId('description-coverage').textContent=rtl
    ? descriptionCount+' من '+data.entries.length+' مدخلًا لها وصف بالعربي والإنجليزي. الباقي روابط للمصادر.'
    : descriptionCount+' of '+data.entries.length+' entries have Arabic and English descriptions. The rest link to their sources.';
+ byId('workkit-name').textContent=rtl?'عُدّة AI':'AI Workkit';
  byId('home').textContent=rtl?'الصفحة الرئيسية':'Back to home';
- byId('brand').setAttribute('aria-label',rtl?'الصفحة الرئيسية لدليل المهارات':'ChatGPT API Skills home');
+ byId('brand').setAttribute('aria-label',rtl?'الصفحة الرئيسية لعُدّة AI':'AI Workkit home');
  for(const id of ['brand','home']) byId(id).href=rtl?'./?lang=ar':'./';
  byId('language').lang=ui.other; byId('language').textContent=ui.next;
  const values = key => [...new Set(data.entries.map(row=>row[key]))].sort((a,b)=>a.localeCompare(b,lang));

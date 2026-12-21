@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Browse a bilingual directory of skills for ChatGPT, Codex and the OpenAI API.">
+<meta name="description" content="A bilingual library of AI skills, templates, workflows and agent profiles.">
 <meta name="theme-color" content="#f8f7f2">
-<title>ChatGPT API Skills</title>
+<title>AI Workkit | Skills, templates, workflows and agents</title>
 <link rel="icon" href="./skills-logo.svg" type="image/svg+xml">
 <style>
 :root{color-scheme:light;--paper:#f8f7f2;--white:#fffefa;--ink:#152f28;--muted:#4a6158;--line:#d4ded5;--green:#0c5948;--light:#e9f2e9}
@@ -15,21 +15,26 @@ header{border-block-end:1px solid var(--line)}.top{display:flex;justify-content:
 h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{display:flex;gap:.5rem;flex-wrap:wrap}.chip{padding:.42rem .78rem;background:var(--white);border:1px solid var(--line);border-radius:100px;text-decoration:none;color:var(--ink);font-size:.91rem}.chip:hover,.pick:hover{border-color:var(--green);background:var(--light)}
 .picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}.pick{display:block;padding:.75rem .9rem;background:var(--white);border:1px solid var(--line);border-radius:12px;text-decoration:none}.pick strong{display:block}.pick small{display:block;color:var(--muted);margin-block-start:.15rem}footer{display:flex;gap:.65rem 1.25rem;flex-wrap:wrap;border-block-start:1px solid var(--line);padding-block:1rem 1.6rem;font-size:.9rem}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:36rem){.hero{margin-block:1rem 1.3rem;border-radius:18px}.picks{grid-template-columns:1fr}.section{margin-block-end:1.25rem}}
+.workkit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}@media(max-width:45rem){.workkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:24rem){.workkit-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<header><div class="wrap top"><a class="brand" href="./"><img class="mark" src="./skills-logo.svg" width="36" height="36" alt="">ChatGPT API Skills</a><a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header>
+<header><div class="wrap top"><a class="brand" href="./"><img class="mark" src="./skills-logo.svg" width="36" height="36" alt=""><bdi data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a><a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header>
 <main class="wrap">
 <section class="hero">
-<p class="eyebrow" data-t="eyebrow">Community skill directory</p>
-<h1 data-t="title">Find the skill you need.</h1>
-<p class="lead" data-t="lead">Explore skills for ChatGPT, Codex, and the OpenAI API. Search by name or start with a category.</p>
+<p class="eyebrow" data-t="eyebrow">Bilingual AI resource library</p>
+<h1 data-t="title">Find the right AI resource.</h1>
+<p class="lead" data-t="lead">Explore skills, fill-in templates, step-by-step workflows, and agent profiles in one place.</p>
 <form class="search" action="./skill-catalog.html" method="get" role="search">
 <input type="hidden" name="lang" value="en">
 <label class="sr" for="q" data-t="label">Skill name</label>
 <input id="q" name="q" type="search" dir="auto" placeholder="Try Codex or Game-Anything">
-<button class="action" type="submit" data-t="search">Search</button>
+<button class="action" type="submit" data-t="search">Search skills</button>
 </form>
+</section>
+<section class="section" aria-labelledby="workkit-sections">
+<h2 id="workkit-sections" data-t="library">Explore the workkit</h2>
+<nav class="workkit-grid" aria-label="Library"><a class="pick" data-local href="./skill-catalog.html"><strong data-en="Skills" data-ar="المهارات">Skills</strong><small data-en="Search the full bilingual directory." data-ar="ابحث في فهرس المهارات بالعربي والإنجليزي.">Search the full bilingual directory.</small></a><a class="pick" data-local href="./templates.html"><strong data-en="Templates" data-ar="القوالب">Templates</strong><small data-en="Ready-to-copy files and forms you can fill in." data-ar="نماذج جاهزة للنسخ والتعبئة بدل البدء من الصفر.">Ready-to-copy files and forms you can fill in.</small></a><a class="pick" data-local href="./workflows.html"><strong data-en="Workflows" data-ar="مسارات العمل">Workflows</strong><small data-en="Follow a sequence with clear inputs, steps and completion checks." data-ar="خطوات مترتبة من المدخلات لحد النتيجة وطريقة التحقق.">Follow a sequence with clear inputs, steps and completion checks.</small></a><a class="pick" data-local href="./agents.html"><strong data-en="Agents" data-ar="الوكلاء">Agents</strong><small data-en="Editable instructions for setting up a specialized assistant. No agent runs from this page." data-ar="تعليمات قابلة للتعديل لإعداد مساعد متخصص؛ الموقع لا يشغّل الوكلاء بنفسه.">Editable instructions for setting up a specialized assistant. No agent runs from this page.</small></a></nav>
 </section>
 <section class="section" aria-labelledby="categories">
 <h2 id="categories" data-t="categories">Browse by category</h2>
@@ -56,14 +61,16 @@ h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{displa
 </footer>
 </main>
 <script>
-const t={eyebrow:'دليل مهارات مجتمعي',title:'اعثر على المهارة اللي تحتاجها.',lead:'مهارات لـ ChatGPT وCodex وواجهة OpenAI API. ابحث بالاسم أو ابدأ من قسم.',label:'اسم المهارة',search:'بحث',categories:'تصفّح الأقسام',ai:'الذكاء الاصطناعي والبيانات',dev:'التطوير',web:'الويب والتصميم',docs:'المستندات والمحتوى',testing:'الاختبار والجودة',edu:'التعليم والبحث',featured:'مهارات مختارة',codex:'توفير استهلاك كودكس',codexdesc:'قلّل الشغل غير الضروري في مهام البرمجة.',evals:'اختبار النتائج محليًا',evalsdesc:'قارن مخرجات النماذج من غير استدعاء الـ API.',lesson:'حوّل الدرس إلى لعبة',lessondesc:'جرّب درسًا قصيرًا وارجع عن اختيارك.',download:'نزّل المهارات · v0.5.0'};
+const t={library:"تصفّح العُدّة",eyebrow:'مكتبة موارد للذكاء الاصطناعي',title:'اعثر على المورد اللي تحتاجه.',lead:'مهارات وقوالب جاهزة ومسارات عمل وتعليمات للوكلاء، كلها في مكان واحد.',label:'اسم المهارة',search:'ابحث عن مهارة',categories:'تصفّح الأقسام',ai:'الذكاء الاصطناعي والبيانات',dev:'التطوير',web:'الويب والتصميم',docs:'المستندات والمحتوى',testing:'الاختبار والجودة',edu:'التعليم والبحث',featured:'مهارات مختارة',codex:'توفير استهلاك كودكس',codexdesc:'قلّل الشغل غير الضروري في مهام البرمجة.',evals:'اختبار النتائج محليًا',evalsdesc:'قارن مخرجات النماذج من غير استدعاء الـ API.',lesson:'حوّل الدرس إلى لعبة',lessondesc:'جرّب درسًا قصيرًا وارجع عن اختيارك.',download:'نزّل المهارات · v0.5.0'};
 if(new URLSearchParams(location.search).get('lang')==='ar'){
  document.documentElement.lang='ar'; document.documentElement.dir='rtl';
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t[el.dataset.t]);
+ document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset.ar);
+ document.title='عُدّة AI | مهارات وقوالب ومسارات ووكلاء';
  document.querySelector('[name=lang]').value='ar';
  document.getElementById('q').placeholder='جرّب Codex أو التعليم';
  const l=document.getElementById('language');l.textContent='English';l.lang='en';l.href='./';
- for(const link of document.querySelectorAll('a[href^="./skill-catalog.html"]')){
+ for(const link of document.querySelectorAll('a[href^="./skill-catalog.html"],a[data-local]')){
   const u=new URL(link.href);u.searchParams.set('lang','ar');link.href=u;
  }
 }

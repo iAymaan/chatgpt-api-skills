@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ready-to-copy files and forms you can fill in."><meta name="theme-color" content="#f8f7f2"><title>Templates | AI Workkit</title>
+<link rel="icon" href="./skills-logo.svg" type="image/svg+xml"><style>
+:root{color-scheme:light;--paper:#f8f7f2;--white:#fffefa;--ink:#152f28;--muted:#4a6158;--line:#d4ded5;--green:#0c5948;--light:#e9f2e9}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}a{color:var(--green);text-underline-offset:4px}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #067c65;outline-offset:3px}.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}
+header{border-block-end:1px solid var(--line)}.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:64px}.brand{font-weight:750;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:.6rem}.mark{width:36px;height:36px;flex:none}.lang{border:1px solid var(--line);background:var(--white);border-radius:24px;color:var(--ink);padding:.35rem .8rem}
+.hero{margin-block:2rem 1.8rem;padding:clamp(1.25rem,4vw,3rem);border:1px solid var(--line);border-radius:24px;background:var(--light)}.eyebrow{font-size:.8rem;letter-spacing:.045em;font-weight:750;margin:0 0 .55rem;color:var(--green)}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.13;margin:0 0 .65rem;max-width:16ch;letter-spacing:-.035em}html[lang=ar] h1{letter-spacing:normal;max-width:22ch}.lead{color:var(--muted);max-width:55ch;margin:0 0 1.35rem}.search{display:flex;gap:.5rem;max-width:40rem}.search input[type=search]{min-width:0;flex:1;padding:.75rem;border-radius:11px;border:1px solid #a8bcb0;background:var(--white);color:var(--ink);font-size:16px}.action{background:var(--green);color:white;border:1px solid var(--green);border-radius:11px;padding:.65rem 1.05rem;font-weight:700;white-space:nowrap}.action:hover{background:#073e34}.all{margin-block:.85rem 0;font-size:.94rem;font-weight:650}
+h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{display:flex;gap:.5rem;flex-wrap:wrap}.chip{padding:.42rem .78rem;background:var(--white);border:1px solid var(--line);border-radius:100px;text-decoration:none;color:var(--ink);font-size:.91rem}.chip:hover,.pick:hover{border-color:var(--green);background:var(--light)}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}.pick{display:block;padding:.75rem .9rem;background:var(--white);border:1px solid var(--line);border-radius:12px;text-decoration:none}.pick strong{display:block}.pick small{display:block;color:var(--muted);margin-block-start:.15rem}footer{display:flex;gap:.65rem 1.25rem;flex-wrap:wrap;border-block-start:1px solid var(--line);padding-block:1rem 1.6rem;font-size:.9rem}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:36rem){.hero{margin-block:1rem 1.3rem;border-radius:18px}.picks{grid-template-columns:1fr}.section{margin-block-end:1.25rem}}
+
+nav.kit-nav{display:flex;gap:.4rem;flex-wrap:wrap;margin-block:1rem}.kit-nav a[aria-current=page]{background:var(--green);color:#fff;border-color:var(--green)}
+.kit-hero{margin-block:1.1rem;padding:clamp(1rem,3vw,2rem);background:var(--light);border:1px solid var(--line);border-radius:20px}.kit-hero h1{margin-block-end:.4rem}.kit-hero .lead{margin:0}
+.toolbar{display:flex;align-items:center;gap:.8rem;margin-block:1rem;flex-wrap:wrap}.toolbar input{width:min(100%,27rem);padding:.6rem .75rem;border-radius:9px;border:1px solid var(--line);background:var(--white);color:var(--ink)}
+.kit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin-block:0 2rem;align-items:start}.kit-card{padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--white);min-width:0}.kit-card[hidden]{display:none}.kit-card h2{margin:0}.kit-meta,.copy-status{font-size:.9rem;color:var(--muted)}.kit-card summary{cursor:pointer;color:var(--green);font-weight:700}.kit-card p{margin-block:.35rem .7rem}.resource-body{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);padding:.8rem;border-radius:8px;font:inherit;font-size:.93rem;unicode-bidi:plaintext}.kit-actions,.related{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-block:.6rem}.tag{font-size:.8rem;padding:.2rem .5rem;background:var(--light);border-radius:20px;display:inline-block;margin-block:.25rem .5rem}.mark{width:36px;height:36px;flex:none}@media(max-width:42rem){.kit-grid{grid-template-columns:1fr}}
+</style></head>
+<body data-title-en="Templates" data-title-ar="القوالب"><header><div class="wrap top">
+<a class="brand" data-local href="./"><img class="mark" src="./skills-logo.svg" width="36" height="36" alt=""><bdi  data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a>
+<a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header><main class="wrap">
+<nav class="kit-nav"><a class="chip" data-local href="./skill-catalog.html" data-en="Skills" data-ar="المهارات">Skills</a><a class="chip" data-local href="./templates.html" aria-current="page" data-en="Templates" data-ar="القوالب">Templates</a><a class="chip" data-local href="./workflows.html" data-en="Workflows" data-ar="مسارات العمل">Workflows</a><a class="chip" data-local href="./agents.html" data-en="Agents" data-ar="الوكلاء">Agents</a></nav>
+<section class="kit-hero"><h1  data-en="Templates" data-ar="القوالب">Templates</h1><p class="lead" data-en="Ready-to-copy files and forms you can fill in." data-ar="نماذج جاهزة للنسخ والتعبئة بدل البدء من الصفر.">Ready-to-copy files and forms you can fill in.</p></section>
+<div class="toolbar"><label class="sr" for="search-kit" data-en="Search resources" data-ar="ابحث في الموارد">Search resources</label><input type="search" id="search-kit" dir="auto"><span id="result-count" class="kit-meta" aria-live="polite"></span></div>
+<p id="empty" hidden data-en="No matching resources." data-ar="مافيش موارد مطابقة.">No matching resources.</p>
+<div class="kit-grid" id="kit"><article class="kit-card" id="lab-request" data-search="lab-request Lab Request Register سجل طلبات المختبر Track requests from submission through completion. يتابع طلبات التجارب من التسجيل لحد التنفيذ."><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2  data-en="Lab Request Register" data-ar="سجل طلبات المختبر">Lab Request Register</h2><p  data-en="Track requests from submission through completion." data-ar="يتابع طلبات التجارب من التسجيل لحد التنفيذ.">Track requests from submission through completion.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="# Lab request register
+| Request ID | Cycle / class | Experiment | Requested date | Assigned to | Status | Safety check | Completed date | Evidence |
+|---|---|---|---|---|---|---|---|---|
+| LAB-001 | [cycle / section] | [name] | [YYYY-MM-DD] | [person] | New | Pending review | — | — |
+
+Statuses: New → Scheduled → Completed / Cancelled. Log one experiment per row. Keep the requested date separate from the completion date. Completion requires an actual date or evidence; avoid student names in the shared register." data-ar="# سجل طلبات المختبر
+| رقم الطلب | الحلقة / الشعبة | التجربة | التاريخ المطلوب | المسؤول | الحالة | مراجعة السلامة | تاريخ التنفيذ | الدليل |
+|---|---|---|---|---|---|---|---|---|
+| LAB-001 | [الحلقة / الشعبة] | [اسم التجربة] | [YYYY-MM-DD] | [المسؤول] | جديد | بانتظار المراجعة | — | — |
+
+الحالات: جديد ← مجدول ← منفّذ أو ملغى. اكتب تجربة واحدة في كل صف، ولا تخلط التاريخ المطلوب بتاريخ التنفيذ. لا تستخدم «منفّذ» بدون تاريخ فعلي أو دليل، ولا تضع أسماء الطلبة في السجل المشترك."># Lab request register
+| Request ID | Cycle / class | Experiment | Requested date | Assigned to | Status | Safety check | Completed date | Evidence |
+|---|---|---|---|---|---|---|---|---|
+| LAB-001 | [cycle / section] | [name] | [YYYY-MM-DD] | [person] | New | Pending review | — | — |
+
+Statuses: New → Scheduled → Completed / Cancelled. Log one experiment per row. Keep the requested date separate from the completion date. Completion requires an actual date or evidence; avoid student names in the shared register.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div></details></article><article class="kit-card" id="print-handoff" data-search="print-handoff Print Job Handoff بطاقة تسليم ملف الطباعة Specify finished size, bleed, and proof before sending a design. يحدد المقاس النهائي والقص والبروفة قبل إرسال التصميم."><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2  data-en="Print Job Handoff" data-ar="بطاقة تسليم ملف الطباعة">Print Job Handoff</h2><p  data-en="Specify finished size, bleed, and proof before sending a design." data-ar="يحدد المقاس النهائي والقص والبروفة قبل إرسال التصميم.">Specify finished size, bleed, and proof before sending a design.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="# Print job handoff
+- Job / version: [name / version]
+- Finished size: [width] × [height] cm; orientation: [landscape / portrait]
+- Material and finish: [supplier-confirmed]
+- Bleed / safe margin / hidden area: [supplier-confirmed values]
+- File: [PDF or printer-approved format]; scale: [1:1 or stated scale]
+- Preflight: confirmed trim size, fonts embedded or outlined, Arabic text proofread, image resolution checked at print size.
+- Approval: [proof link and sign-off]. Unverified fields remain PENDING." data-ar="# بطاقة تسليم ملف الطباعة
+- اسم العمل والإصدار: [الاسم / الإصدار]
+- المقاس النهائي: [العرض] × [الارتفاع] سم؛ الاتجاه: [أفقي / رأسي]
+- الخامة والتشطيب: [حسب تأكيد المطبعة]
+- امتداد الطباعة وهامش الأمان وأي مساحة مخفية: [قيم تؤكدها المطبعة]
+- الصيغة: [PDF أو الصيغة المعتمدة]؛ المقياس: [1:1 أو النسبة المحددة]
+- فحص قبل التسليم: المقاس صحيح، الخطوط مضمّنة أو محوّلة لمسارات، العربي مراجع، ودقة الصور محسوبة عند حجم الطباعة.
+- الاعتماد: [رابط البروفة وموافقة المراجع]. اترك أي خانة غير مؤكدة «قيد التأكيد»."># Print job handoff
+- Job / version: [name / version]
+- Finished size: [width] × [height] cm; orientation: [landscape / portrait]
+- Material and finish: [supplier-confirmed]
+- Bleed / safe margin / hidden area: [supplier-confirmed values]
+- File: [PDF or printer-approved format]; scale: [1:1 or stated scale]
+- Preflight: confirmed trim size, fonts embedded or outlined, Arabic text proofread, image resolution checked at print size.
+- Approval: [proof link and sign-off]. Unverified fields remain PENDING.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div></details></article><article class="kit-card" id="bug-report" data-search="bug-report Reproducible Bug Report تقرير خطأ قابل لإعادة التجربة Separate setup, observed behavior, and expected behavior. يفصل الإعداد والنتيجة الحالية عن النتيجة المتوقعة."><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2  data-en="Reproducible Bug Report" data-ar="تقرير خطأ قابل لإعادة التجربة">Reproducible Bug Report</h2><p  data-en="Separate setup, observed behavior, and expected behavior." data-ar="يفصل الإعداد والنتيجة الحالية عن النتيجة المتوقعة.">Separate setup, observed behavior, and expected behavior.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="# Bug report
+- Summary: [one observable symptom]
+- Version / environment: [commit, browser, OS]
+- Demo input: [minimal example; no real secrets or personal data]
+- Steps: 1. [action] 2. [action] 3. [observation]
+- Expected: [testable behavior]
+- Observed: [exact result or sanitized error]
+- Frequency: [runs affected / runs attempted]
+- Verification: [what must pass after the fix]
+
+Example: On the Arabic catalog, a two-word query should return the same matching fixture after refresh." data-ar="# تقرير خطأ
+- الملخص: [عرض واحد يمكن ملاحظته]
+- الإصدار والبيئة: [رقم الإصدار، المتصفح، نظام التشغيل]
+- بيانات تجريبية: [أصغر مثال من دون أسرار أو بيانات شخصية]
+- الخطوات: 1. [إجراء] 2. [إجراء] 3. [ما ظهر]
+- المتوقع: [سلوك يمكن اختباره]
+- الفعلي: [النتيجة أو رسالة الخطأ بعد إزالة البيانات الخاصة]
+- التكرار: [مرات الظهور / المحاولات]
+- التحقق: [الاختبار الذي يجب أن ينجح بعد الإصلاح]
+
+مثال: البحث بكلمتين في الفهرس العربي لازم يرجّع نفس نتيجة الاختبار بعد تحديث الصفحة."># Bug report
+- Summary: [one observable symptom]
+- Version / environment: [commit, browser, OS]
+- Demo input: [minimal example; no real secrets or personal data]
+- Steps: 1. [action] 2. [action] 3. [observation]
+- Expected: [testable behavior]
+- Observed: [exact result or sanitized error]
+- Frequency: [runs affected / runs attempted]
+- Verification: [what must pass after the fix]
+
+Example: On the Arabic catalog, a two-word query should return the same matching fixture after refresh.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div></details></article><article class="kit-card" id="release-checklist" data-search="release-checklist Small Release Checklist قائمة تحقق قبل النشر Make a small deployment reviewable and reversible. ينظم نشر تعديل صغير ويسهّل التراجع عنه."><span class="tag" data-en="Fill-in Markdown" data-ar="نموذج Markdown">Fill-in Markdown</span><h2  data-en="Small Release Checklist" data-ar="قائمة تحقق قبل النشر">Small Release Checklist</h2><p  data-en="Make a small deployment reviewable and reversible." data-ar="ينظم نشر تعديل صغير ويسهّل التراجع عنه.">Make a small deployment reviewable and reversible.</p><details><summary  data-en="Open resource" data-ar="افتح المورد">Open resource</summary><pre class="resource-body" dir="auto" data-en="# Small release checklist
+- [ ] Record base version and exact files in scope.
+- [ ] Test the user-facing path in Arabic and English, including a mobile check.
+- [ ] Verify the deployment, not just the source commit.
+- [ ] Keep a rollback reference: [previous release or commit].
+- [ ] Report what passed, what was not tested, and the live link." data-ar="# قائمة تحقق قبل النشر
+- [ ] سجّل الإصدار الحالي والملفات المطلوب تعديلها فقط.
+- [ ] اختبر المسار الذي يستخدمه الزائر بالعربي والإنجليزي، وافحصه على مقاس موبايل.
+- [ ] تحقّق من النشر العام، مش من رفع الملفات فقط.
+- [ ] احتفظ بمرجع للتراجع: [إصدار أو تعديل سابق].
+- [ ] سجّل ما نجح وما لم يُختبر ورابط النسخة المنشورة."># Small release checklist
+- [ ] Record base version and exact files in scope.
+- [ ] Test the user-facing path in Arabic and English, including a mobile check.
+- [ ] Verify the deployment, not just the source commit.
+- [ ] Keep a rollback reference: [previous release or commit].
+- [ ] Report what passed, what was not tested, and the live link.</pre><div class="kit-actions"><button type="button" class="chip copy" data-en="Copy" data-ar="نسخ">Copy</button><a class="chip download" data-en="Download .md" data-ar="تنزيل ‎.md">Download .md</a><span class="copy-status" role="status"></span></div></details></article></div>
+<footer><a data-local href="./"><span  data-en="Back to home" data-ar="الصفحة الرئيسية">Back to home</span></a><a href="https://github.com/iAymaan/chatgpt-api-skills">GitHub</a></footer>
+</main><script>
+const ar=new URLSearchParams(location.search).get('lang')==='ar', loc=ar?'ar':'en';
+document.documentElement.lang=loc;document.documentElement.dir=ar?'rtl':'ltr';
+document.title=(ar?document.body.dataset.titleAr:document.body.dataset.titleEn)+' | '+(ar?'عُدّة AI':'AI Workkit');
+for(const el of document.querySelectorAll('[data-en][data-ar]')) el.textContent=el.dataset[loc];
+for(const el of document.querySelectorAll('a[data-local]')){const u=new URL(el.getAttribute('href'),location.href);u.searchParams.set('lang',loc);el.href=u.href;}
+const l=document.getElementById('language'), other=new URL(location.href);other.searchParams.set('lang',ar?'en':'ar');l.href=other.href;l.lang=ar?'en':'ar';l.textContent=ar?'English':'العربية';
+const search=document.getElementById('search-kit'), cards=[...document.querySelectorAll('.kit-card')];
+search.placeholder=ar?'ابحث بالاسم أو الوصف':'Search by name or description';
+function normalize(s){return s.normalize('NFKC').normalize('NFD').replace(/\p{M}/gu,'').replace(/[أإآٱ]/g,'ا').toLocaleLowerCase().trim();}
+function filter(){const q=normalize(search.value);let n=0;
+ for(const c of cards){c.hidden=!!q&&!normalize(c.dataset.search).includes(q);if(!c.hidden)n++}
+ document.getElementById('empty').hidden=n>0;
+ document.getElementById('result-count').textContent=ar? n+' من '+cards.length : n+' of '+cards.length;
+}
+search.value=new URLSearchParams(location.search).get('q')||'';search.addEventListener('input',filter);filter();
+document.getElementById('kit').addEventListener('click',async e=>{
+ const b=e.target.closest('.copy');if(!b)return;
+ const c=b.closest('.kit-card'), txt=c.querySelector('.resource-body').textContent;
+ const status=c.querySelector('.copy-status');
+ try{await navigator.clipboard.writeText(txt);status.textContent=ar?'تم النسخ':'Copied';}
+ catch{const sel=getSelection(), range=document.createRange();range.selectNodeContents(c.querySelector('.resource-body'));sel.removeAllRanges();sel.addRange(range);status.textContent=ar?'حددنا النص؛ انسخه يدويًا أو نزّله.':'Text selected. Copy it manually or use Download.';}
+});
+for(const card of cards){
+ const body=card.querySelector('.resource-body'), a=card.querySelector('.download');
+ const md='# '+card.querySelector('h2').textContent+'\n\n'+body.textContent;
+ a.href='data:text/markdown;charset=utf-8,'+encodeURIComponent(md);a.download=card.id+'-'+loc+'.md';
+}
+</script></body></html>
