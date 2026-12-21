@@ -4350,7 +4350,8 @@
       "blob_sha": "a5a69839ef4a161131d80b6daef10037a9686f4a",
       "also_at": [
         "https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/productivity/doc-coauthoring/SKILL.md",
-        "https://github.com/w95/awesome-claude-corporate-skills/blob/fa794a30d7eb47037aac4b1e40e24c75bb8617af/09-product-management/doc-coauthoring/SKILL.md"
+        "https://github.com/w95/awesome-claude-corporate-skills/blob/fa794a30d7eb47037aac4b1e40e24c75bb8617af/09-product-management/doc-coauthoring/SKILL.md",
+        "https://github.com/getsentry/skills/blob/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/doc-coauthoring/SKILL.md"
       ]
     },
     {
@@ -15130,16 +15131,6 @@
       "status": "reference",
       "upstream_url": "https://github.com/getsentry/skills/blob/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/django-perf-review/SKILL.md",
       "blob_sha": "ffc264e0b02ce0110d55cfbece839b1f525da310"
-    },
-    {
-      "name": "doc-coauthoring",
-      "source": "getsentry/skills",
-      "path": "skills/doc-coauthoring/SKILL.md",
-      "url": "https://github.com/getsentry/skills/blob/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/doc-coauthoring/SKILL.md",
-      "category": "Development & other",
-      "status": "reference",
-      "upstream_url": "https://github.com/getsentry/skills/blob/c6bfe453920f579a497019f3b03e8adbf182c32d/skills/doc-coauthoring/SKILL.md",
-      "blob_sha": "af42063d76699a7a77bba08ee874ad8a074df9ed"
     },
     {
       "name": "document-api-endpoint",
@@ -67814,7 +67805,10 @@
       "category": "Testing & quality",
       "status": "reference",
       "upstream_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md",
-      "blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d"
+      "blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/systematic-debugging/SKILL.md"
+      ]
     },
     {
       "name": "test-driven-development",
@@ -67824,7 +67818,10 @@
       "category": "Testing & quality",
       "status": "mirrored",
       "upstream_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md",
-      "blob_sha": "46838cc9e893c06259e3bdad0fc2425b36242f15"
+      "blob_sha": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/test-driven-development/SKILL.md"
+      ]
     },
     {
       "name": "using-git-worktrees",
@@ -67844,7 +67841,10 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md",
-      "blob_sha": "069d578445805a28b8dacbf70cdf045e1673def0"
+      "blob_sha": "069d578445805a28b8dacbf70cdf045e1673def0",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/using-superpowers/SKILL.md"
+      ]
     },
     {
       "name": "verification-before-completion",
@@ -73275,16 +73275,6 @@
       "blob_sha": "e95a4013be13d436fca8d633c003be0eae12c849"
     },
     {
-      "name": "remotion-docs",
-      "source": "openai/plugins",
-      "path": "plugins/remotion/skills/remotion-docs/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-docs/SKILL.md",
-      "category": "Documents & content",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-docs/SKILL.md",
-      "blob_sha": "d3667edbe5c9f8aedfcec06fd1ce57a2b3f3b1fb"
-    },
-    {
       "name": "remotion-interactivity",
       "source": "openai/plugins",
       "path": "plugins/remotion/skills/remotion-interactivity/SKILL.md",
@@ -73293,16 +73283,6 @@
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-interactivity/SKILL.md",
       "blob_sha": "691c0a59625fe5f35f4df6d0991b590713242d25"
-    },
-    {
-      "name": "remotion-maps",
-      "source": "openai/plugins",
-      "path": "plugins/remotion/skills/remotion-maps/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-maps/SKILL.md",
-      "category": "Development & other",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-maps/SKILL.md",
-      "blob_sha": "373333b670cb177bb2d30cb6bda85ebafc20aeec"
     },
     {
       "name": "remotion-markup",
@@ -73315,16 +73295,6 @@
       "blob_sha": "5f41e49da564654c5a62ff37ff72e561348c4254"
     },
     {
-      "name": "remotion-multimedia",
-      "source": "openai/plugins",
-      "path": "plugins/remotion/skills/remotion-multimedia/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-multimedia/SKILL.md",
-      "category": "Development & other",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-multimedia/SKILL.md",
-      "blob_sha": "70b76945af8bb0fb1e0691e3f0991879fc7c8e48"
-    },
-    {
       "name": "remotion-render",
       "source": "openai/plugins",
       "path": "plugins/remotion/skills/remotion-render/SKILL.md",
@@ -73333,16 +73303,6 @@
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-render/SKILL.md",
       "blob_sha": "3ec6a89cc4abc3e7b32a8354d6e877db673bc6a3"
-    },
-    {
-      "name": "remotion-saas",
-      "source": "openai/plugins",
-      "path": "plugins/remotion/skills/remotion-saas/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-saas/SKILL.md",
-      "category": "Development & other",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-saas/SKILL.md",
-      "blob_sha": "27f038ac309a9539eb4d4490bc32b31941a7e1b4"
     },
     {
       "name": "remotion-studio",
@@ -74075,16 +74035,6 @@
       "blob_sha": "72480936eae3c0099ac5995e2f9eb3e5ac3f2baf"
     },
     {
-      "name": "supabase-postgres-best-practices",
-      "source": "openai/plugins",
-      "path": "plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md",
-      "category": "Development & other",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md",
-      "blob_sha": "d9ef1949f807d0b41ca85d9a0837ad78bf1c58de"
-    },
-    {
       "name": "swiftpm-macos",
       "source": "openai/plugins",
       "path": "plugins/build-macos-apps/skills/swiftpm-macos/SKILL.md",
@@ -74155,16 +74105,6 @@
       "blob_sha": "c1725c94fb536207100b395a11f440886ee8b315"
     },
     {
-      "name": "systematic-debugging",
-      "source": "openai/plugins",
-      "path": "plugins/superpowers/skills/systematic-debugging/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/systematic-debugging/SKILL.md",
-      "category": "Testing & quality",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/systematic-debugging/SKILL.md",
-      "blob_sha": "095d194ac041502905f15b01d22d294fb94db8b2"
-    },
-    {
       "name": "team-chat",
       "source": "openai/plugins",
       "path": "plugins/zoom/skills/team-chat/SKILL.md",
@@ -74223,16 +74163,6 @@
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/temporal/skills/temporal-serverless/SKILL.md",
       "blob_sha": "54ece146c2d604dcb6ccef4616836a5d94a5465a"
-    },
-    {
-      "name": "test-driven-development",
-      "source": "openai/plugins",
-      "path": "plugins/superpowers/skills/test-driven-development/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/test-driven-development/SKILL.md",
-      "category": "Testing & quality",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/test-driven-development/SKILL.md",
-      "blob_sha": "4320d8879a639d0536c2239bb80c9d7257ad8947"
     },
     {
       "name": "test-triage",
@@ -75093,16 +75023,6 @@
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/using-git-worktrees/SKILL.md",
       "blob_sha": "1381dacb3516b94382dd6ec736ede21ee8ede2b3"
-    },
-    {
-      "name": "using-superpowers",
-      "source": "openai/plugins",
-      "path": "plugins/superpowers/skills/using-superpowers/SKILL.md",
-      "url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/using-superpowers/SKILL.md",
-      "category": "Development & other",
-      "status": "reference",
-      "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/using-superpowers/SKILL.md",
-      "blob_sha": "7ab2eb678f649c8befb94512359ee0b6e9a9a9a4"
     },
     {
       "name": "v0-dev",
@@ -85392,7 +85312,10 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-docs/SKILL.md",
-      "blob_sha": "400243c9a9317f912a4162bd436567bba425438c"
+      "blob_sha": "400243c9a9317f912a4162bd436567bba425438c",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-docs/SKILL.md"
+      ]
     },
     {
       "name": "remotion-elements",
@@ -85432,7 +85355,10 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-maps/SKILL.md",
-      "blob_sha": "bad2fc51ec751406570d291fdb44fcde6cd6eb33"
+      "blob_sha": "bad2fc51ec751406570d291fdb44fcde6cd6eb33",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-maps/SKILL.md"
+      ]
     },
     {
       "name": "remotion-markup",
@@ -85452,7 +85378,10 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-multimedia/SKILL.md",
-      "blob_sha": "ce813199b809c2530746e432a774a6bc3b0d67a3"
+      "blob_sha": "ce813199b809c2530746e432a774a6bc3b0d67a3",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-multimedia/SKILL.md"
+      ]
     },
     {
       "name": "remotion-render",
@@ -85472,7 +85401,10 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-saas/SKILL.md",
-      "blob_sha": "a90779a8100f2c3331f7681febbcb52b98d6347f"
+      "blob_sha": "a90779a8100f2c3331f7681febbcb52b98d6347f",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-saas/SKILL.md"
+      ]
     },
     {
       "name": "remotion-studio",
@@ -99654,7 +99586,10 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase-postgres-best-practices/SKILL.md",
-      "blob_sha": "6400792389dfcc82c81953054e546bd72ebcd259"
+      "blob_sha": "6400792389dfcc82c81953054e546bd72ebcd259",
+      "also_at": [
+        "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md"
+      ]
     },
     {
       "name": "svelte-code-writer",

@@ -1,23 +1,23 @@
 # Catalog sources | مصادر الفهرس
 
-**10,420 entries** across 72 upstream GitHub repositories and this project.
+**10,412 entries** across 72 upstream GitHub repositories and this project.
 
-Source counts exclude exact duplicate SKILL.md blobs; alternate origins are recorded in the JSON.
+Source counts exclude exact duplicate SKILL.md blobs and verified copies of the same skill across distributions; alternate origins are recorded in the JSON.
 Reference-only entries carry no claim of license review, runtime compatibility, or safety to install.
 
 | Source | Distinct listed entries | Licensed mirror entries | Pinned snapshot |
 |---|---:|---:|---|
-| [iAymaan/chatgpt-api-skills](https://github.com/iAymaan/chatgpt-api-skills) | 16 | 0 | Current project bundle |
+| [iAymaan/chatgpt-api-skills](https://github.com/iAymaan/chatgpt-api-skills) | 17 | 0 | Current project bundle |
 | [anthropics/skills](https://github.com/anthropics/skills) | 20 | 2 | [c82f95b](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0) |
 | [cloudflare/skills](https://github.com/cloudflare/skills) | 25 | 0 | [632f781](https://github.com/cloudflare/skills/tree/632f781b4a1f889050af7dbf70e83375135ba1ad) |
-| [getsentry/skills](https://github.com/getsentry/skills) | 32 | 0 | [c6bfe45](https://github.com/getsentry/skills/tree/c6bfe453920f579a497019f3b03e8adbf182c32d) |
+| [getsentry/skills](https://github.com/getsentry/skills) | 31 | 0 | [c6bfe45](https://github.com/getsentry/skills/tree/c6bfe453920f579a497019f3b03e8adbf182c32d) |
 | [github/awesome-copilot](https://github.com/github/awesome-copilot) | 495 | 0 | [ccf3a00](https://github.com/github/awesome-copilot/tree/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b) |
 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6 | 0 | [f4f25e3](https://github.com/google-gemini/gemini-skills/tree/f4f25e3c8b55af599231b0a00f97dfd56d031cb2) |
 | [huggingface/skills](https://github.com/huggingface/skills) | 28 | 0 | [a369959](https://github.com/huggingface/skills/tree/a36995947892afcd42e27f168c9d9962f54ff273) |
 | [MicrosoftDocs/Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills) | 200 | 0 | [4b93b1c](https://github.com/MicrosoftDocs/Agent-Skills/tree/4b93b1c4f5b4e0af1b3f04d121d25c7a3931335b) |
 | [microsoft/skills](https://github.com/microsoft/skills) | 214 | 0 | [a50fc3f](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73) |
 | [obra/superpowers](https://github.com/obra/superpowers) | 15 | 2 | [522986d](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) |
-| [openai/plugins](https://github.com/openai/plugins) | 549 | 0 | [9eb71b6](https://github.com/openai/plugins/tree/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4) |
+| [openai/plugins](https://github.com/openai/plugins) | 541 | 0 | [9eb71b6](https://github.com/openai/plugins/tree/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4) |
 | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | 9 | 0 | [18e8440](https://github.com/vercel-labs/agent-skills/tree/18e8440f8e9eebe072fe1617bf19af957e942a97) |
 | [angular/skills](https://github.com/angular/skills) | 2 | 0 | [f78f1bb](https://github.com/angular/skills/tree/f78f1bb33185bb5a76035ce1b45be626d90188fb) |
 | [apollographql/skills](https://github.com/apollographql/skills) | 15 | 0 | [7bb6475](https://github.com/apollographql/skills/tree/7bb6475737811c4e20d6cee177d582b091ad44e0) |
