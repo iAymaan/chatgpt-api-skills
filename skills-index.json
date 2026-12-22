@@ -404,6 +404,46 @@
       "id": "juliusbrussee/caveman",
       "url": "https://github.com/juliusbrussee/caveman",
       "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97"
+    },
+    {
+      "id": "uizze.sh",
+      "url": "https://uizze.sh/",
+      "commit": ""
+    },
+    {
+      "id": "101-skills/superpowers",
+      "url": "https://github.com/101-skills/superpowers",
+      "commit": "ad7935d9a1972c81b87fa00deb27869b0524e371"
+    },
+    {
+      "id": "larksuite/cli",
+      "url": "https://github.com/larksuite/cli",
+      "commit": "7f640c3ba298099fe0234e110da1b8eab00b5d79"
+    },
+    {
+      "id": "lllllllama/rigorpilot-skills",
+      "url": "https://github.com/lllllllama/rigorpilot-skills",
+      "commit": "47036640f38e06095a97fa35ffefb699df76288b"
+    },
+    {
+      "id": "microsoft/azure-skills",
+      "url": "https://github.com/microsoft/azure-skills",
+      "commit": "c1ec25e7d32522928a97abf20247435bb4773378"
+    },
+    {
+      "id": "uizze/uizze",
+      "url": "https://github.com/uizze/uizze",
+      "commit": "f313e5720d0f1c439f1733d66d48a5f71c6100c8"
+    },
+    {
+      "id": "flowkit-labs/skills",
+      "url": "https://github.com/flowkit-labs/skills",
+      "commit": "90c852bee7aaf90a914b0ac066264a12690ed8ac"
+    },
+    {
+      "id": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "commit": "b2798e07c26b91b03f904fa5131fb76ee8c831e7"
     }
   ],
   "entries": [
@@ -2085,7 +2125,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/caveman/skills/caveman/SKILL.md",
-      "blob_sha": "45b604915163d48a9fa464b34b6210286abe0c73"
+      "blob_sha": "45b604915163d48a9fa464b34b6210286abe0c73",
+      "skills_sh": [
+        {
+          "rank": 122,
+          "name": "caveman",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/caveman",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "chaos-engineering",
@@ -4416,6 +4465,15 @@
       "also_at": [
         "https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/creative-design/frontend-design/SKILL.md",
         "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/frontend-design/skills/frontend-design/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 14,
+          "name": "frontend-design",
+          "source": "anthropics/skills",
+          "url": "https://www.skills.sh/anthropics/skills/frontend-design",
+          "source_match": true
+        }
       ]
     },
     {
@@ -4477,6 +4535,15 @@
         "https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/productivity/skill-creator/SKILL.md",
         "https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/skill-creator/skills/skill-creator/SKILL.md",
         "https://github.com/aws-samples/sample-apex-skills/blob/4f9ef7a34f832a161f1fbd9efcc9ef2e70afe82a/skills/skill-creator/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 212,
+          "name": "skill-creator",
+          "source": "anthropics/skills",
+          "url": "https://www.skills.sh/anthropics/skills/skill-creator",
+          "source_match": true
+        }
       ]
     },
     {
@@ -9495,7 +9562,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/davila7/claude-code-templates/blob/98fdb7011376923435410664bda4f85e8f7c3e6f/cli-tool/components/skills/creative-design/figma/SKILL.md",
-      "blob_sha": "8ffda5fd6274189db5da8af21bc38b67b44223f8"
+      "blob_sha": "8ffda5fd6274189db5da8af21bc38b67b44223f8",
+      "skills_sh": [
+        {
+          "rank": 156,
+          "name": "figma",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/figma",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "figma-implement-design",
@@ -11659,6 +11735,15 @@
       "blob_sha": "0c39a41fe2df3e1b31027804ded27c83ac016481",
       "also_at": [
         "https://github.com/GhostNight13/infinit-claud-skills/blob/f285b84627fb082ec60d78947bb539ee507eb482/skills/creative-design/ui-ux-pro-max/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 164,
+          "name": "ui-ux-pro-max",
+          "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+          "source_match": false
+        }
       ]
     },
     {
@@ -12427,7 +12512,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/dineshrevunuru/SuperSkills/blob/cd16eb6958d2a601ccd1339cbf7e88349fc68ab4/setup-pre-commit/SKILL.md",
-      "blob_sha": "49ddfd482ab2428267f1bd3cbee054b02f6afdc6"
+      "blob_sha": "49ddfd482ab2428267f1bd3cbee054b02f6afdc6",
+      "skills_sh": [
+        {
+          "rank": 148,
+          "name": "setup-pre-commit",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/setup-pre-commit",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "setup-skill-project",
@@ -16220,7 +16314,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/appinsights-instrumentation/SKILL.md",
-      "blob_sha": "81056fdc7979a62c74014f858cd1fc67132a9675"
+      "blob_sha": "81056fdc7979a62c74014f858cd1fc67132a9675",
+      "skills_sh": [
+        {
+          "rank": 87,
+          "name": "appinsights-instrumentation",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/appinsights-instrumentation",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "apple-appstore-reviewer",
@@ -16570,7 +16673,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/github/awesome-copilot/blob/ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b/skills/azure-resource-visualizer/SKILL.md",
-      "blob_sha": "2574dd4d73d39d1b0309c738431eb4ca29850672"
+      "blob_sha": "2574dd4d73d39d1b0309c738431eb4ca29850672",
+      "skills_sh": [
+        {
+          "rank": 90,
+          "name": "azure-resource-visualizer",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-resource-visualizer",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-role-selector",
@@ -40797,7 +40909,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/ask-matt/SKILL.md",
-      "blob_sha": "91909d289505502c7a1ab9d0738be651a9897f54"
+      "blob_sha": "91909d289505502c7a1ab9d0738be651a9897f54",
+      "skills_sh": [
+        {
+          "rank": 70,
+          "name": "ask-matt",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/ask-matt",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "claude-handoff",
@@ -40807,7 +40928,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/claude-handoff/SKILL.md",
-      "blob_sha": "77f82fc59c89c3a83ed5a92521dc2869f0533724"
+      "blob_sha": "77f82fc59c89c3a83ed5a92521dc2869f0533724",
+      "skills_sh": [
+        {
+          "rank": 159,
+          "name": "claude-handoff",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/claude-handoff",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "code-review",
@@ -40817,7 +40947,16 @@
       "category": "Testing & quality",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/code-review/SKILL.md",
-      "blob_sha": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5"
+      "blob_sha": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
+      "skills_sh": [
+        {
+          "rank": 29,
+          "name": "code-review",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/code-review",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "codebase-design",
@@ -40827,7 +40966,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/codebase-design/SKILL.md",
-      "blob_sha": "3f63c8146dd2604b419c929e9876b90c30d410e9"
+      "blob_sha": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "skills_sh": [
+        {
+          "rank": 26,
+          "name": "codebase-design",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/codebase-design",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "diagnosing-bugs",
@@ -40837,7 +40985,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/diagnosing-bugs/SKILL.md",
-      "blob_sha": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12"
+      "blob_sha": "d039541ddd1c46e6ddbd662fe99d49b686fc5e12",
+      "skills_sh": [
+        {
+          "rank": 28,
+          "name": "diagnosing-bugs",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/diagnosing-bugs",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "domain-modeling",
@@ -40847,7 +41004,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/domain-modeling/SKILL.md",
-      "blob_sha": "310b16e0b7147a1f566921273829574c11e02b39"
+      "blob_sha": "310b16e0b7147a1f566921273829574c11e02b39",
+      "skills_sh": [
+        {
+          "rank": 24,
+          "name": "domain-modeling",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/domain-modeling",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "ea",
@@ -40867,7 +41033,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/misc/git-guardrails-claude-code/SKILL.md",
-      "blob_sha": "58bcdd875b164093b95f436fa32a65c6cb5eb572"
+      "blob_sha": "58bcdd875b164093b95f436fa32a65c6cb5eb572",
+      "skills_sh": [
+        {
+          "rank": 139,
+          "name": "git-guardrails-claude-code",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/git-guardrails-claude-code",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "grill-me",
@@ -40877,7 +41052,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/grill-me/SKILL.md",
-      "blob_sha": "3947ff9c4ad980d14fc07fccbf659d47c114e81d"
+      "blob_sha": "3947ff9c4ad980d14fc07fccbf659d47c114e81d",
+      "skills_sh": [
+        {
+          "rank": 7,
+          "name": "grill-me",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/grill-me",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "grill-with-docs",
@@ -40887,7 +41071,16 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/grill-with-docs/SKILL.md",
-      "blob_sha": "62b9efb6f991d1b229adee7506962f13ced0c499"
+      "blob_sha": "62b9efb6f991d1b229adee7506962f13ced0c499",
+      "skills_sh": [
+        {
+          "rank": 10,
+          "name": "grill-with-docs",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/grill-with-docs",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "grilling",
@@ -40897,7 +41090,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/grilling/SKILL.md",
-      "blob_sha": "bfbc297f16d840487f8682b91d40cd8004b1f8ce"
+      "blob_sha": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
+      "skills_sh": [
+        {
+          "rank": 13,
+          "name": "grilling",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/grilling",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "handoff",
@@ -40907,7 +41109,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/handoff/SKILL.md",
-      "blob_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584"
+      "blob_sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
+      "skills_sh": [
+        {
+          "rank": 16,
+          "name": "handoff",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/handoff",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "implement",
@@ -40917,7 +41128,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/implement/SKILL.md",
-      "blob_sha": "b67dbe22d62b6cf90d74315d176c4d42db2cc099"
+      "blob_sha": "b67dbe22d62b6cf90d74315d176c4d42db2cc099",
+      "skills_sh": [
+        {
+          "rank": 53,
+          "name": "implement",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/implement",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "implement-spec",
@@ -40927,7 +41147,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/implement-spec/SKILL.md",
-      "blob_sha": "df8aaa393c2e704f10fddff348fb4699d3d31887"
+      "blob_sha": "df8aaa393c2e704f10fddff348fb4699d3d31887",
+      "skills_sh": [
+        {
+          "rank": 202,
+          "name": "implement-spec",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/implement-spec",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "improve-codebase-architecture",
@@ -40937,7 +41166,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/improve-codebase-architecture/SKILL.md",
-      "blob_sha": "a639f12dd5978f3323f81161df96e80c209dc0fd"
+      "blob_sha": "a639f12dd5978f3323f81161df96e80c209dc0fd",
+      "skills_sh": [
+        {
+          "rank": 11,
+          "name": "improve-codebase-architecture",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/improve-codebase-architecture",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "loop-me",
@@ -40947,7 +41185,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/loop-me/SKILL.md",
-      "blob_sha": "e58a474ca80feffdeb28842bc3bdee37da6510e7"
+      "blob_sha": "e58a474ca80feffdeb28842bc3bdee37da6510e7",
+      "skills_sh": [
+        {
+          "rank": 158,
+          "name": "loop-me",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/loop-me",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "migrate-to-shoehorn",
@@ -40957,7 +41204,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/misc/migrate-to-shoehorn/SKILL.md",
-      "blob_sha": "ae4f965e204fc93cedbc4e2c306e92829d93f800"
+      "blob_sha": "ae4f965e204fc93cedbc4e2c306e92829d93f800",
+      "skills_sh": [
+        {
+          "rank": 149,
+          "name": "migrate-to-shoehorn",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/migrate-to-shoehorn",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "perfect-docs",
@@ -40977,7 +41233,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/pr/SKILL.md",
-      "blob_sha": "84dd4fb2f068e9f6282690235d20dd505b418119"
+      "blob_sha": "84dd4fb2f068e9f6282690235d20dd505b418119",
+      "skills_sh": [
+        {
+          "rank": 286,
+          "name": "pr",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/pr",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prototype",
@@ -40987,7 +41252,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/prototype/SKILL.md",
-      "blob_sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d"
+      "blob_sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
+      "skills_sh": [
+        {
+          "rank": 18,
+          "name": "prototype",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/prototype",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "research",
@@ -40997,7 +41271,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/research/SKILL.md",
-      "blob_sha": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc"
+      "blob_sha": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+      "skills_sh": [
+        {
+          "rank": 80,
+          "name": "research",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/research",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "retro",
@@ -41007,7 +41290,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/retro/SKILL.md",
-      "blob_sha": "9b22ff709f52cb435371bf75dfafca6fd4d1220d"
+      "blob_sha": "9b22ff709f52cb435371bf75dfafca6fd4d1220d",
+      "skills_sh": [
+        {
+          "rank": 200,
+          "name": "retro",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/retro",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "scaffold-exercises",
@@ -41017,7 +41309,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/misc/scaffold-exercises/SKILL.md",
-      "blob_sha": "d87df28e7d8abb4e57ecc6e47d71c274d16054c7"
+      "blob_sha": "d87df28e7d8abb4e57ecc6e47d71c274d16054c7",
+      "skills_sh": [
+        {
+          "rank": 147,
+          "name": "scaffold-exercises",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/scaffold-exercises",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "setup-matt-pocock-skills",
@@ -41027,7 +41328,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "blob_sha": "13895e3e466d750c350a666ed24097c7ffd74bdd"
+      "blob_sha": "13895e3e466d750c350a666ed24097c7ffd74bdd",
+      "skills_sh": [
+        {
+          "rank": 15,
+          "name": "setup-matt-pocock-skills",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "setup-ts-deep-modules",
@@ -41037,7 +41347,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/setup-ts-deep-modules/SKILL.md",
-      "blob_sha": "75d5b870da2d71c08e86dbf24ebb29f78ffcbd4e"
+      "blob_sha": "75d5b870da2d71c08e86dbf24ebb29f78ffcbd4e",
+      "skills_sh": [
+        {
+          "rank": 191,
+          "name": "setup-ts-deep-modules",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/setup-ts-deep-modules",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "software-factory",
@@ -41057,7 +41376,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/tdd/SKILL.md",
-      "blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd"
+      "blob_sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
+      "skills_sh": [
+        {
+          "rank": 12,
+          "name": "tdd",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/tdd",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "teach",
@@ -41067,7 +41395,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/teach/SKILL.md",
-      "blob_sha": "f99a4833485b8d9137aa0c85123e65b4aa1c583a"
+      "blob_sha": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
+      "skills_sh": [
+        {
+          "rank": 27,
+          "name": "teach",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/teach",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "to-questionnaire",
@@ -41077,7 +41414,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/to-questionnaire/SKILL.md",
-      "blob_sha": "dadd0c00d6a350acaa15bb9ca1b96b20ead684ca"
+      "blob_sha": "dadd0c00d6a350acaa15bb9ca1b96b20ead684ca",
+      "skills_sh": [
+        {
+          "rank": 120,
+          "name": "to-questionnaire",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/to-questionnaire",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "to-spec",
@@ -41087,7 +41433,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/to-spec/SKILL.md",
-      "blob_sha": "3f52599ae2a4347aee5a07432c2707518e691a7f"
+      "blob_sha": "3f52599ae2a4347aee5a07432c2707518e691a7f",
+      "skills_sh": [
+        {
+          "rank": 71,
+          "name": "to-spec",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/to-spec",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "to-tickets",
@@ -41097,7 +41452,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/to-tickets/SKILL.md",
-      "blob_sha": "a31c1a46a74faf3c423578f8d5edd529f6be36d6"
+      "blob_sha": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
+      "skills_sh": [
+        {
+          "rank": 77,
+          "name": "to-tickets",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/to-tickets",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "triage",
@@ -41107,7 +41471,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/triage/SKILL.md",
-      "blob_sha": "3fd5617e906cf9b71a6b17424791adb905fc248b"
+      "blob_sha": "3fd5617e906cf9b71a6b17424791adb905fc248b",
+      "skills_sh": [
+        {
+          "rank": 19,
+          "name": "triage",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/triage",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "wait-what",
@@ -41117,7 +41490,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/wait-what/SKILL.md",
-      "blob_sha": "9b15cd1a7dda0854ca093e29e3e0de57e241b2ac"
+      "blob_sha": "9b15cd1a7dda0854ca093e29e3e0de57e241b2ac",
+      "skills_sh": [
+        {
+          "rank": 138,
+          "name": "wait-what",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/wait-what",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "wayfinder",
@@ -41127,7 +41509,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/wayfinder/SKILL.md",
-      "blob_sha": "86c3ccac5f012d064e195a169c8d4995c8d8adaf"
+      "blob_sha": "86c3ccac5f012d064e195a169c8d4995c8d8adaf",
+      "skills_sh": [
+        {
+          "rank": 78,
+          "name": "wayfinder",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/wayfinder",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "wizard",
@@ -41137,7 +41528,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/engineering/wizard/SKILL.md",
-      "blob_sha": "c4294ad8298b9b95fc727496b1b802b1f7363fba"
+      "blob_sha": "c4294ad8298b9b95fc727496b1b802b1f7363fba",
+      "skills_sh": [
+        {
+          "rank": 113,
+          "name": "wizard",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/wizard",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "writing-beats",
@@ -41147,7 +41547,16 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/writing-beats/SKILL.md",
-      "blob_sha": "3d3b25b605491adc5c62ae5423127717a94b9632"
+      "blob_sha": "3d3b25b605491adc5c62ae5423127717a94b9632",
+      "skills_sh": [
+        {
+          "rank": 144,
+          "name": "writing-beats",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/writing-beats",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "writing-for-agents",
@@ -41157,7 +41566,16 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/productivity/writing-for-agents/SKILL.md",
-      "blob_sha": "a37608daf6e835e767deecfb498facecaaba82ba"
+      "blob_sha": "a37608daf6e835e767deecfb498facecaaba82ba",
+      "skills_sh": [
+        {
+          "rank": 121,
+          "name": "writing-for-agents",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/writing-for-agents",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "writing-fragments",
@@ -41167,7 +41585,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/writing-fragments/SKILL.md",
-      "blob_sha": "c7c889b880cf9c8d289119dea5ff240641b615ca"
+      "blob_sha": "c7c889b880cf9c8d289119dea5ff240641b615ca",
+      "skills_sh": [
+        {
+          "rank": 146,
+          "name": "writing-fragments",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/writing-fragments",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "writing-shape",
@@ -41177,7 +41604,16 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/mattpocock/skills/blob/6634aff3416b6cd9cc6ac825ab68349096ff35eb/skills/in-progress/writing-shape/SKILL.md",
-      "blob_sha": "02f2866d13e72504e010f2ad3458eb9b36b876db"
+      "blob_sha": "02f2866d13e72504e010f2ad3458eb9b36b876db",
+      "skills_sh": [
+        {
+          "rank": 145,
+          "name": "writing-shape",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/writing-shape",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "3d-cloth-material",
@@ -44597,7 +45033,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/airunway-aks-setup/SKILL.md",
-      "blob_sha": "b073a851e1f9678e349032558a51ab2a36f10454"
+      "blob_sha": "b073a851e1f9678e349032558a51ab2a36f10454",
+      "skills_sh": [
+        {
+          "rank": 114,
+          "name": "airunway-aks-setup",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/airunway-aks-setup",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "aks-cost-optimization",
@@ -44710,7 +45155,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-ai/SKILL.md",
-      "blob_sha": "9cc2c3349832276022b392b29df378df5510a647"
+      "blob_sha": "9cc2c3349832276022b392b29df378df5510a647",
+      "skills_sh": [
+        {
+          "rank": 82,
+          "name": "azure-ai",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-ai",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-ai-agents-persistent-dotnet",
@@ -45000,7 +45454,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-aigateway/SKILL.md",
-      "blob_sha": "2a02dbfc3871846ede816112878cf65f7c8427ca"
+      "blob_sha": "2a02dbfc3871846ede816112878cf65f7c8427ca",
+      "skills_sh": [
+        {
+          "rank": 92,
+          "name": "azure-aigateway",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-aigateway",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-app-onboard",
@@ -45010,7 +45473,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-app-onboard/SKILL.md",
-      "blob_sha": "5d81399c5b834b8bd3459083105066b150080a5e"
+      "blob_sha": "5d81399c5b834b8bd3459083105066b150080a5e",
+      "skills_sh": [
+        {
+          "rank": 173,
+          "name": "azure-app-onboard",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-app-onboard",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-app-onboard-prereq",
@@ -45020,7 +45492,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-app-onboard-prereq/SKILL.md",
-      "blob_sha": "b917360833321750ca5c5e8c08822e8e60eb0061"
+      "blob_sha": "b917360833321750ca5c5e8c08822e8e60eb0061",
+      "skills_sh": [
+        {
+          "rank": 174,
+          "name": "azure-app-onboard-prereq",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-app-onboard-prereq",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-appconfiguration-java",
@@ -45070,7 +45551,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-cloud-migrate/SKILL.md",
-      "blob_sha": "e371b8297b7e2be0a5521bc8bbbb4fb50aff6a5b"
+      "blob_sha": "e371b8297b7e2be0a5521bc8bbbb4fb50aff6a5b",
+      "skills_sh": [
+        {
+          "rank": 105,
+          "name": "azure-cloud-migrate",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-cloud-migrate",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-communication-callautomation-java",
@@ -45130,7 +45620,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-compliance/SKILL.md",
-      "blob_sha": "5f133e417691b7b4bf91ae44cc046c4d667821f2"
+      "blob_sha": "5f133e417691b7b4bf91ae44cc046c4d667821f2",
+      "skills_sh": [
+        {
+          "rank": 86,
+          "name": "azure-compliance",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-compliance",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-compute",
@@ -45140,7 +45639,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-compute/SKILL.md",
-      "blob_sha": "8a1d1eabfe5c336f7977afc34439779f76612189"
+      "blob_sha": "8a1d1eabfe5c336f7977afc34439779f76612189",
+      "skills_sh": [
+        {
+          "rank": 104,
+          "name": "azure-compute",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-compute",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-compute-batch-java",
@@ -45240,7 +45748,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-deploy/SKILL.md",
-      "blob_sha": "187e0206cdff0e0af4324761a0eca8aed2fc5ab6"
+      "blob_sha": "187e0206cdff0e0af4324761a0eca8aed2fc5ab6",
+      "skills_sh": [
+        {
+          "rank": 83,
+          "name": "azure-deploy",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-deploy",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-diagnostics",
@@ -45250,7 +45767,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-diagnostics/SKILL.md",
-      "blob_sha": "2065c17715b474d23663c8622741d05a313eac4c"
+      "blob_sha": "2065c17715b474d23663c8622741d05a313eac4c",
+      "skills_sh": [
+        {
+          "rank": 79,
+          "name": "azure-diagnostics",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-diagnostics",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-enterprise-infra-planner",
@@ -45260,7 +45786,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-enterprise-infra-planner/SKILL.md",
-      "blob_sha": "5bc6f5c5a894507b7f89d0d96edc57927780c690"
+      "blob_sha": "5bc6f5c5a894507b7f89d0d96edc57927780c690",
+      "skills_sh": [
+        {
+          "rank": 108,
+          "name": "azure-enterprise-infra-planner",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-enterprise-infra-planner",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-eventgrid-dotnet",
@@ -45460,7 +45995,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-kubernetes/SKILL.md",
-      "blob_sha": "c5b7d501c1f08a1fa64d9f9ea9c34133fd346a41"
+      "blob_sha": "c5b7d501c1f08a1fa64d9f9ea9c34133fd346a41",
+      "skills_sh": [
+        {
+          "rank": 109,
+          "name": "azure-kubernetes",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-kubernetes",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-kubernetes-app-deploy",
@@ -45490,7 +46034,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-kusto/SKILL.md",
-      "blob_sha": "5037190f2739a5d58d2130142571e940a01dde0d"
+      "blob_sha": "5037190f2739a5d58d2130142571e940a01dde0d",
+      "skills_sh": [
+        {
+          "rank": 91,
+          "name": "azure-kusto",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-kusto",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-kusto-graph",
@@ -45560,7 +46113,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-messaging/SKILL.md",
-      "blob_sha": "9a92df2d9548d268548d22d3f4b2cfd705c96a4c"
+      "blob_sha": "9a92df2d9548d268548d22d3f4b2cfd705c96a4c",
+      "skills_sh": [
+        {
+          "rank": 96,
+          "name": "azure-messaging",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-messaging",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-messaging-webpubsub-java",
@@ -45810,7 +46372,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-prepare/SKILL.md",
-      "blob_sha": "b4d729b52c946fa85c87ad758cb103fa5bcc53e3"
+      "blob_sha": "b4d729b52c946fa85c87ad758cb103fa5bcc53e3",
+      "skills_sh": [
+        {
+          "rank": 81,
+          "name": "azure-prepare",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-prepare",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-quotas",
@@ -45820,7 +46391,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-quotas/SKILL.md",
-      "blob_sha": "00eb182af5ceb6861ee0df92d8c3c9986af652ad"
+      "blob_sha": "00eb182af5ceb6861ee0df92d8c3c9986af652ad",
+      "skills_sh": [
+        {
+          "rank": 106,
+          "name": "azure-quotas",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-quotas",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-reliability",
@@ -45830,7 +46410,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-reliability/SKILL.md",
-      "blob_sha": "ed5cefb2923cc2e25aa9773dbcfa0f4f7caea033"
+      "blob_sha": "ed5cefb2923cc2e25aa9773dbcfa0f4f7caea033",
+      "skills_sh": [
+        {
+          "rank": 128,
+          "name": "azure-reliability",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-reliability",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-resource-lookup",
@@ -45840,7 +46429,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-resource-lookup/SKILL.md",
-      "blob_sha": "896c1114e1e6f2b07550037056ed1467ef3e558b"
+      "blob_sha": "896c1114e1e6f2b07550037056ed1467ef3e558b",
+      "skills_sh": [
+        {
+          "rank": 88,
+          "name": "azure-resource-lookup",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-resource-lookup",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-resource-manager-cosmosdb-dotnet",
@@ -46040,7 +46638,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-storage/SKILL.md",
-      "blob_sha": "09ab9126fcb8418d1fe34db1937ec51ee03eda60"
+      "blob_sha": "09ab9126fcb8418d1fe34db1937ec51ee03eda60",
+      "skills_sh": [
+        {
+          "rank": 85,
+          "name": "azure-storage",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-storage",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-storage-blob-java",
@@ -46160,7 +46767,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-upgrade/SKILL.md",
-      "blob_sha": "4d60fedcaa037dafd098d9ca3c4f8302c7520f1c"
+      "blob_sha": "4d60fedcaa037dafd098d9ca3c4f8302c7520f1c",
+      "skills_sh": [
+        {
+          "rank": 107,
+          "name": "azure-upgrade",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-upgrade",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-validate",
@@ -46170,7 +46786,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-validate/SKILL.md",
-      "blob_sha": "7aca2090d92c3bc4b7618b8ac702af306bb6325b"
+      "blob_sha": "7aca2090d92c3bc4b7618b8ac702af306bb6325b",
+      "skills_sh": [
+        {
+          "rank": 84,
+          "name": "azure-validate",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-validate",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-web-pubsub-ts",
@@ -46320,7 +46945,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/discover-azure-skills/SKILL.md",
-      "blob_sha": "abee049349692e8bcb0f71970db3de7559bf7ec5"
+      "blob_sha": "abee049349692e8bcb0f71970db3de7559bf7ec5",
+      "skills_sh": [
+        {
+          "rank": 246,
+          "name": "discover-azure-skills",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/discover-azure-skills",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "entra-agent-id",
@@ -46330,7 +46964,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/entra-agent-id/SKILL.md",
-      "blob_sha": "ec3318657c9709665e9f22c70e4820cb5bacb986"
+      "blob_sha": "ec3318657c9709665e9f22c70e4820cb5bacb986",
+      "skills_sh": [
+        {
+          "rank": 119,
+          "name": "entra-agent-id",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/entra-agent-id",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "entra-agent-id",
@@ -46350,7 +46993,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/entra-app-registration/SKILL.md",
-      "blob_sha": "f7f472ade6f8ce489f3efae8bb8533dd0be6b3f0"
+      "blob_sha": "f7f472ade6f8ce489f3efae8bb8533dd0be6b3f0",
+      "skills_sh": [
+        {
+          "rank": 89,
+          "name": "entra-app-registration",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/entra-app-registration",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "fastapi-router-py",
@@ -46510,7 +47162,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/microsoft/skills/blob/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
-      "blob_sha": "0469991b5e295dd2b30bdc4e95f98f332db919d0"
+      "blob_sha": "0469991b5e295dd2b30bdc4e95f98f332db919d0",
+      "skills_sh": [
+        {
+          "rank": 76,
+          "name": "microsoft-foundry",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "podcast-generation",
@@ -48230,7 +48891,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/MicrosoftDocs/Agent-Skills/blob/4b93b1c4f5b4e0af1b3f04d121d25c7a3931335b/skills/azure-rbac/SKILL.md",
-      "blob_sha": "bcc3bf6bf0318243e931c534456c7aa18afef6b0"
+      "blob_sha": "bcc3bf6bf0318243e931c534456c7aa18afef6b0",
+      "skills_sh": [
+        {
+          "rank": 267,
+          "name": "azure-rbac",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-rbac",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "azure-redhat-openshift",
@@ -67245,6 +67915,15 @@
         "https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/minimax/skills/neon-postgres/SKILL.md",
         "https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/plugins/neon-postgres/skills/neon-postgres/SKILL.md",
         "https://github.com/neondatabase/agent-skills/blob/49da82f58bd3e9d5dd843129597d34393cb7a0c8/skills/neon-postgres/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 296,
+          "name": "neon-postgres",
+          "source": "neondatabase/agent-skills",
+          "url": "https://www.skills.sh/neondatabase/agent-skills/neon-postgres",
+          "source_match": true
+        }
       ]
     },
     {
@@ -67759,7 +68438,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md",
-      "blob_sha": "742286abdee17f63de7dde95b3e665ab0ebea124"
+      "blob_sha": "742286abdee17f63de7dde95b3e665ab0ebea124",
+      "skills_sh": [
+        {
+          "rank": 209,
+          "name": "brainstorming",
+          "source": "obra/superpowers",
+          "url": "https://www.skills.sh/obra/superpowers/brainstorming",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "diagnosing-superpowers",
@@ -67848,6 +68536,15 @@
       "blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/systematic-debugging/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 274,
+          "name": "systematic-debugging",
+          "source": "obra/superpowers",
+          "url": "https://www.skills.sh/obra/superpowers/systematic-debugging",
+          "source_match": true
+        }
       ]
     },
     {
@@ -67897,6 +68594,15 @@
       "blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/superpowers/skills/verification-before-completion/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 300,
+          "name": "verification-before-completion",
+          "source": "obra/superpowers",
+          "url": "https://www.skills.sh/obra/superpowers/verification-before-completion",
+          "source_match": true
+        }
       ]
     },
     {
@@ -67907,7 +68613,16 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md",
-      "blob_sha": "28c09bbf30026af83b23a6f51749f6cbbe65b7df"
+      "blob_sha": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
+      "skills_sh": [
+        {
+          "rank": 295,
+          "name": "writing-plans",
+          "source": "obra/superpowers",
+          "url": "https://www.skills.sh/obra/superpowers/writing-plans",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "writing-skills",
@@ -70162,7 +70877,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/vercel/skills/agent-browser/SKILL.md",
-      "blob_sha": "abc80d4c354650e9e87e905efc3060061526cf14"
+      "blob_sha": "abc80d4c354650e9e87e905efc3060061526cf14",
+      "skills_sh": [
+        {
+          "rank": 2,
+          "name": "agent-browser",
+          "source": "vercel-labs/agent-browser",
+          "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "agent-browser-verify",
@@ -72022,7 +72746,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/hyperframes/skills/hyperframes/SKILL.md",
-      "blob_sha": "60f816e679897751c6db48f2fbc8ee0479d63211"
+      "blob_sha": "60f816e679897751c6db48f2fbc8ee0479d63211",
+      "skills_sh": [
+        {
+          "rank": 5,
+          "name": "hyperframes",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "hyperframes-cli",
@@ -72032,7 +72765,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/hyperframes/skills/hyperframes-cli/SKILL.md",
-      "blob_sha": "ef4c231a72f45225597a40a9fd74918cfdb94a59"
+      "blob_sha": "ef4c231a72f45225597a40a9fd74918cfdb94a59",
+      "skills_sh": [
+        {
+          "rank": 4,
+          "name": "hyperframes-cli",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "hyperframes-registry",
@@ -72042,7 +72784,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/hyperframes/skills/hyperframes-registry/SKILL.md",
-      "blob_sha": "005666575869147240a82f295ece9076c11bf681"
+      "blob_sha": "005666575869147240a82f295ece9076c11bf681",
+      "skills_sh": [
+        {
+          "rank": 8,
+          "name": "hyperframes-registry",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-registry",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "idea-generation",
@@ -72072,7 +72823,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/product-design/skills/image-to-code/SKILL.md",
-      "blob_sha": "84dd7069d8e03469a8172a487d663abf1c7b1af1"
+      "blob_sha": "84dd7069d8e03469a8172a487d663abf1c7b1af1",
+      "skills_sh": [
+        {
+          "rank": 273,
+          "name": "image-to-code",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/image-to-code",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "improve-skill",
@@ -75502,7 +76262,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/pbakaus/impeccable/blob/46fe6de8d5e75961bf8c950f2b6126ca9044c7a6/.agents/skills/impeccable/SKILL.md",
-      "blob_sha": "ef27a00774cf77a3e1a3a872c057434dfe2c539e"
+      "blob_sha": "ef27a00774cf77a3e1a3a872c057434dfe2c539e",
+      "skills_sh": [
+        {
+          "rank": 193,
+          "name": "impeccable",
+          "source": "pbakaus/impeccable",
+          "url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "acct-account-plan",
@@ -85202,7 +85971,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-cli/SKILL.md",
-      "blob_sha": "61c13e670f55a400dcdeea2346a541c2c502cccf"
+      "blob_sha": "61c13e670f55a400dcdeea2346a541c2c502cccf",
+      "skills_sh": [
+        {
+          "rank": 197,
+          "name": "prisma-cli",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-cli",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-client-api",
@@ -85212,7 +85990,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-client-api/SKILL.md",
-      "blob_sha": "98fd531d43253db5068e61208abd62e9de7bd16b"
+      "blob_sha": "98fd531d43253db5068e61208abd62e9de7bd16b",
+      "skills_sh": [
+        {
+          "rank": 195,
+          "name": "prisma-client-api",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-client-api",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-compute",
@@ -85222,7 +86009,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-compute/SKILL.md",
-      "blob_sha": "f1e1d0b22d828c95a261a9178f897976393954ee"
+      "blob_sha": "f1e1d0b22d828c95a261a9178f897976393954ee",
+      "skills_sh": [
+        {
+          "rank": 211,
+          "name": "prisma-compute",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-compute",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-database-setup",
@@ -85232,7 +86028,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-database-setup/SKILL.md",
-      "blob_sha": "e505f7e8ae7e1046e9272b38ac30e648f533304e"
+      "blob_sha": "e505f7e8ae7e1046e9272b38ac30e648f533304e",
+      "skills_sh": [
+        {
+          "rank": 196,
+          "name": "prisma-database-setup",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-database-setup",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-driver-adapter-implementation",
@@ -85242,7 +86047,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-driver-adapter-implementation/SKILL.md",
-      "blob_sha": "4bf3479c7fd3f0666305a5f4dd29116d3762b0f4"
+      "blob_sha": "4bf3479c7fd3f0666305a5f4dd29116d3762b0f4",
+      "skills_sh": [
+        {
+          "rank": 207,
+          "name": "prisma-driver-adapter-implementation",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-driver-adapter-implementation",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-mongodb-upgrade",
@@ -85252,7 +86066,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-mongodb-upgrade/SKILL.md",
-      "blob_sha": "fde6cd96cefe2592ca46fd1a8e4ee964ccc572b1"
+      "blob_sha": "fde6cd96cefe2592ca46fd1a8e4ee964ccc572b1",
+      "skills_sh": [
+        {
+          "rank": 214,
+          "name": "prisma-mongodb-upgrade",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-mongodb-upgrade",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-orm-setup",
@@ -85272,7 +86095,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-postgres/SKILL.md",
-      "blob_sha": "f146d2725b5a52496287b43eca2112dfb7b3a84b"
+      "blob_sha": "f146d2725b5a52496287b43eca2112dfb7b3a84b",
+      "skills_sh": [
+        {
+          "rank": 201,
+          "name": "prisma-postgres",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-postgres",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-postgres-setup",
@@ -85282,7 +86114,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-postgres-setup/SKILL.md",
-      "blob_sha": "ce40013cedff3bcfccf4e87e15209a2e3f9e34d2"
+      "blob_sha": "ce40013cedff3bcfccf4e87e15209a2e3f9e34d2",
+      "skills_sh": [
+        {
+          "rank": 206,
+          "name": "prisma-postgres-setup",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-postgres-setup",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "prisma-postgres-upgrade",
@@ -85302,7 +86143,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/prisma/skills/blob/76973cd0a86111a590b20fa3a2f7549b2eba0988/prisma-upgrade-v7/SKILL.md",
-      "blob_sha": "e82440fbc254e55045f3de88e8056ac7d6d556da"
+      "blob_sha": "e82440fbc254e55045f3de88e8056ac7d6d556da",
+      "skills_sh": [
+        {
+          "rank": 208,
+          "name": "prisma-upgrade-v7",
+          "source": "prisma/skills",
+          "url": "https://www.skills.sh/prisma/skills/prisma-upgrade-v7",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "use-railway",
@@ -85322,7 +86172,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-best-practices/SKILL.md",
-      "blob_sha": "a2cc76c821effcb1e2d92e595eb6ded191502b27"
+      "blob_sha": "a2cc76c821effcb1e2d92e595eb6ded191502b27",
+      "skills_sh": [
+        {
+          "rank": 25,
+          "name": "remotion-best-practices",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-captions",
@@ -85332,7 +86191,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-captions/SKILL.md",
-      "blob_sha": "3fe446bfae4c84ac6a24d2550dc25f3d499b4b7b"
+      "blob_sha": "3fe446bfae4c84ac6a24d2550dc25f3d499b4b7b",
+      "skills_sh": [
+        {
+          "rank": 142,
+          "name": "remotion-captions",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-captions",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-create",
@@ -85342,7 +86210,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-create/SKILL.md",
-      "blob_sha": "26bd3271482cf727b3c52f3b463aa562164284e5"
+      "blob_sha": "26bd3271482cf727b3c52f3b463aa562164284e5",
+      "skills_sh": [
+        {
+          "rank": 141,
+          "name": "remotion-create",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-create",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-docs",
@@ -85355,6 +86232,15 @@
       "blob_sha": "400243c9a9317f912a4162bd436567bba425438c",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-docs/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 151,
+          "name": "remotion-docs",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-docs",
+          "source_match": true
+        }
       ]
     },
     {
@@ -85375,7 +86261,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-interactivity/SKILL.md",
-      "blob_sha": "cbe0bbec3ebeac0ffdfd470fb6b4a4fff1bd7624"
+      "blob_sha": "cbe0bbec3ebeac0ffdfd470fb6b4a4fff1bd7624",
+      "skills_sh": [
+        {
+          "rank": 150,
+          "name": "remotion-interactivity",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-interactivity",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-license",
@@ -85385,7 +86280,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-license/SKILL.md",
-      "blob_sha": "ab09455969aea5f27cd8cbfc1a46fbc8205fb098"
+      "blob_sha": "ab09455969aea5f27cd8cbfc1a46fbc8205fb098",
+      "skills_sh": [
+        {
+          "rank": 284,
+          "name": "remotion-license",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-license",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-maps",
@@ -85398,6 +86302,15 @@
       "blob_sha": "bad2fc51ec751406570d291fdb44fcde6cd6eb33",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-maps/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 155,
+          "name": "remotion-maps",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-maps",
+          "source_match": true
+        }
       ]
     },
     {
@@ -85408,7 +86321,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-markup/SKILL.md",
-      "blob_sha": "2f18627aa23e9361a6900f456420c67d1f930a15"
+      "blob_sha": "2f18627aa23e9361a6900f456420c67d1f930a15",
+      "skills_sh": [
+        {
+          "rank": 143,
+          "name": "remotion-markup",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-markup",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-multimedia",
@@ -85421,6 +86343,15 @@
       "blob_sha": "ce813199b809c2530746e432a774a6bc3b0d67a3",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-multimedia/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 154,
+          "name": "remotion-multimedia",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-multimedia",
+          "source_match": true
+        }
       ]
     },
     {
@@ -85431,7 +86362,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-render/SKILL.md",
-      "blob_sha": "ae9df7f834a62cc867335cd333d07f7affa5c964"
+      "blob_sha": "ae9df7f834a62cc867335cd333d07f7affa5c964",
+      "skills_sh": [
+        {
+          "rank": 140,
+          "name": "remotion-render",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-render",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-saas",
@@ -85444,6 +86384,15 @@
       "blob_sha": "a90779a8100f2c3331f7681febbcb52b98d6347f",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/remotion/skills/remotion-saas/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 152,
+          "name": "remotion-saas",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-saas",
+          "source_match": true
+        }
       ]
     },
     {
@@ -85454,7 +86403,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-studio/SKILL.md",
-      "blob_sha": "11c136d70547142a6969408beb424389b4246b42"
+      "blob_sha": "11c136d70547142a6969408beb424389b4246b42",
+      "skills_sh": [
+        {
+          "rank": 157,
+          "name": "remotion-studio",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-studio",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "remotion-upgrade",
@@ -85464,7 +86422,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/remotion-dev/skills/blob/5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a/skills/remotion-upgrade/SKILL.md",
-      "blob_sha": "94f103996ab8ed2c410357285e18cbe3f2e7b13e"
+      "blob_sha": "94f103996ab8ed2c410357285e18cbe3f2e7b13e",
+      "skills_sh": [
+        {
+          "rank": 153,
+          "name": "remotion-upgrade",
+          "source": "remotion-dev/skills",
+          "url": "https://www.skills.sh/remotion-dev/skills/remotion-upgrade",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "agent-coding-style",
@@ -86684,7 +87651,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/analyze-project/SKILL.md",
-      "blob_sha": "8bc17b74ceb8828bc160388deaab375c27180229"
+      "blob_sha": "8bc17b74ceb8828bc160388deaab375c27180229",
+      "skills_sh": [
+        {
+          "rank": 276,
+          "name": "analyze-project",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/analyze-project",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "anchor-text-analyzer",
@@ -86784,7 +87760,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/animation-vocabulary/SKILL.md",
-      "blob_sha": "3c2e88679f43b4399e688301403862f6c7e7cca4"
+      "blob_sha": "3c2e88679f43b4399e688301403862f6c7e7cca4",
+      "skills_sh": [
+        {
+          "rank": 288,
+          "name": "animation-vocabulary",
+          "source": "emilkowalski/skills",
+          "url": "https://www.skills.sh/emilkowalski/skills/animation-vocabulary",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "anti-slop-design",
@@ -86944,7 +87929,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/apple-design/SKILL.md",
-      "blob_sha": "54882fffafb3abfdf23864551c700c82744cd776"
+      "blob_sha": "54882fffafb3abfdf23864551c700c82744cd776",
+      "skills_sh": [
+        {
+          "rank": 268,
+          "name": "apple-design",
+          "source": "emilkowalski/skills",
+          "url": "https://www.skills.sh/emilkowalski/skills/apple-design",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "application-performance-performance-optimization",
@@ -90344,7 +91338,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/design-taste-frontend/SKILL.md",
-      "blob_sha": "27d1972d13aae8817882be0df757519fba42189a"
+      "blob_sha": "27d1972d13aae8817882be0df757519fba42189a",
+      "skills_sh": [
+        {
+          "rank": 94,
+          "name": "design-taste-frontend",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "design-theme-guide",
@@ -90894,7 +91897,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/emil-design-eng/SKILL.md",
-      "blob_sha": "b8e2b51cf7aa6de387dab5b7e695707f9ea66dec"
+      "blob_sha": "b8e2b51cf7aa6de387dab5b7e695707f9ea66dec",
+      "skills_sh": [
+        {
+          "rank": 160,
+          "name": "emil-design-eng",
+          "source": "emilkowalski/skills",
+          "url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "emil-ui-prototype",
@@ -92524,7 +93536,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/high-end-visual-design/SKILL.md",
-      "blob_sha": "07e8c3acfbe8cf1a7559e63a88f4a079b476ad36"
+      "blob_sha": "07e8c3acfbe8cf1a7559e63a88f4a079b476ad36",
+      "skills_sh": [
+        {
+          "rank": 224,
+          "name": "high-end-visual-design",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/high-end-visual-design",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "hls-webvtt-timestamp-mapping-testing",
@@ -92764,7 +93785,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/improve-animations/SKILL.md",
-      "blob_sha": "32259a830934951ee28db940882e1acdb11d121f"
+      "blob_sha": "32259a830934951ee28db940882e1acdb11d121f",
+      "skills_sh": [
+        {
+          "rank": 292,
+          "name": "improve-animations",
+          "source": "emilkowalski/skills",
+          "url": "https://www.skills.sh/emilkowalski/skills/improve-animations",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "improve-ui",
@@ -93964,7 +94994,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/media-use/SKILL.md",
-      "blob_sha": "c5b14c5959bb1951af8483f325c1c65f256e698f"
+      "blob_sha": "c5b14c5959bb1951af8483f325c1c65f256e698f",
+      "skills_sh": [
+        {
+          "rank": 6,
+          "name": "media-use",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "meeting-distiller-pro",
@@ -95974,7 +97013,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/reddit-automation/SKILL.md",
-      "blob_sha": "0d32c5799e31c15ac44dbab37727baedce11b8c4"
+      "blob_sha": "0d32c5799e31c15ac44dbab37727baedce11b8c4",
+      "skills_sh": [
+        {
+          "rank": 9,
+          "name": "reddit-automation",
+          "source": "flowkit-labs/skills",
+          "url": "https://www.skills.sh/flowkit-labs/skills/reddit-automation",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "redesign-existing-projects",
@@ -95984,7 +97032,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/redesign-existing-projects/SKILL.md",
-      "blob_sha": "d5dca37d3a1ff7a720d0ca191c94f85dcff69e32"
+      "blob_sha": "d5dca37d3a1ff7a720d0ca191c94f85dcff69e32",
+      "skills_sh": [
+        {
+          "rank": 226,
+          "name": "redesign-existing-projects",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/redesign-existing-projects",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "redock-mobile-workflow",
@@ -96014,7 +97071,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/remotion-to-hyperframes/SKILL.md",
-      "blob_sha": "96cb47e889424073e44e9d8b6c25d84f800eda52"
+      "blob_sha": "96cb47e889424073e44e9d8b6c25d84f800eda52",
+      "skills_sh": [
+        {
+          "rank": 111,
+          "name": "remotion-to-hyperframes",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/remotion-to-hyperframes",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "remotion-video",
@@ -96134,7 +97200,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/reverse-any-video/SKILL.md",
-      "blob_sha": "eee18af66a23bcceb2776a595a3dd2c21ef15bed"
+      "blob_sha": "eee18af66a23bcceb2776a595a3dd2c21ef15bed",
+      "skills_sh": [
+        {
+          "rank": 192,
+          "name": "reverse-any-video",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/reverse-any-video",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "reverse-browser-automation",
@@ -97054,7 +98129,16 @@
       "category": "Documents & content",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/slideshow/SKILL.md",
-      "blob_sha": "a54a92a990fa2bd47883ca6a92b3f4da63d76223"
+      "blob_sha": "a54a92a990fa2bd47883ca6a92b3f4da63d76223",
+      "skills_sh": [
+        {
+          "rank": 123,
+          "name": "slideshow",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/slideshow",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "smart-contract-formal-verification",
@@ -97324,7 +98408,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/stitch-design-taste/SKILL.md",
-      "blob_sha": "7618e58b9fe18794bc2cdd26e6b757a0a64d52ac"
+      "blob_sha": "7618e58b9fe18794bc2cdd26e6b757a0a64d52ac",
+      "skills_sh": [
+        {
+          "rank": 269,
+          "name": "stitch-design-taste",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/stitch-design-taste",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "stitch-ui-design",
@@ -98004,7 +99097,58 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/sickn33/agentic-awesome-skills/blob/85e53c58f74fc96cca5a0bc5cdf904d1dc159c2e/skills/twitter-automation/SKILL.md",
-      "blob_sha": "97d5ac9024e5780247e14a176a6f464cecf17e2d"
+      "blob_sha": "97d5ac9024e5780247e14a176a6f464cecf17e2d",
+      "skills_sh": [
+        {
+          "rank": 22,
+          "name": "twitter-automation",
+          "source": "101-skills/superpowers",
+          "url": "https://www.skills.sh/101-skills/superpowers/twitter-automation",
+          "source_match": false
+        },
+        {
+          "rank": 58,
+          "name": "twitter-automation",
+          "source": "magentosh/superpowers",
+          "url": "https://www.skills.sh/magentosh/superpowers/twitter-automation",
+          "source_match": false
+        },
+        {
+          "rank": 62,
+          "name": "twitter-automation",
+          "source": "qu-skills/superpowers",
+          "url": "https://www.skills.sh/qu-skills/superpowers/twitter-automation",
+          "source_match": false
+        },
+        {
+          "rank": 69,
+          "name": "twitter-automation",
+          "source": "beltsh/superpowers",
+          "url": "https://www.skills.sh/beltsh/superpowers/twitter-automation",
+          "source_match": false
+        },
+        {
+          "rank": 74,
+          "name": "twitter-automation",
+          "source": "skills-shell/superpowers",
+          "url": "https://www.skills.sh/skills-shell/superpowers/twitter-automation",
+          "source_match": false
+        },
+        {
+          "rank": 118,
+          "name": "twitter-automation",
+          "source": "bankai-skills/superpowers",
+          "url": "https://www.skills.sh/bankai-skills/superpowers/twitter-automation",
+          "source_match": false
+        },
+        {
+          "rank": 125,
+          "name": "twitter-automation",
+          "source": "its-a-skill-issue/superpowers",
+          "url": "https://www.skills.sh/its-a-skill-issue/superpowers/twitter-automation",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "typescript-isolated-declaration-exports",
@@ -99616,7 +100760,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/supabase/agent-skills/blob/c9be0e931b7930f7d02126d04774d904c381e7d7/skills/supabase/SKILL.md",
-      "blob_sha": "66093e0a0f8d9268094c1a4b38c04419b787ca89"
+      "blob_sha": "66093e0a0f8d9268094c1a4b38c04419b787ca89",
+      "skills_sh": [
+        {
+          "rank": 266,
+          "name": "supabase",
+          "source": "supabase/agent-skills",
+          "url": "https://www.skills.sh/supabase/agent-skills/supabase",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "supabase-postgres-best-practices",
@@ -99629,6 +100782,15 @@
       "blob_sha": "6400792389dfcc82c81953054e546bd72ebcd259",
       "also_at": [
         "https://github.com/openai/plugins/blob/9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4/plugins/supabase/skills/supabase-postgres-best-practices/SKILL.md"
+      ],
+      "skills_sh": [
+        {
+          "rank": 163,
+          "name": "supabase-postgres-best-practices",
+          "source": "supabase/agent-skills",
+          "url": "https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
+          "source_match": true
+        }
       ]
     },
     {
@@ -99694,14 +100856,26 @@
       "blob_sha": "3697e73fe2f5b69c46edd5e88b8f2c296f5ee0df"
     },
     {
-      "name": "composition-patterns",
+      "name": "vercel-composition-patterns",
       "source": "vercel-labs/agent-skills",
       "path": "skills/composition-patterns/SKILL.md",
       "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md",
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/composition-patterns/SKILL.md",
-      "blob_sha": "c254967f2c09fab17a8c2f123a4f1d55d95a4eae"
+      "blob_sha": "c254967f2c09fab17a8c2f123a4f1d55d95a4eae",
+      "aliases": [
+        "composition-patterns"
+      ],
+      "skills_sh": [
+        {
+          "rank": 176,
+          "name": "vercel-composition-patterns",
+          "source": "vercel-labs/agent-skills",
+          "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-composition-patterns",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "deploy-to-vercel",
@@ -99714,14 +100888,26 @@
       "blob_sha": "f3bb68ba31294f0edf81fdb326ddc2666a24e0e0"
     },
     {
-      "name": "react-best-practices",
+      "name": "vercel-react-best-practices",
       "source": "vercel-labs/agent-skills",
       "path": "skills/react-best-practices/SKILL.md",
       "url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/react-best-practices/SKILL.md",
-      "blob_sha": "f5a51b96071cb285913badc2376c2aa56d9124a7"
+      "blob_sha": "f5a51b96071cb285913badc2376c2aa56d9124a7",
+      "aliases": [
+        "react-best-practices"
+      ],
+      "skills_sh": [
+        {
+          "rank": 50,
+          "name": "vercel-react-best-practices",
+          "source": "vercel-labs/agent-skills",
+          "url": "https://www.skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "react-native-skills",
@@ -99771,7 +100957,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
-      "blob_sha": "6e67f6e080d104973fe89a7903464c74d980edca"
+      "blob_sha": "6e67f6e080d104973fe89a7903464c74d980edca",
+      "skills_sh": [
+        {
+          "rank": 51,
+          "name": "web-design-guidelines",
+          "source": "vercel-labs/agent-skills",
+          "url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "writing-guidelines",
@@ -102626,7 +103821,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/Wallstreetrenegade/opendesign/blob/52611c07dbf922b775d813d6af1323c40fe20a52/skills/brandkit/SKILL.md",
-      "blob_sha": "3ef674ac63c51684d412f108dff91bd7a22eaab4"
+      "blob_sha": "3ef674ac63c51684d412f108dff91bd7a22eaab4",
+      "skills_sh": [
+        {
+          "rank": 272,
+          "name": "brandkit",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/brandkit",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "color-expert",
@@ -103496,7 +104700,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/Wallstreetrenegade/opendesign/blob/52611c07dbf922b775d813d6af1323c40fe20a52/skills/imagegen-frontend-mobile/SKILL.md",
-      "blob_sha": "f0b525c047cf84325ffdd3f850df71f3889b5bc0"
+      "blob_sha": "f0b525c047cf84325ffdd3f850df71f3889b5bc0",
+      "skills_sh": [
+        {
+          "rank": 283,
+          "name": "imagegen-frontend-mobile",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/imagegen-frontend-mobile",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "imagegen-frontend-web",
@@ -103506,7 +104719,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/Wallstreetrenegade/opendesign/blob/52611c07dbf922b775d813d6af1323c40fe20a52/skills/imagegen-frontend-web/SKILL.md",
-      "blob_sha": "b7e2a7e268f8ffd27d7f35de9092136ab4505413"
+      "blob_sha": "b7e2a7e268f8ffd27d7f35de9092136ab4505413",
+      "skills_sh": [
+        {
+          "rank": 282,
+          "name": "imagegen-frontend-web",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/imagegen-frontend-web",
+          "source_match": false
+        }
+      ]
     },
     {
       "name": "imagen",
@@ -105406,7 +106628,16 @@
       "category": "Productivity",
       "status": "reference",
       "upstream_url": "https://github.com/vercel-labs/skills/blob/d466dd73a430742e69b57acca1e97a91f72bf5a3/skills/find-skills/SKILL.md",
-      "blob_sha": "822c359b75f17f751fc127cc6117e0b64ccf9e37"
+      "blob_sha": "822c359b75f17f751fc127cc6117e0b64ccf9e37",
+      "skills_sh": [
+        {
+          "rank": 1,
+          "name": "find-skills",
+          "source": "vercel-labs/skills",
+          "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "design-mobile-apps",
@@ -105416,7 +106647,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
-      "blob_sha": "116bf08d1a7735d8e34bbadb93adc57f82ce1b99"
+      "blob_sha": "116bf08d1a7735d8e34bbadb93adc57f82ce1b99",
+      "skills_sh": [
+        {
+          "rank": 3,
+          "name": "design-mobile-apps",
+          "source": "designed-by-ai/skills",
+          "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "style-sampling",
@@ -105426,7 +106666,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/heygen-com/hyperframes/blob/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa/skills/style-sampling/SKILL.md",
-      "blob_sha": "d6e3a4ce315631aaaa21c06f1acc5aab43193037"
+      "blob_sha": "d6e3a4ce315631aaaa21c06f1acc5aab43193037",
+      "skills_sh": [
+        {
+          "rank": 194,
+          "name": "style-sampling",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/style-sampling",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-adk-code",
@@ -105436,7 +106685,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-adk-code/SKILL.md",
-      "blob_sha": "ff04ae9ceca5d5e1ef9afeef9f094da199f95ade"
+      "blob_sha": "ff04ae9ceca5d5e1ef9afeef9f094da199f95ade",
+      "skills_sh": [
+        {
+          "rank": 131,
+          "name": "google-agents-cli-adk-code",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-adk-code",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-deploy",
@@ -105446,7 +106704,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-deploy/SKILL.md",
-      "blob_sha": "e8d8b6c14200fdb25e6109ed4cde0ef5053cd7d5"
+      "blob_sha": "e8d8b6c14200fdb25e6109ed4cde0ef5053cd7d5",
+      "skills_sh": [
+        {
+          "rank": 132,
+          "name": "google-agents-cli-deploy",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-deploy",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-eval",
@@ -105456,7 +106723,16 @@
       "category": "Testing & quality",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-eval/SKILL.md",
-      "blob_sha": "f344dac03f83b448e786f7d5abbeb9f179a8c9c8"
+      "blob_sha": "f344dac03f83b448e786f7d5abbeb9f179a8c9c8",
+      "skills_sh": [
+        {
+          "rank": 135,
+          "name": "google-agents-cli-eval",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-eval",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-observability",
@@ -105466,7 +106742,16 @@
       "category": "Cloud & operations",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-observability/SKILL.md",
-      "blob_sha": "deb80f912a395376dfea1f21b9306d144ee192b2"
+      "blob_sha": "deb80f912a395376dfea1f21b9306d144ee192b2",
+      "skills_sh": [
+        {
+          "rank": 137,
+          "name": "google-agents-cli-observability",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-observability",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-publish",
@@ -105476,7 +106761,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-publish/SKILL.md",
-      "blob_sha": "b471afac4b507c4fe88343ef5de2df4c16f4468d"
+      "blob_sha": "b471afac4b507c4fe88343ef5de2df4c16f4468d",
+      "skills_sh": [
+        {
+          "rank": 133,
+          "name": "google-agents-cli-publish",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-publish",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-scaffold",
@@ -105486,7 +106780,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-scaffold/SKILL.md",
-      "blob_sha": "883750429ffc0451964180da99337909edd7a897"
+      "blob_sha": "883750429ffc0451964180da99337909edd7a897",
+      "skills_sh": [
+        {
+          "rank": 136,
+          "name": "google-agents-cli-scaffold",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-scaffold",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "google-agents-cli-workflow",
@@ -105496,7 +106799,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-workflow/SKILL.md",
-      "blob_sha": "58cb7630a4733c2aae6fe194fcf53e794863d586"
+      "blob_sha": "58cb7630a4733c2aae6fe194fcf53e794863d586",
+      "skills_sh": [
+        {
+          "rank": 134,
+          "name": "google-agents-cli-workflow",
+          "source": "google/agents-cli",
+          "url": "https://www.skills.sh/google/agents-cli/google-agents-cli-workflow",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "animate-expo",
@@ -105556,7 +106868,16 @@
       "category": "Web & design",
       "status": "reference",
       "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/find-animation-opportunities/SKILL.md",
-      "blob_sha": "5a78cca74385d4e89b93c1f224b4fa9576ec4d00"
+      "blob_sha": "5a78cca74385d4e89b93c1f224b4fa9576ec4d00",
+      "skills_sh": [
+        {
+          "rank": 298,
+          "name": "find-animation-opportunities",
+          "source": "emilkowalski/skills",
+          "url": "https://www.skills.sh/emilkowalski/skills/find-animation-opportunities",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "fix-layout-shift",
@@ -105616,7 +106937,16 @@
       "category": "Testing & quality",
       "status": "reference",
       "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/review-animations/SKILL.md",
-      "blob_sha": "58d6c2da30397d12ea3220acc7183765492a4b58"
+      "blob_sha": "58d6c2da30397d12ea3220acc7183765492a4b58",
+      "skills_sh": [
+        {
+          "rank": 264,
+          "name": "review-animations",
+          "source": "emilkowalski/skills",
+          "url": "https://www.skills.sh/emilkowalski/skills/review-animations",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "ui-research",
@@ -105646,7 +106976,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ace-step/SKILL.md",
-      "blob_sha": "2b355f313b400cbb519f0190714a8cc318c853c6"
+      "blob_sha": "2b355f313b400cbb519f0190714a8cc318c853c6",
+      "skills_sh": [
+        {
+          "rank": 271,
+          "name": "ace-step",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ace-step",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "ai-image-generation",
@@ -105656,7 +106995,72 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-image-generation/SKILL.md",
-      "blob_sha": "399d33c5330e41df4d25b1142db9909c868ec4c1"
+      "blob_sha": "399d33c5330e41df4d25b1142db9909c868ec4c1",
+      "skills_sh": [
+        {
+          "rank": 21,
+          "name": "ai-image-generation",
+          "source": "101-skills/superpowers",
+          "url": "https://www.skills.sh/101-skills/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 55,
+          "name": "ai-image-generation",
+          "source": "magentosh/superpowers",
+          "url": "https://www.skills.sh/magentosh/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 64,
+          "name": "ai-image-generation",
+          "source": "qu-skills/superpowers",
+          "url": "https://www.skills.sh/qu-skills/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 67,
+          "name": "ai-image-generation",
+          "source": "beltsh/superpowers",
+          "url": "https://www.skills.sh/beltsh/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 72,
+          "name": "ai-image-generation",
+          "source": "skills-shell/superpowers",
+          "url": "https://www.skills.sh/skills-shell/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 100,
+          "name": "ai-image-generation",
+          "source": "gencraft-labs/skills",
+          "url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 115,
+          "name": "ai-image-generation",
+          "source": "bankai-skills/superpowers",
+          "url": "https://www.skills.sh/bankai-skills/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 124,
+          "name": "ai-image-generation",
+          "source": "its-a-skill-issue/superpowers",
+          "url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-image-generation",
+          "source_match": false
+        },
+        {
+          "rank": 248,
+          "name": "ai-image-generation",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-image-generation",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "ai-music",
@@ -105666,7 +107070,23 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-music/SKILL.md",
-      "blob_sha": "4009596b2e187145f4437823a00e8fce6de890b0"
+      "blob_sha": "4009596b2e187145f4437823a00e8fce6de890b0",
+      "skills_sh": [
+        {
+          "rank": 98,
+          "name": "ai-music",
+          "source": "gencraft-labs/skills",
+          "url": "https://www.skills.sh/gencraft-labs/skills/ai-music",
+          "source_match": false
+        },
+        {
+          "rank": 270,
+          "name": "ai-music",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-music",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "ai-video-generation",
@@ -105676,7 +107096,72 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-video-generation/SKILL.md",
-      "blob_sha": "14519cbf2a64097485228ec00c39c3b959b0adbc"
+      "blob_sha": "14519cbf2a64097485228ec00c39c3b959b0adbc",
+      "skills_sh": [
+        {
+          "rank": 20,
+          "name": "ai-video-generation",
+          "source": "101-skills/superpowers",
+          "url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 56,
+          "name": "ai-video-generation",
+          "source": "magentosh/superpowers",
+          "url": "https://www.skills.sh/magentosh/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 63,
+          "name": "ai-video-generation",
+          "source": "qu-skills/superpowers",
+          "url": "https://www.skills.sh/qu-skills/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 65,
+          "name": "ai-video-generation",
+          "source": "beltsh/superpowers",
+          "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 73,
+          "name": "ai-video-generation",
+          "source": "skills-shell/superpowers",
+          "url": "https://www.skills.sh/skills-shell/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 102,
+          "name": "ai-video-generation",
+          "source": "gencraft-labs/skills",
+          "url": "https://www.skills.sh/gencraft-labs/skills/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 116,
+          "name": "ai-video-generation",
+          "source": "bankai-skills/superpowers",
+          "url": "https://www.skills.sh/bankai-skills/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 127,
+          "name": "ai-video-generation",
+          "source": "its-a-skill-issue/superpowers",
+          "url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-video-generation",
+          "source_match": false
+        },
+        {
+          "rank": 249,
+          "name": "ai-video-generation",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-video-generation",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "codex-pet",
@@ -105686,7 +107171,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/codex-pet/SKILL.md",
-      "blob_sha": "5bf974ca2283ddea0754b3a63be6761d88018222"
+      "blob_sha": "5bf974ca2283ddea0754b3a63be6761d88018222",
+      "skills_sh": [
+        {
+          "rank": 239,
+          "name": "codex-pet",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/codex-pet",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "controlnet-pose",
@@ -105696,7 +107190,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/controlnet-pose/SKILL.md",
-      "blob_sha": "5f280e588e806c7c5358530b7bdb7ced2c405776"
+      "blob_sha": "5f280e588e806c7c5358530b7bdb7ced2c405776",
+      "skills_sh": [
+        {
+          "rank": 257,
+          "name": "controlnet-pose",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/controlnet-pose",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "elevenlabs-music-generation",
@@ -105706,7 +107209,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/elevenlabs-music-generation/SKILL.md",
-      "blob_sha": "4f5e448c20ff654fde478e35cb2c3e4f00f28821"
+      "blob_sha": "4f5e448c20ff654fde478e35cb2c3e4f00f28821",
+      "skills_sh": [
+        {
+          "rank": 260,
+          "name": "elevenlabs-music-generation",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/elevenlabs-music-generation",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "flux-2-klein",
@@ -105716,7 +107228,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/flux-2-klein/SKILL.md",
-      "blob_sha": "6c41cbe978c21eb3edd075acd744324280d294e9"
+      "blob_sha": "6c41cbe978c21eb3edd075acd744324280d294e9",
+      "skills_sh": [
+        {
+          "rank": 230,
+          "name": "flux-2-klein",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/flux-2-klein",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "flux-kontext",
@@ -105726,7 +107247,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/flux-kontext/SKILL.md",
-      "blob_sha": "3018f9f977844f09900acdcfb2c73084c88bcb20"
+      "blob_sha": "3018f9f977844f09900acdcfb2c73084c88bcb20",
+      "skills_sh": [
+        {
+          "rank": 223,
+          "name": "flux-kontext",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/flux-kontext",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "gpt-image-2",
@@ -105746,7 +107276,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/gpt-image-edit/SKILL.md",
-      "blob_sha": "f7753225d9e2adf8042d976dfa8f16be4df24180"
+      "blob_sha": "f7753225d9e2adf8042d976dfa8f16be4df24180",
+      "skills_sh": [
+        {
+          "rank": 227,
+          "name": "gpt-image-edit",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/gpt-image-edit",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "image-edit",
@@ -105756,7 +107295,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-edit/SKILL.md",
-      "blob_sha": "812c9002a9e067560f9802517fd18a919d551e8d"
+      "blob_sha": "812c9002a9e067560f9802517fd18a919d551e8d",
+      "skills_sh": [
+        {
+          "rank": 221,
+          "name": "image-edit",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-edit",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "image-inpainting",
@@ -105766,7 +107314,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-inpainting/SKILL.md",
-      "blob_sha": "154b216cd02cbee697be0c8f6279971b841eda73"
+      "blob_sha": "154b216cd02cbee697be0c8f6279971b841eda73",
+      "skills_sh": [
+        {
+          "rank": 255,
+          "name": "image-inpainting",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-inpainting",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "image-outpainting",
@@ -105776,7 +107333,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-outpainting/SKILL.md",
-      "blob_sha": "ab1e3431c135166981d4b084821559396e347d11"
+      "blob_sha": "ab1e3431c135166981d4b084821559396e347d11",
+      "skills_sh": [
+        {
+          "rank": 261,
+          "name": "image-outpainting",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-outpainting",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "image-to-video",
@@ -105786,7 +107352,23 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-to-video/SKILL.md",
-      "blob_sha": "09ad3bd9f7dddbb4edede0524f09144392cbc01b"
+      "blob_sha": "09ad3bd9f7dddbb4edede0524f09144392cbc01b",
+      "skills_sh": [
+        {
+          "rank": 103,
+          "name": "image-to-video",
+          "source": "gencraft-labs/skills",
+          "url": "https://www.skills.sh/gencraft-labs/skills/image-to-video",
+          "source_match": false
+        },
+        {
+          "rank": 219,
+          "name": "image-to-video",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/image-to-video",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "kling-3-0",
@@ -105796,7 +107378,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/kling-3-0/SKILL.md",
-      "blob_sha": "e5abd292177f0b6909c70fb7aa4dda661d949648"
+      "blob_sha": "e5abd292177f0b6909c70fb7aa4dda661d949648",
+      "skills_sh": [
+        {
+          "rank": 236,
+          "name": "kling-3-0",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/kling-3-0",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "nano-banana-2",
@@ -105806,7 +107397,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/nano-banana-2/SKILL.md",
-      "blob_sha": "a07e693c89fe9ce567d0ee4a981d8ceac477928c"
+      "blob_sha": "a07e693c89fe9ce567d0ee4a981d8ceac477928c",
+      "skills_sh": [
+        {
+          "rank": 220,
+          "name": "nano-banana-2",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/nano-banana-2",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "nano-banana-edit",
@@ -105816,7 +107416,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/nano-banana-edit/SKILL.md",
-      "blob_sha": "69e58aef4c8e9b5da7f176824dcde97e6d3376f7"
+      "blob_sha": "69e58aef4c8e9b5da7f176824dcde97e6d3376f7",
+      "skills_sh": [
+        {
+          "rank": 222,
+          "name": "nano-banana-edit",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/nano-banana-edit",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "relight",
@@ -105826,7 +107435,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/relight/SKILL.md",
-      "blob_sha": "86ef31dd00cc3b806cf98d4e8c5b6c71350644f2"
+      "blob_sha": "86ef31dd00cc3b806cf98d4e8c5b6c71350644f2",
+      "skills_sh": [
+        {
+          "rank": 262,
+          "name": "relight",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/relight",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "runcomfy-cli",
@@ -105836,7 +107454,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/runcomfy-cli/SKILL.md",
-      "blob_sha": "ee1c4acd74bb22772bda11b33a0e08c7de7bc511"
+      "blob_sha": "ee1c4acd74bb22772bda11b33a0e08c7de7bc511",
+      "skills_sh": [
+        {
+          "rank": 250,
+          "name": "runcomfy-cli",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/runcomfy-cli",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "seedance-v2",
@@ -105846,7 +107473,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/seedance-v2/SKILL.md",
-      "blob_sha": "49be7fa3b30cc29f2607af5a2ead811b192d7c5c"
+      "blob_sha": "49be7fa3b30cc29f2607af5a2ead811b192d7c5c",
+      "skills_sh": [
+        {
+          "rank": 228,
+          "name": "seedance-v2",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/seedance-v2",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "video-edit",
@@ -105856,7 +107492,23 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-edit/SKILL.md",
-      "blob_sha": "04e413e9d56c0f80039794dff564d835c66b4efd"
+      "blob_sha": "04e413e9d56c0f80039794dff564d835c66b4efd",
+      "skills_sh": [
+        {
+          "rank": 99,
+          "name": "video-edit",
+          "source": "gencraft-labs/skills",
+          "url": "https://www.skills.sh/gencraft-labs/skills/video-edit",
+          "source_match": false
+        },
+        {
+          "rank": 218,
+          "name": "video-edit",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-edit",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "video-extend",
@@ -105866,7 +107518,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-extend/SKILL.md",
-      "blob_sha": "a6710eb9671c4a79adcc55e1d8613ecf2c8aad93"
+      "blob_sha": "a6710eb9671c4a79adcc55e1d8613ecf2c8aad93",
+      "skills_sh": [
+        {
+          "rank": 259,
+          "name": "video-extend",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-extend",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "video-inpainting",
@@ -105876,7 +107537,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-inpainting/SKILL.md",
-      "blob_sha": "6ce1667a12c5c3fbab42843b921890925b70e7d1"
+      "blob_sha": "6ce1667a12c5c3fbab42843b921890925b70e7d1",
+      "skills_sh": [
+        {
+          "rank": 254,
+          "name": "video-inpainting",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-inpainting",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "video-outpainting",
@@ -105886,7 +107556,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-outpainting/SKILL.md",
-      "blob_sha": "423d2c92791736147baa9916bf72a3eb7c594b09"
+      "blob_sha": "423d2c92791736147baa9916bf72a3eb7c594b09",
+      "skills_sh": [
+        {
+          "rank": 263,
+          "name": "video-outpainting",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/video-outpainting",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "wan-2-7",
@@ -105896,7 +107575,16 @@
       "category": "Media & creative",
       "status": "reference",
       "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/wan-2-7/SKILL.md",
-      "blob_sha": "fceb5e2be70d1a7eb0bfdf9a9bb63f5823dc81b1"
+      "blob_sha": "fceb5e2be70d1a7eb0bfdf9a9bb63f5823dc81b1",
+      "skills_sh": [
+        {
+          "rank": 225,
+          "name": "wan-2-7",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/wan-2-7",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "caveman-commit",
@@ -105906,7 +107594,16 @@
       "category": "Development & other",
       "status": "reference",
       "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-commit/SKILL.md",
-      "blob_sha": "e13d6afc293d3bdebbefe8b23a9d09144595e874"
+      "blob_sha": "e13d6afc293d3bdebbefe8b23a9d09144595e874",
+      "skills_sh": [
+        {
+          "rank": 210,
+          "name": "caveman-commit",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-commit",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "caveman-compress",
@@ -105916,7 +107613,16 @@
       "category": "Productivity",
       "status": "reference",
       "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-compress/SKILL.md",
-      "blob_sha": "9f77893a780c9e5a57b24532ecf1fa4723a50147"
+      "blob_sha": "9f77893a780c9e5a57b24532ecf1fa4723a50147",
+      "skills_sh": [
+        {
+          "rank": 205,
+          "name": "caveman-compress",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-compress",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "caveman-discover",
@@ -105986,7 +107692,16 @@
       "category": "Testing & quality",
       "status": "reference",
       "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-review/SKILL.md",
-      "blob_sha": "ed2bf49948c1514c147a699a484456a5ff7b27f7"
+      "blob_sha": "ed2bf49948c1514c147a699a484456a5ff7b27f7",
+      "skills_sh": [
+        {
+          "rank": 213,
+          "name": "caveman-review",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-review",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "caveman-setup",
@@ -106006,7 +107721,16 @@
       "category": "AI & data",
       "status": "reference",
       "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-stats/SKILL.md",
-      "blob_sha": "e88c09b476117aa9e98843fa68282288f4fe1682"
+      "blob_sha": "e88c09b476117aa9e98843fa68282288f4fe1682",
+      "skills_sh": [
+        {
+          "rank": 242,
+          "name": "caveman-stats",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-stats",
+          "source_match": true
+        }
+      ]
     },
     {
       "name": "investigate-first",
@@ -106057,7 +107781,1727 @@
       "status": "reference",
       "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/verify-and-stop/SKILL.md",
       "blob_sha": "58a9cd7bbf500bc2905260f908dbcd03f107fa93"
+    },
+    {
+      "name": "ui-taste",
+      "source": "uizze.sh",
+      "path": "registry/ui-taste/SKILL.md",
+      "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+      "category": "Web & design",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://uizze.sh/",
+      "discovery_url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 17,
+          "name": "ui-taste",
+          "source": "uizze.sh",
+          "url": "https://www.skills.sh/site/uizze.sh/ui-taste",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "ai-avatar-video",
+      "source": "101-skills/superpowers",
+      "path": "tools/video/ai-avatar-video/SKILL.md",
+      "url": "https://github.com/101-skills/superpowers/blob/ad7935d9a1972c81b87fa00deb27869b0524e371/tools/video/ai-avatar-video/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/101-skills/superpowers/blob/ad7935d9a1972c81b87fa00deb27869b0524e371/tools/video/ai-avatar-video/SKILL.md",
+      "blob_sha": "719f28b86632ec7d227d90e7ec96c3d1228fb468",
+      "discovery_url": "https://www.skills.sh/101-skills/superpowers/ai-avatar-video",
+      "skills_sh": [
+        {
+          "rank": 23,
+          "name": "ai-avatar-video",
+          "source": "101-skills/superpowers",
+          "url": "https://www.skills.sh/101-skills/superpowers/ai-avatar-video",
+          "source_match": true
+        },
+        {
+          "rank": 57,
+          "name": "ai-avatar-video",
+          "source": "magentosh/superpowers",
+          "url": "https://www.skills.sh/magentosh/superpowers/ai-avatar-video",
+          "source_match": false
+        },
+        {
+          "rank": 60,
+          "name": "ai-avatar-video",
+          "source": "qu-skills/superpowers",
+          "url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+          "source_match": false
+        },
+        {
+          "rank": 68,
+          "name": "ai-avatar-video",
+          "source": "beltsh/superpowers",
+          "url": "https://www.skills.sh/beltsh/superpowers/ai-avatar-video",
+          "source_match": false
+        },
+        {
+          "rank": 75,
+          "name": "ai-avatar-video",
+          "source": "skills-shell/superpowers",
+          "url": "https://www.skills.sh/skills-shell/superpowers/ai-avatar-video",
+          "source_match": false
+        },
+        {
+          "rank": 117,
+          "name": "ai-avatar-video",
+          "source": "bankai-skills/superpowers",
+          "url": "https://www.skills.sh/bankai-skills/superpowers/ai-avatar-video",
+          "source_match": false
+        },
+        {
+          "rank": 126,
+          "name": "ai-avatar-video",
+          "source": "its-a-skill-issue/superpowers",
+          "url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-avatar-video",
+          "source_match": false
+        },
+        {
+          "rank": 251,
+          "name": "ai-avatar-video",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/ai-avatar-video",
+          "source_match": false
+        }
+      ]
+    },
+    {
+      "name": "lark-doc",
+      "source": "larksuite/cli",
+      "path": "skills/lark-doc/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-doc/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-doc/SKILL.md",
+      "blob_sha": "03b43478289334a3e547e7ade3f70dce00848054",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-doc",
+      "skills_sh": [
+        {
+          "rank": 30,
+          "name": "lark-doc",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-doc",
+          "source_match": false
+        },
+        {
+          "rank": 165,
+          "name": "lark-doc",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-doc",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-shared",
+      "source": "larksuite/cli",
+      "path": "skills/lark-shared/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-shared/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-shared/SKILL.md",
+      "blob_sha": "9e54704bcd1a494bbdb69e4142b31054e10ec1f0",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-shared",
+      "skills_sh": [
+        {
+          "rank": 31,
+          "name": "lark-shared",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-shared",
+          "source_match": false
+        },
+        {
+          "rank": 172,
+          "name": "lark-shared",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-shared",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-drive",
+      "source": "larksuite/cli",
+      "path": "skills/lark-drive/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-drive/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-drive/SKILL.md",
+      "blob_sha": "2a1666cebf07c8c66feabb73f1705b9f9cf509c3",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-drive",
+      "skills_sh": [
+        {
+          "rank": 32,
+          "name": "lark-drive",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-drive",
+          "source_match": false
+        },
+        {
+          "rank": 175,
+          "name": "lark-drive",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-drive",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-sheets",
+      "source": "larksuite/cli",
+      "path": "skills/lark-sheets/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-sheets/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-sheets/SKILL.md",
+      "blob_sha": "83b95fa6ec61d72c70c26d57d4db9b7a0e006cd9",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-sheets",
+      "skills_sh": [
+        {
+          "rank": 33,
+          "name": "lark-sheets",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-sheets",
+          "source_match": false
+        },
+        {
+          "rank": 178,
+          "name": "lark-sheets",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-sheets",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-base",
+      "source": "larksuite/cli",
+      "path": "skills/lark-base/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-base/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-base/SKILL.md",
+      "blob_sha": "2d9d7259cdd70fd0954b94c43890d927c7521213",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-base",
+      "skills_sh": [
+        {
+          "rank": 34,
+          "name": "lark-base",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-base",
+          "source_match": false
+        },
+        {
+          "rank": 170,
+          "name": "lark-base",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-base",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-wiki",
+      "source": "larksuite/cli",
+      "path": "skills/lark-wiki/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-wiki/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-wiki/SKILL.md",
+      "blob_sha": "186dc5eaaad602e38a325b366ae286123e869b80",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-wiki",
+      "skills_sh": [
+        {
+          "rank": 35,
+          "name": "lark-wiki",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-wiki",
+          "source_match": false
+        },
+        {
+          "rank": 179,
+          "name": "lark-wiki",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-wiki",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-im",
+      "source": "larksuite/cli",
+      "path": "skills/lark-im/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-im/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-im/SKILL.md",
+      "blob_sha": "5e1a3398932f64d4e7140e623931fb78c591a3ce",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-im",
+      "skills_sh": [
+        {
+          "rank": 36,
+          "name": "lark-im",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-im",
+          "source_match": false
+        },
+        {
+          "rank": 177,
+          "name": "lark-im",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-im",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-calendar",
+      "source": "larksuite/cli",
+      "path": "skills/lark-calendar/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-calendar/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-calendar/SKILL.md",
+      "blob_sha": "65e82642146891375941126fa21687dd1314fbf2",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-calendar",
+      "skills_sh": [
+        {
+          "rank": 37,
+          "name": "lark-calendar",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-calendar",
+          "source_match": false
+        },
+        {
+          "rank": 182,
+          "name": "lark-calendar",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-calendar",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-approval",
+      "source": "larksuite/cli",
+      "path": "skills/lark-approval/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-approval/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-approval/SKILL.md",
+      "blob_sha": "3ebd27929be731ebe9153c2d431424039e1f5ab9",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-approval",
+      "skills_sh": [
+        {
+          "rank": 38,
+          "name": "lark-approval",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-approval",
+          "source_match": false
+        },
+        {
+          "rank": 199,
+          "name": "lark-approval",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-approval",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-contact",
+      "source": "larksuite/cli",
+      "path": "skills/lark-contact/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-contact/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-contact/SKILL.md",
+      "blob_sha": "2ea45d3e7c95b39d78d27db640bf667e9a5cd0e9",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-contact",
+      "skills_sh": [
+        {
+          "rank": 39,
+          "name": "lark-contact",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-contact",
+          "source_match": false
+        },
+        {
+          "rank": 186,
+          "name": "lark-contact",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-contact",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-task",
+      "source": "larksuite/cli",
+      "path": "skills/lark-task/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-task/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-task/SKILL.md",
+      "blob_sha": "5962c055a8154bbe285afc33b99b181138f93973",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-task",
+      "skills_sh": [
+        {
+          "rank": 40,
+          "name": "lark-task",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-task",
+          "source_match": false
+        },
+        {
+          "rank": 181,
+          "name": "lark-task",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-task",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-mail",
+      "source": "larksuite/cli",
+      "path": "skills/lark-mail/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-mail/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-mail/SKILL.md",
+      "blob_sha": "c5d1087443fdc10fe2c8378a9a01c4fe4b78c047",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-mail",
+      "skills_sh": [
+        {
+          "rank": 41,
+          "name": "lark-mail",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-mail",
+          "source_match": false
+        },
+        {
+          "rank": 184,
+          "name": "lark-mail",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-mail",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-slides",
+      "source": "larksuite/cli",
+      "path": "skills/lark-slides/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-slides/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-slides/SKILL.md",
+      "blob_sha": "dd264d26ff1f8e34c56a619c2a0cb5fc286a4c93",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-slides",
+      "skills_sh": [
+        {
+          "rank": 42,
+          "name": "lark-slides",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-slides",
+          "source_match": false
+        },
+        {
+          "rank": 215,
+          "name": "lark-slides",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-slides",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-whiteboard",
+      "source": "larksuite/cli",
+      "path": "skills/lark-whiteboard/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-whiteboard/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-whiteboard/SKILL.md",
+      "blob_sha": "9152c32aa9ae766468cb298266a6aec76a4a453f",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-whiteboard",
+      "skills_sh": [
+        {
+          "rank": 43,
+          "name": "lark-whiteboard",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-whiteboard",
+          "source_match": false
+        },
+        {
+          "rank": 180,
+          "name": "lark-whiteboard",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-whiteboard",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-event",
+      "source": "larksuite/cli",
+      "path": "skills/lark-event/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-event/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-event/SKILL.md",
+      "blob_sha": "72c318cc418648d846e08171b208ff5afc13b5cc",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-event",
+      "skills_sh": [
+        {
+          "rank": 44,
+          "name": "lark-event",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-event",
+          "source_match": false
+        },
+        {
+          "rank": 185,
+          "name": "lark-event",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-event",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "source": "larksuite/cli",
+      "path": "skills/lark-openapi-explorer/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-openapi-explorer/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-openapi-explorer/SKILL.md",
+      "blob_sha": "508193a09250b545d77c4b63fd2344966f853a56",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-openapi-explorer",
+      "skills_sh": [
+        {
+          "rank": 45,
+          "name": "lark-openapi-explorer",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-openapi-explorer",
+          "source_match": false
+        },
+        {
+          "rank": 189,
+          "name": "lark-openapi-explorer",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-openapi-explorer",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-attendance",
+      "source": "larksuite/cli",
+      "path": "skills/lark-attendance/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-attendance/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-attendance/SKILL.md",
+      "blob_sha": "74922931ee7f5621edd027c5e2a9fed994da35ad",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-attendance",
+      "skills_sh": [
+        {
+          "rank": 46,
+          "name": "lark-attendance",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-attendance",
+          "source_match": false
+        },
+        {
+          "rank": 216,
+          "name": "lark-attendance",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-attendance",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-skill-maker",
+      "source": "larksuite/cli",
+      "path": "skills/lark-skill-maker/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-skill-maker/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-skill-maker/SKILL.md",
+      "blob_sha": "cdb3f566a8c098d638d3d5031f34d4ac8aed02b7",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-skill-maker",
+      "skills_sh": [
+        {
+          "rank": 47,
+          "name": "lark-skill-maker",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-skill-maker",
+          "source_match": false
+        },
+        {
+          "rank": 190,
+          "name": "lark-skill-maker",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-skill-maker",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-workflow-meeting-summary",
+      "source": "larksuite/cli",
+      "path": "skills/lark-workflow-meeting-summary/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-workflow-meeting-summary/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-workflow-meeting-summary/SKILL.md",
+      "blob_sha": "e48056c41da9eb664cac9feabe4e40bb5c8cbe66",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-workflow-meeting-summary",
+      "skills_sh": [
+        {
+          "rank": 48,
+          "name": "lark-workflow-meeting-summary",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-workflow-meeting-summary",
+          "source_match": false
+        },
+        {
+          "rank": 187,
+          "name": "lark-workflow-meeting-summary",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-workflow-meeting-summary",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "source": "larksuite/cli",
+      "path": "skills/lark-workflow-standup-report/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-workflow-standup-report/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-workflow-standup-report/SKILL.md",
+      "blob_sha": "4903553ca8ffd48b1669ea88fbda2bf0578827b3",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-workflow-standup-report",
+      "skills_sh": [
+        {
+          "rank": 49,
+          "name": "lark-workflow-standup-report",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-workflow-standup-report",
+          "source_match": false
+        },
+        {
+          "rank": 188,
+          "name": "lark-workflow-standup-report",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-workflow-standup-report",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "hyperframes-animation",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/hyperframes-animation/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 52,
+          "name": "hyperframes-animation",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-animation",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-okr",
+      "source": "larksuite/cli",
+      "path": "skills/lark-okr/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-okr/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-okr/SKILL.md",
+      "blob_sha": "12234bc135b3f6ab7bb6a3158110510ff16d7061",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-okr",
+      "skills_sh": [
+        {
+          "rank": 54,
+          "name": "lark-okr",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-okr",
+          "source_match": false
+        },
+        {
+          "rank": 234,
+          "name": "lark-okr",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-okr",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-markdown",
+      "source": "larksuite/cli",
+      "path": "skills/lark-markdown/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-markdown/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-markdown/SKILL.md",
+      "blob_sha": "ce527b96f61ebce3454d61c436c5e3daa318666f",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-markdown",
+      "skills_sh": [
+        {
+          "rank": 59,
+          "name": "lark-markdown",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-markdown",
+          "source_match": false
+        },
+        {
+          "rank": 237,
+          "name": "lark-markdown",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-markdown",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "hyperframes-core",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/hyperframes-core/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-core",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-core",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 93,
+          "name": "hyperframes-core",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-core",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-apps",
+      "source": "larksuite/cli",
+      "path": "skills/lark-apps/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-apps/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-apps/SKILL.md",
+      "blob_sha": "1e871b0aea7fecd24d025cdcbcebb43f49e9614c",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-apps",
+      "skills_sh": [
+        {
+          "rank": 95,
+          "name": "lark-apps",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-apps",
+          "source_match": false
+        },
+        {
+          "rank": 291,
+          "name": "lark-apps",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-apps",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "hyperframes-creative",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/hyperframes-creative/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-creative",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-creative",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 97,
+          "name": "hyperframes-creative",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-creative",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "hyperframes-keyframes",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/hyperframes-keyframes/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-keyframes",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-keyframes",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 112,
+          "name": "hyperframes-keyframes",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-keyframes",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "hyperframes-audio",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/hyperframes-audio/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-audio",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-audio",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 129,
+          "name": "hyperframes-audio",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-audio",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "general-video",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/general-video/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/general-video",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/general-video",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 130,
+          "name": "general-video",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/general-video",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "resolving-merge-conflicts",
+      "source": "mattpocock/skills",
+      "path": "registry/resolving-merge-conflicts/SKILL.md",
+      "url": "https://www.skills.sh/mattpocock/skills/resolving-merge-conflicts",
+      "category": "Development & other",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "discovery_url": "https://www.skills.sh/mattpocock/skills/resolving-merge-conflicts",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 161,
+          "name": "resolving-merge-conflicts",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/resolving-merge-conflicts",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "product-launch-video",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/product-launch-video/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/product-launch-video",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/product-launch-video",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 162,
+          "name": "product-launch-video",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/product-launch-video",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "paper-context-resolver",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/paper-context-resolver/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/paper-context-resolver/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/paper-context-resolver/SKILL.md",
+      "blob_sha": "f65d98f1b927f48c0db2e2e5369326c1b9943e17",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/paper-context-resolver",
+      "skills_sh": [
+        {
+          "rank": 166,
+          "name": "paper-context-resolver",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/paper-context-resolver",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "repo-intake-and-plan",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/repo-intake-and-plan/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/repo-intake-and-plan/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/repo-intake-and-plan/SKILL.md",
+      "blob_sha": "56441bc128529f2c0f52327339671d5a02b4baa7",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/repo-intake-and-plan",
+      "skills_sh": [
+        {
+          "rank": 167,
+          "name": "repo-intake-and-plan",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/repo-intake-and-plan",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "minimal-run-and-audit",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/minimal-run-and-audit/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/minimal-run-and-audit/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/minimal-run-and-audit/SKILL.md",
+      "blob_sha": "2acf95428cf58e83c6a3db34321ac34506ce4d95",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/minimal-run-and-audit",
+      "skills_sh": [
+        {
+          "rank": 168,
+          "name": "minimal-run-and-audit",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/minimal-run-and-audit",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "env-and-assets-bootstrap",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/env-and-assets-bootstrap/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/env-and-assets-bootstrap/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/env-and-assets-bootstrap/SKILL.md",
+      "blob_sha": "09fe48dac272a762327a271e56639b8025ab1b50",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/env-and-assets-bootstrap",
+      "skills_sh": [
+        {
+          "rank": 169,
+          "name": "env-and-assets-bootstrap",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/env-and-assets-bootstrap",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "faceless-explainer",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/faceless-explainer/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/faceless-explainer",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/faceless-explainer",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 171,
+          "name": "faceless-explainer",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/faceless-explainer",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "motion-graphics",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/motion-graphics/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/motion-graphics",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/motion-graphics",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 183,
+          "name": "motion-graphics",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/motion-graphics",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "python-appservice-deploy",
+      "source": "microsoft/azure-skills",
+      "path": "registry/python-appservice-deploy/SKILL.md",
+      "url": "https://www.skills.sh/microsoft/azure-skills/python-appservice-deploy",
+      "category": "Cloud & operations",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/microsoft/azure-skills",
+      "discovery_url": "https://www.skills.sh/microsoft/azure-skills/python-appservice-deploy",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 198,
+          "name": "python-appservice-deploy",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/python-appservice-deploy",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "uizze-ui",
+      "source": "uizze/uizze",
+      "path": "skills/uizze-ui/SKILL.md",
+      "url": "https://github.com/uizze/uizze/blob/f313e5720d0f1c439f1733d66d48a5f71c6100c8/skills/uizze-ui/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/uizze/uizze/blob/f313e5720d0f1c439f1733d66d48a5f71c6100c8/skills/uizze-ui/SKILL.md",
+      "blob_sha": "05cd0e6e01ec2c3a9a3e8678a85cd5d5385dabfc",
+      "discovery_url": "https://www.skills.sh/uizze/uizze/uizze-ui",
+      "skills_sh": [
+        {
+          "rank": 217,
+          "name": "uizze-ui",
+          "source": "uizze/uizze",
+          "url": "https://www.skills.sh/uizze/uizze/uizze-ui",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "happyhorse-1-0",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "happyhorse-1-0/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/happyhorse-1-0/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/happyhorse-1-0/SKILL.md",
+      "blob_sha": "549ae576c0dcc7d1625a1aeee404bd516b241d2d",
+      "discovery_url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/happyhorse-1-0",
+      "skills_sh": [
+        {
+          "rank": 229,
+          "name": "happyhorse-1-0",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/happyhorse-1-0",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "caveman-help",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-help/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-help/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-help/SKILL.md",
+      "blob_sha": "7805b3748cb95baca18a8be324f8d8597216e947",
+      "discovery_url": "https://www.skills.sh/juliusbrussee/caveman/caveman-help",
+      "skills_sh": [
+        {
+          "rank": 231,
+          "name": "caveman-help",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/caveman-help",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "embedded-captions",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/embedded-captions/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/embedded-captions",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/embedded-captions",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 232,
+          "name": "embedded-captions",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/embedded-captions",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "hyperframes-studio",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/hyperframes-studio/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-studio",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-studio",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 233,
+          "name": "hyperframes-studio",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-studio",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "pr-to-video",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/pr-to-video/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/pr-to-video",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/pr-to-video",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 235,
+          "name": "pr-to-video",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/pr-to-video",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "minimalist-ui",
+      "source": "leonxlnx/taste-skill",
+      "path": "registry/minimalist-ui/SKILL.md",
+      "url": "https://www.skills.sh/leonxlnx/taste-skill/minimalist-ui",
+      "category": "Web & design",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/leonxlnx/taste-skill",
+      "discovery_url": "https://www.skills.sh/leonxlnx/taste-skill/minimalist-ui",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 238,
+          "name": "minimalist-ui",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/minimalist-ui",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "ios-design",
+      "source": "uizze.sh",
+      "path": "registry/ios-design/SKILL.md",
+      "url": "https://www.skills.sh/site/uizze.sh/ios-design",
+      "category": "Web & design",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://uizze.sh/",
+      "discovery_url": "https://www.skills.sh/site/uizze.sh/ios-design",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 240,
+          "name": "ios-design",
+          "source": "uizze.sh",
+          "url": "https://www.skills.sh/site/uizze.sh/ios-design",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "music-to-video",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/music-to-video/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/music-to-video",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/music-to-video",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 241,
+          "name": "music-to-video",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/music-to-video",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "cavecrew",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/cavecrew/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/cavecrew/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/cavecrew/SKILL.md",
+      "blob_sha": "749c5df616c17c1e4f82b46f6fbd1dc5727f12bf",
+      "discovery_url": "https://www.skills.sh/juliusbrussee/caveman/cavecrew",
+      "skills_sh": [
+        {
+          "rank": 243,
+          "name": "cavecrew",
+          "source": "juliusbrussee/caveman",
+          "url": "https://www.skills.sh/juliusbrussee/caveman/cavecrew",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "website-builder",
+      "source": "flowkit-labs/skills",
+      "path": "website-builder/SKILL.md",
+      "url": "https://github.com/flowkit-labs/skills/blob/90c852bee7aaf90a914b0ac066264a12690ed8ac/website-builder/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/flowkit-labs/skills/blob/90c852bee7aaf90a914b0ac066264a12690ed8ac/website-builder/SKILL.md",
+      "blob_sha": "c021bfee188dfadbe99733ef04f1c06adbc20948",
+      "discovery_url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+      "skills_sh": [
+        {
+          "rank": 244,
+          "name": "website-builder",
+          "source": "flowkit-labs/skills",
+          "url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lark-meeting",
+      "source": "larksuite/cli",
+      "path": "skills/lark-meeting/SKILL.md",
+      "url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-meeting/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/larksuite/cli/blob/7f640c3ba298099fe0234e110da1b8eab00b5d79/skills/lark-meeting/SKILL.md",
+      "blob_sha": "5c68f52751131b10fc66ed5e2f8c8879e4d14a7d",
+      "discovery_url": "https://www.skills.sh/site/open.feishu.cn/lark-meeting",
+      "aliases": [
+        "lark-minutes",
+        "lark-note",
+        "lark-vc",
+        "lark-vc-agent"
+      ],
+      "skills_sh": [
+        {
+          "rank": 61,
+          "name": "lark-minutes",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-minutes",
+          "source_match": false
+        },
+        {
+          "rank": 66,
+          "name": "lark-vc",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-vc",
+          "source_match": false
+        },
+        {
+          "rank": 101,
+          "name": "lark-vc-agent",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-vc-agent",
+          "source_match": false
+        },
+        {
+          "rank": 110,
+          "name": "lark-note",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-note",
+          "source_match": false
+        },
+        {
+          "rank": 203,
+          "name": "lark-minutes",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-minutes",
+          "source_match": true
+        },
+        {
+          "rank": 204,
+          "name": "lark-vc",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-vc",
+          "source_match": true
+        },
+        {
+          "rank": 245,
+          "name": "lark-meeting",
+          "source": "open.feishu.cn",
+          "url": "https://www.skills.sh/site/open.feishu.cn/lark-meeting",
+          "source_match": false
+        },
+        {
+          "rank": 287,
+          "name": "lark-vc-agent",
+          "source": "larksuite/cli",
+          "url": "https://www.skills.sh/larksuite/cli/lark-vc-agent",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "talking-head-recut",
+      "source": "heygen-com/hyperframes",
+      "path": "registry/talking-head-recut/SKILL.md",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/talking-head-recut",
+      "category": "Media & creative",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/heygen-com/hyperframes",
+      "discovery_url": "https://www.skills.sh/heygen-com/hyperframes/talking-head-recut",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 247,
+          "name": "talking-head-recut",
+          "source": "heygen-com/hyperframes",
+          "url": "https://www.skills.sh/heygen-com/hyperframes/talking-head-recut",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "face-swap",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "face-swap/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/face-swap/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/face-swap/SKILL.md",
+      "blob_sha": "b56007f2bcf30afc8bed859599d13f3a479478e9",
+      "discovery_url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/face-swap",
+      "skills_sh": [
+        {
+          "rank": 252,
+          "name": "face-swap",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/face-swap",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "full-output-enforcement",
+      "source": "leonxlnx/taste-skill",
+      "path": "registry/full-output-enforcement/SKILL.md",
+      "url": "https://www.skills.sh/leonxlnx/taste-skill/full-output-enforcement",
+      "category": "Development & other",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/leonxlnx/taste-skill",
+      "discovery_url": "https://www.skills.sh/leonxlnx/taste-skill/full-output-enforcement",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 253,
+          "name": "full-output-enforcement",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/full-output-enforcement",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "lipsync",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "lipsync/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/lipsync/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/lipsync/SKILL.md",
+      "blob_sha": "f4d3b34146c6c8205b274cf0f3dc5e00e89b6351",
+      "discovery_url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/lipsync",
+      "skills_sh": [
+        {
+          "rank": 256,
+          "name": "lipsync",
+          "source": "prime-skills/runcomfy-agent-skills",
+          "url": "https://www.skills.sh/prime-skills/runcomfy-agent-skills/lipsync",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "gpt-taste",
+      "source": "leonxlnx/taste-skill",
+      "path": "registry/gpt-taste/SKILL.md",
+      "url": "https://www.skills.sh/leonxlnx/taste-skill/gpt-taste",
+      "category": "Web & design",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/leonxlnx/taste-skill",
+      "discovery_url": "https://www.skills.sh/leonxlnx/taste-skill/gpt-taste",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 258,
+          "name": "gpt-taste",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/gpt-taste",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "industrial-brutalist-ui",
+      "source": "leonxlnx/taste-skill",
+      "path": "registry/industrial-brutalist-ui/SKILL.md",
+      "url": "https://www.skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+      "category": "Web & design",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/leonxlnx/taste-skill",
+      "discovery_url": "https://www.skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 265,
+          "name": "industrial-brutalist-ui",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "ai-research-explore",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/ai-research-explore/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/ai-research-explore/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/ai-research-explore/SKILL.md",
+      "blob_sha": "5e2d834368e43bb8b6019f3fe33ad6713fb49b3f",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/ai-research-explore",
+      "skills_sh": [
+        {
+          "rank": 275,
+          "name": "ai-research-explore",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/ai-research-explore",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "ai-research-reproduction",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/ai-research-reproduction/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/ai-research-reproduction/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/ai-research-reproduction/SKILL.md",
+      "blob_sha": "85bfc3dbf3fb3973f675cb61a674bd6e3e5f67a1",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/ai-research-reproduction",
+      "skills_sh": [
+        {
+          "rank": 277,
+          "name": "ai-research-reproduction",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/ai-research-reproduction",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "safe-debug",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/safe-debug/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/safe-debug/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/safe-debug/SKILL.md",
+      "blob_sha": "7527176c8c76d5670ac47701e6e4b07edad63600",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/safe-debug",
+      "skills_sh": [
+        {
+          "rank": 278,
+          "name": "safe-debug",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/safe-debug",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "explore-code",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/explore-code/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/explore-code/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/explore-code/SKILL.md",
+      "blob_sha": "7268670da021a12162867552cd7aef6bec6dd937",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/explore-code",
+      "skills_sh": [
+        {
+          "rank": 279,
+          "name": "explore-code",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/explore-code",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "run-train",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/run-train/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/run-train/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/run-train/SKILL.md",
+      "blob_sha": "b0d17e98f8a78a52db513a1c09c621fd6becad14",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/run-train",
+      "skills_sh": [
+        {
+          "rank": 280,
+          "name": "run-train",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/run-train",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "explore-run",
+      "source": "lllllllama/rigorpilot-skills",
+      "path": "skills/explore-run/SKILL.md",
+      "url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/explore-run/SKILL.md",
+      "category": "Education & research",
+      "status": "reference",
+      "upstream_url": "https://github.com/lllllllama/rigorpilot-skills/blob/47036640f38e06095a97fa35ffefb699df76288b/skills/explore-run/SKILL.md",
+      "blob_sha": "775023832a74be507f105de72674b3826a6e4ffa",
+      "discovery_url": "https://www.skills.sh/lllllllama/rigorpilot-skills/explore-run",
+      "skills_sh": [
+        {
+          "rank": 281,
+          "name": "explore-run",
+          "source": "lllllllama/rigorpilot-skills",
+          "url": "https://www.skills.sh/lllllllama/rigorpilot-skills/explore-run",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "orca-cli",
+      "source": "stablyai/orca",
+      "path": "skills/orca-cli/SKILL.md",
+      "url": "https://github.com/stablyai/orca/blob/b2798e07c26b91b03f904fa5131fb76ee8c831e7/skills/orca-cli/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/stablyai/orca/blob/b2798e07c26b91b03f904fa5131fb76ee8c831e7/skills/orca-cli/SKILL.md",
+      "blob_sha": "c7b269ecbec8476d73228f74125bfc1f994bac38",
+      "discovery_url": "https://www.skills.sh/stablyai/orca/orca-cli",
+      "skills_sh": [
+        {
+          "rank": 285,
+          "name": "orca-cli",
+          "source": "stablyai/orca",
+          "url": "https://www.skills.sh/stablyai/orca/orca-cli",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "orchestration",
+      "source": "stablyai/orca",
+      "path": "skills/orchestration/SKILL.md",
+      "url": "https://github.com/stablyai/orca/blob/b2798e07c26b91b03f904fa5131fb76ee8c831e7/skills/orchestration/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/stablyai/orca/blob/b2798e07c26b91b03f904fa5131fb76ee8c831e7/skills/orchestration/SKILL.md",
+      "blob_sha": "45f51b3cfc83c2ad4e90912fb619e10f5fac9723",
+      "discovery_url": "https://www.skills.sh/stablyai/orca/orchestration",
+      "skills_sh": [
+        {
+          "rank": 289,
+          "name": "orchestration",
+          "source": "stablyai/orca",
+          "url": "https://www.skills.sh/stablyai/orca/orchestration",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "azure-cost",
+      "source": "microsoft/azure-skills",
+      "path": "registry/azure-cost/SKILL.md",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-cost",
+      "category": "Cloud & operations",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/microsoft/azure-skills",
+      "discovery_url": "https://www.skills.sh/microsoft/azure-skills/azure-cost",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 290,
+          "name": "azure-cost",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-cost",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "azure-hosted-copilot-sdk",
+      "source": "microsoft/azure-skills",
+      "path": "registry/azure-hosted-copilot-sdk/SKILL.md",
+      "url": "https://www.skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk",
+      "category": "Cloud & operations",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/microsoft/azure-skills",
+      "discovery_url": "https://www.skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 293,
+          "name": "azure-hosted-copilot-sdk",
+          "source": "microsoft/azure-skills",
+          "url": "https://www.skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "to-prd",
+      "source": "mattpocock/skills",
+      "path": "registry/to-prd/SKILL.md",
+      "url": "https://www.skills.sh/mattpocock/skills/to-prd",
+      "category": "Documents & content",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "discovery_url": "https://www.skills.sh/mattpocock/skills/to-prd",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 294,
+          "name": "to-prd",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/to-prd",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "to-issues",
+      "source": "mattpocock/skills",
+      "path": "registry/to-issues/SKILL.md",
+      "url": "https://www.skills.sh/mattpocock/skills/to-issues",
+      "category": "Development & other",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/mattpocock/skills",
+      "discovery_url": "https://www.skills.sh/mattpocock/skills/to-issues",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 297,
+          "name": "to-issues",
+          "source": "mattpocock/skills",
+          "url": "https://www.skills.sh/mattpocock/skills/to-issues",
+          "source_match": true
+        }
+      ]
+    },
+    {
+      "name": "design-taste-frontend-v1",
+      "source": "leonxlnx/taste-skill",
+      "path": "registry/design-taste-frontend-v1/SKILL.md",
+      "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1",
+      "category": "Web & design",
+      "status": "reference",
+      "registry_snapshot": true,
+      "upstream_url": "https://github.com/leonxlnx/taste-skill",
+      "discovery_url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1",
+      "verification": "public_registry_skill_listing_no_current_upstream_file_claim",
+      "skills_sh": [
+        {
+          "rank": 299,
+          "name": "design-taste-frontend-v1",
+          "source": "leonxlnx/taste-skill",
+          "url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1",
+          "source_match": true
+        }
+      ]
     }
   ],
-  "policy": "Link-only entries are indexed, not installed or tested. Identical SKILL.md blobs are deduplicated and alternate origins kept; the large expansion also excludes repeated normalized names and noncanonical layouts."
+  "policy": "Link-only entries are indexed, not installed or tested. Identical SKILL.md blobs are deduplicated and alternate origins kept; the large expansion also excludes repeated normalized names and noncanonical layouts. Skills.sh registry snapshot references may lack a pinned current upstream file and are marked registry_snapshot; ranking is name-based, not installation validation.",
+  "skills_sh_snapshot": {
+    "url": "https://www.skills.sh/",
+    "captured_at": "2026-12-22",
+    "ranks_considered": 300,
+    "distinct_names": 242,
+    "represented_cards": 238,
+    "note": "Ranking matches names and aliases; differing publisher distributions are not assumed equivalent."
+  }
 }

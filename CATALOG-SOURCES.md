@@ -1,6 +1,6 @@
 # Catalog sources | مصادر الفهرس
 
-**10,478 entries** across 80 upstream GitHub repositories and this project.
+**10,549 entries** across 88 upstream sources and this project.
 
 Source counts exclude exact duplicate SKILL.md blobs and verified copies of the same skill across distributions; alternate origins are recorded in the JSON.
 Reference-only entries carry no claim of license review, runtime compatibility, or safety to install.
@@ -26,7 +26,7 @@ Reference-only entries carry no claim of license review, runtime compatibility, 
 | [expo/skills](https://github.com/expo/skills) | 25 | 1 | [759923e](https://github.com/expo/skills/tree/759923e0f388dbdab41d014a47fbf87a74bf6621) |
 | [google/skills](https://github.com/google/skills) | 235 | 0 | [4f45609](https://github.com/google/skills/tree/4f45609398939b38c39045e4c1d0a184b99838ac) |
 | [honojs/skills](https://github.com/honojs/skills) | 3 | 0 | [e54ce51](https://github.com/honojs/skills/tree/e54ce51f6effaeb574ebd2629e89e086e14a2db3) |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 39 | 0 | [6634aff](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 42 | 0 | [6634aff](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) |
 | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | 2 | 0 | [d699ce8](https://github.com/microsoft/playwright-cli/tree/d699ce8a1bab86b75e25caf3c465b821b1ca24a1) |
 | [mongodb/agent-skills](https://github.com/mongodb/agent-skills) | 10 | 0 | [8ac2ad5](https://github.com/mongodb/agent-skills/tree/8ac2ad547e92e29c2c4e4ceb692088a214e14967) |
 | [neondatabase/agent-skills](https://github.com/neondatabase/agent-skills) | 7 | 0 | [49da82f](https://github.com/neondatabase/agent-skills/tree/49da82f58bd3e9d5dd843129597d34393cb7a0c8) |
@@ -82,9 +82,19 @@ Reference-only entries carry no claim of license review, runtime compatibility, 
 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 1 | 0 | [bbae0f1](https://github.com/HKUDS/Game-Anything/tree/bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d) |
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | 1 | 0 | [d466dd7](https://github.com/vercel-labs/skills/tree/d466dd73a430742e69b57acca1e97a91f72bf5a3) |
 | [designed-by-ai/skills](https://github.com/designed-by-ai/skills) | 1 | 0 | [f47b51b](https://github.com/designed-by-ai/skills/tree/f47b51b1bccec1eb6394709edd0230db0c32863f) |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 1 | 0 | [29ba3cc](https://github.com/heygen-com/hyperframes/tree/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 15 | 0 | [29ba3cc](https://github.com/heygen-com/hyperframes/tree/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa) |
 | [google/agents-cli](https://github.com/google/agents-cli) | 7 | 0 | [e5b94d7](https://github.com/google/agents-cli/tree/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d) |
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) | 13 | 0 | [82d613b](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95) |
-| [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) | 1 | 0 | [bada7b7](https://github.com/leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) |
-| [prime-skills/runcomfy-agent-skills](https://github.com/prime-skills/runcomfy-agent-skills) | 26 | 0 | [fca19ae](https://github.com/prime-skills/runcomfy-agent-skills/tree/fca19ae084c2ae4667f5c8affbb99da5103d5832) |
-| [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | 16 | 0 | [c5fea1e](https://github.com/juliusbrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97) |
+| [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) | 6 | 0 | [bada7b7](https://github.com/leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) |
+| [prime-skills/runcomfy-agent-skills](https://github.com/prime-skills/runcomfy-agent-skills) | 29 | 0 | [fca19ae](https://github.com/prime-skills/runcomfy-agent-skills/tree/fca19ae084c2ae4667f5c8affbb99da5103d5832) |
+| [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | 18 | 0 | [c5fea1e](https://github.com/juliusbrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97) |
+| [uizze.sh](https://uizze.sh/) | 2 | 0 | Public site / registry listing |
+| [101-skills/superpowers](https://github.com/101-skills/superpowers) | 1 | 0 | [ad7935d](https://github.com/101-skills/superpowers/tree/ad7935d9a1972c81b87fa00deb27869b0524e371) |
+| [larksuite/cli](https://github.com/larksuite/cli) | 24 | 0 | [7f640c3](https://github.com/larksuite/cli/tree/7f640c3ba298099fe0234e110da1b8eab00b5d79) |
+| [lllllllama/rigorpilot-skills](https://github.com/lllllllama/rigorpilot-skills) | 10 | 0 | [4703664](https://github.com/lllllllama/rigorpilot-skills/tree/47036640f38e06095a97fa35ffefb699df76288b) |
+| [microsoft/azure-skills](https://github.com/microsoft/azure-skills) | 3 | 0 | [c1ec25e](https://github.com/microsoft/azure-skills/tree/c1ec25e7d32522928a97abf20247435bb4773378) |
+| [uizze/uizze](https://github.com/uizze/uizze) | 1 | 0 | [f313e57](https://github.com/uizze/uizze/tree/f313e5720d0f1c439f1733d66d48a5f71c6100c8) |
+| [flowkit-labs/skills](https://github.com/flowkit-labs/skills) | 1 | 0 | [90c852b](https://github.com/flowkit-labs/skills/tree/90c852bee7aaf90a914b0ac066264a12690ed8ac) |
+| [stablyai/orca](https://github.com/stablyai/orca) | 2 | 0 | [b2798e0](https://github.com/stablyai/orca/tree/b2798e07c26b91b03f904fa5131fb76ee8c831e7) |
+
+**Skills.sh discovery, 22 Dec 2026:** 71 new distinct references (44 pinned source files and 27 registry listings), plus two canonical name corrections and four compatibility aliases. The 300 leaderboard positions represent 242 distinct names, discoverable through 238 catalog cards. Name matching does not assert byte-identical publisher distributions. Registry references may not have independent current upstream files and are flagged as such.
