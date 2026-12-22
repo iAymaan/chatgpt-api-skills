@@ -364,6 +364,46 @@
       "id": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
       "commit": "bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d"
+    },
+    {
+      "id": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills",
+      "commit": "d466dd73a430742e69b57acca1e97a91f72bf5a3"
+    },
+    {
+      "id": "designed-by-ai/skills",
+      "url": "https://github.com/designed-by-ai/skills",
+      "commit": "f47b51b1bccec1eb6394709edd0230db0c32863f"
+    },
+    {
+      "id": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "commit": "29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa"
+    },
+    {
+      "id": "google/agents-cli",
+      "url": "https://github.com/google/agents-cli",
+      "commit": "e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d"
+    },
+    {
+      "id": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+    },
+    {
+      "id": "leonxlnx/taste-skill",
+      "url": "https://github.com/leonxlnx/taste-skill",
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb"
+    },
+    {
+      "id": "prime-skills/runcomfy-agent-skills",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills",
+      "commit": "fca19ae084c2ae4667f5c8affbb99da5103d5832"
+    },
+    {
+      "id": "juliusbrussee/caveman",
+      "url": "https://github.com/juliusbrussee/caveman",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97"
     }
   ],
   "entries": [
@@ -105357,6 +105397,666 @@
       "status": "reference",
       "upstream_url": "https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/conductor/skills/workflow-patterns/SKILL.md",
       "blob_sha": "facce81d350b4f758102071403fc38aad7da2dc7"
+    },
+    {
+      "name": "find-skills",
+      "source": "vercel-labs/skills",
+      "path": "skills/find-skills/SKILL.md",
+      "url": "https://github.com/vercel-labs/skills/blob/d466dd73a430742e69b57acca1e97a91f72bf5a3/skills/find-skills/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/vercel-labs/skills/blob/d466dd73a430742e69b57acca1e97a91f72bf5a3/skills/find-skills/SKILL.md",
+      "blob_sha": "822c359b75f17f751fc127cc6117e0b64ccf9e37"
+    },
+    {
+      "name": "design-mobile-apps",
+      "source": "designed-by-ai/skills",
+      "path": "skills/design-mobile-apps/SKILL.md",
+      "url": "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/designed-by-ai/skills/blob/f47b51b1bccec1eb6394709edd0230db0c32863f/skills/design-mobile-apps/SKILL.md",
+      "blob_sha": "116bf08d1a7735d8e34bbadb93adc57f82ce1b99"
+    },
+    {
+      "name": "style-sampling",
+      "source": "heygen-com/hyperframes",
+      "path": "skills/style-sampling/SKILL.md",
+      "url": "https://github.com/heygen-com/hyperframes/blob/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa/skills/style-sampling/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/heygen-com/hyperframes/blob/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa/skills/style-sampling/SKILL.md",
+      "blob_sha": "d6e3a4ce315631aaaa21c06f1acc5aab43193037"
+    },
+    {
+      "name": "google-agents-cli-adk-code",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-adk-code/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-adk-code/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-adk-code/SKILL.md",
+      "blob_sha": "ff04ae9ceca5d5e1ef9afeef9f094da199f95ade"
+    },
+    {
+      "name": "google-agents-cli-deploy",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-deploy/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-deploy/SKILL.md",
+      "category": "Cloud & operations",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-deploy/SKILL.md",
+      "blob_sha": "e8d8b6c14200fdb25e6109ed4cde0ef5053cd7d5"
+    },
+    {
+      "name": "google-agents-cli-eval",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-eval/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-eval/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-eval/SKILL.md",
+      "blob_sha": "f344dac03f83b448e786f7d5abbeb9f179a8c9c8"
+    },
+    {
+      "name": "google-agents-cli-observability",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-observability/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-observability/SKILL.md",
+      "category": "Cloud & operations",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-observability/SKILL.md",
+      "blob_sha": "deb80f912a395376dfea1f21b9306d144ee192b2"
+    },
+    {
+      "name": "google-agents-cli-publish",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-publish/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-publish/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-publish/SKILL.md",
+      "blob_sha": "b471afac4b507c4fe88343ef5de2df4c16f4468d"
+    },
+    {
+      "name": "google-agents-cli-scaffold",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-scaffold/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-scaffold/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-scaffold/SKILL.md",
+      "blob_sha": "883750429ffc0451964180da99337909edd7a897"
+    },
+    {
+      "name": "google-agents-cli-workflow",
+      "source": "google/agents-cli",
+      "path": "skills/google-agents-cli-workflow/SKILL.md",
+      "url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-workflow/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/google/agents-cli/blob/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d/skills/google-agents-cli-workflow/SKILL.md",
+      "blob_sha": "58cb7630a4733c2aae6fe194fcf53e794863d586"
+    },
+    {
+      "name": "animate-expo",
+      "source": "emilkowalski/skills",
+      "path": "skills/animate-expo/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/animate-expo/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/animate-expo/SKILL.md",
+      "blob_sha": "146345f42031842f0472d7739e7bc32169341459"
+    },
+    {
+      "name": "ask-emil",
+      "source": "emilkowalski/skills",
+      "path": "skills/ask-emil/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ask-emil/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ask-emil/SKILL.md",
+      "blob_sha": "beb829e1022d31769da8e6403958a5e4934fcdcc"
+    },
+    {
+      "name": "ask-sonner",
+      "source": "emilkowalski/skills",
+      "path": "skills/ask-sonner/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ask-sonner/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ask-sonner/SKILL.md",
+      "blob_sha": "53d70df1b8c7071f83996e95d980781372b474ae"
+    },
+    {
+      "name": "break-ui",
+      "source": "emilkowalski/skills",
+      "path": "skills/break-ui/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/break-ui/SKILL.md",
+      "blob_sha": "71b60826b42f34d7d07901649da04c8569d73f17"
+    },
+    {
+      "name": "choreograph",
+      "source": "emilkowalski/skills",
+      "path": "skills/choreograph/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/choreograph/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/choreograph/SKILL.md",
+      "blob_sha": "7035e18a6dd8c766a97a09ef6809ed2749014b9a"
+    },
+    {
+      "name": "find-animation-opportunities",
+      "source": "emilkowalski/skills",
+      "path": "skills/find-animation-opportunities/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/find-animation-opportunities/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/find-animation-opportunities/SKILL.md",
+      "blob_sha": "5a78cca74385d4e89b93c1f224b4fa9576ec4d00"
+    },
+    {
+      "name": "fix-layout-shift",
+      "source": "emilkowalski/skills",
+      "path": "skills/fix-layout-shift/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/fix-layout-shift/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/fix-layout-shift/SKILL.md",
+      "blob_sha": "dba7b740ad1e2049343ea1d0cfcd6e9bfd2b2a2f"
+    },
+    {
+      "name": "gestures",
+      "source": "emilkowalski/skills",
+      "path": "skills/gestures/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/gestures/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/gestures/SKILL.md",
+      "blob_sha": "07181ab84e125aa111a8fb12b5771edd3f71ef06"
+    },
+    {
+      "name": "interrupt-ui",
+      "source": "emilkowalski/skills",
+      "path": "skills/interrupt-ui/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/interrupt-ui/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/interrupt-ui/SKILL.md",
+      "blob_sha": "73f66c569ad8f1ff52940cbba3cdfac103f4d318"
+    },
+    {
+      "name": "learn-taste",
+      "source": "emilkowalski/skills",
+      "path": "skills/learn-taste/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/learn-taste/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/learn-taste/SKILL.md",
+      "blob_sha": "cb56740877a0242aa7c8e5d42f6ff8160d3a47cd"
+    },
+    {
+      "name": "remove-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/remove-animations/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/remove-animations/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/remove-animations/SKILL.md",
+      "blob_sha": "23912fddbc20c72477ce73e17565cef1280150e0"
+    },
+    {
+      "name": "review-animations",
+      "source": "emilkowalski/skills",
+      "path": "skills/review-animations/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/review-animations/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/review-animations/SKILL.md",
+      "blob_sha": "58d6c2da30397d12ea3220acc7183765492a4b58"
+    },
+    {
+      "name": "ui-research",
+      "source": "emilkowalski/skills",
+      "path": "skills/ui-research/SKILL.md",
+      "url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ui-research/SKILL.md",
+      "category": "Web & design",
+      "status": "reference",
+      "upstream_url": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/skills/ui-research/SKILL.md",
+      "blob_sha": "ee9cc4a64f24a5483612857d3a10127826e0987f"
+    },
+    {
+      "name": "taste-copywriting",
+      "source": "leonxlnx/taste-skill",
+      "path": "skills/taste-copywriting/SKILL.md",
+      "url": "https://github.com/leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-copywriting/SKILL.md",
+      "category": "Documents & content",
+      "status": "reference",
+      "upstream_url": "https://github.com/leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-copywriting/SKILL.md",
+      "blob_sha": "a58eb576c3fdbbbc4e00be518e1ee9751dfd1df7"
+    },
+    {
+      "name": "ace-step",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "ace-step/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ace-step/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ace-step/SKILL.md",
+      "blob_sha": "2b355f313b400cbb519f0190714a8cc318c853c6"
+    },
+    {
+      "name": "ai-image-generation",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "ai-image-generation/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-image-generation/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-image-generation/SKILL.md",
+      "blob_sha": "399d33c5330e41df4d25b1142db9909c868ec4c1"
+    },
+    {
+      "name": "ai-music",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "ai-music/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-music/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-music/SKILL.md",
+      "blob_sha": "4009596b2e187145f4437823a00e8fce6de890b0"
+    },
+    {
+      "name": "ai-video-generation",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "ai-video-generation/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-video-generation/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/ai-video-generation/SKILL.md",
+      "blob_sha": "14519cbf2a64097485228ec00c39c3b959b0adbc"
+    },
+    {
+      "name": "codex-pet",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "codex-pet/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/codex-pet/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/codex-pet/SKILL.md",
+      "blob_sha": "5bf974ca2283ddea0754b3a63be6761d88018222"
+    },
+    {
+      "name": "controlnet-pose",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "controlnet-pose/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/controlnet-pose/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/controlnet-pose/SKILL.md",
+      "blob_sha": "5f280e588e806c7c5358530b7bdb7ced2c405776"
+    },
+    {
+      "name": "elevenlabs-music-generation",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "elevenlabs-music-generation/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/elevenlabs-music-generation/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/elevenlabs-music-generation/SKILL.md",
+      "blob_sha": "4f5e448c20ff654fde478e35cb2c3e4f00f28821"
+    },
+    {
+      "name": "flux-2-klein",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "flux-2-klein/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/flux-2-klein/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/flux-2-klein/SKILL.md",
+      "blob_sha": "6c41cbe978c21eb3edd075acd744324280d294e9"
+    },
+    {
+      "name": "flux-kontext",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "flux-kontext/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/flux-kontext/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/flux-kontext/SKILL.md",
+      "blob_sha": "3018f9f977844f09900acdcfb2c73084c88bcb20"
+    },
+    {
+      "name": "gpt-image-2",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "gpt-image-2/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/gpt-image-2/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/gpt-image-2/SKILL.md",
+      "blob_sha": "671a8ec956dbb3150ae7f8c07dafd5f402584c7e"
+    },
+    {
+      "name": "gpt-image-edit",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "gpt-image-edit/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/gpt-image-edit/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/gpt-image-edit/SKILL.md",
+      "blob_sha": "f7753225d9e2adf8042d976dfa8f16be4df24180"
+    },
+    {
+      "name": "image-edit",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "image-edit/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-edit/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-edit/SKILL.md",
+      "blob_sha": "812c9002a9e067560f9802517fd18a919d551e8d"
+    },
+    {
+      "name": "image-inpainting",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "image-inpainting/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-inpainting/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-inpainting/SKILL.md",
+      "blob_sha": "154b216cd02cbee697be0c8f6279971b841eda73"
+    },
+    {
+      "name": "image-outpainting",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "image-outpainting/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-outpainting/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-outpainting/SKILL.md",
+      "blob_sha": "ab1e3431c135166981d4b084821559396e347d11"
+    },
+    {
+      "name": "image-to-video",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "image-to-video/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-to-video/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/image-to-video/SKILL.md",
+      "blob_sha": "09ad3bd9f7dddbb4edede0524f09144392cbc01b"
+    },
+    {
+      "name": "kling-3-0",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "kling-3-0/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/kling-3-0/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/kling-3-0/SKILL.md",
+      "blob_sha": "e5abd292177f0b6909c70fb7aa4dda661d949648"
+    },
+    {
+      "name": "nano-banana-2",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "nano-banana-2/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/nano-banana-2/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/nano-banana-2/SKILL.md",
+      "blob_sha": "a07e693c89fe9ce567d0ee4a981d8ceac477928c"
+    },
+    {
+      "name": "nano-banana-edit",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "nano-banana-edit/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/nano-banana-edit/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/nano-banana-edit/SKILL.md",
+      "blob_sha": "69e58aef4c8e9b5da7f176824dcde97e6d3376f7"
+    },
+    {
+      "name": "relight",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "relight/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/relight/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/relight/SKILL.md",
+      "blob_sha": "86ef31dd00cc3b806cf98d4e8c5b6c71350644f2"
+    },
+    {
+      "name": "runcomfy-cli",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "runcomfy-cli/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/runcomfy-cli/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/runcomfy-cli/SKILL.md",
+      "blob_sha": "ee1c4acd74bb22772bda11b33a0e08c7de7bc511"
+    },
+    {
+      "name": "seedance-v2",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "seedance-v2/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/seedance-v2/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/seedance-v2/SKILL.md",
+      "blob_sha": "49be7fa3b30cc29f2607af5a2ead811b192d7c5c"
+    },
+    {
+      "name": "video-edit",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "video-edit/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-edit/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-edit/SKILL.md",
+      "blob_sha": "04e413e9d56c0f80039794dff564d835c66b4efd"
+    },
+    {
+      "name": "video-extend",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "video-extend/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-extend/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-extend/SKILL.md",
+      "blob_sha": "a6710eb9671c4a79adcc55e1d8613ecf2c8aad93"
+    },
+    {
+      "name": "video-inpainting",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "video-inpainting/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-inpainting/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-inpainting/SKILL.md",
+      "blob_sha": "6ce1667a12c5c3fbab42843b921890925b70e7d1"
+    },
+    {
+      "name": "video-outpainting",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "video-outpainting/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-outpainting/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/video-outpainting/SKILL.md",
+      "blob_sha": "423d2c92791736147baa9916bf72a3eb7c594b09"
+    },
+    {
+      "name": "wan-2-7",
+      "source": "prime-skills/runcomfy-agent-skills",
+      "path": "wan-2-7/SKILL.md",
+      "url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/wan-2-7/SKILL.md",
+      "category": "Media & creative",
+      "status": "reference",
+      "upstream_url": "https://github.com/prime-skills/runcomfy-agent-skills/blob/fca19ae084c2ae4667f5c8affbb99da5103d5832/wan-2-7/SKILL.md",
+      "blob_sha": "fceb5e2be70d1a7eb0bfdf9a9bb63f5823dc81b1"
+    },
+    {
+      "name": "caveman-commit",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-commit/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-commit/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-commit/SKILL.md",
+      "blob_sha": "e13d6afc293d3bdebbefe8b23a9d09144595e874"
+    },
+    {
+      "name": "caveman-compress",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-compress/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-compress/SKILL.md",
+      "category": "Productivity",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-compress/SKILL.md",
+      "blob_sha": "9f77893a780c9e5a57b24532ecf1fa4723a50147"
+    },
+    {
+      "name": "caveman-discover",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-discover/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-discover/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-discover/SKILL.md",
+      "blob_sha": "22e7e27433b40dc811a34f94e5213a4941ef7dd2"
+    },
+    {
+      "name": "caveman-evidence-review",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-evidence-review/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-evidence-review/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-evidence-review/SKILL.md",
+      "blob_sha": "451447e385bb7f4e0ce21d92d6e9827fa028e4c8"
+    },
+    {
+      "name": "caveman-explore",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-explore/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-explore/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-explore/SKILL.md",
+      "blob_sha": "1acc5bf8ce38ba3eb57de9e0084d407933cb5b61"
+    },
+    {
+      "name": "caveman-learn",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-learn/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-learn/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-learn/SKILL.md",
+      "blob_sha": "8dc2c2d4a6cc9e4f3c5a1184af02a2f349477110"
+    },
+    {
+      "name": "caveman-manage",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-manage/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-manage/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-manage/SKILL.md",
+      "blob_sha": "a1395b535fd9cb0a03dd3ce099a6b56a2f6a9076"
+    },
+    {
+      "name": "caveman-optimize",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-optimize/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-optimize/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-optimize/SKILL.md",
+      "blob_sha": "93dc85f6b0af1aba49e81e8a51d6e55a249b2a0a"
+    },
+    {
+      "name": "caveman-review",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-review/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-review/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-review/SKILL.md",
+      "blob_sha": "ed2bf49948c1514c147a699a484456a5ff7b27f7"
+    },
+    {
+      "name": "caveman-setup",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-setup/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-setup/SKILL.md",
+      "category": "Cloud & operations",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-setup/SKILL.md",
+      "blob_sha": "bf5f27c18fa31e10ef5245850bd40fe5847bfbdb"
+    },
+    {
+      "name": "caveman-stats",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/caveman-stats/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-stats/SKILL.md",
+      "category": "AI & data",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/caveman-stats/SKILL.md",
+      "blob_sha": "e88c09b476117aa9e98843fa68282288f4fe1682"
+    },
+    {
+      "name": "investigate-first",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/investigate-first/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/investigate-first/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/investigate-first/SKILL.md",
+      "blob_sha": "83b2a9b35bea16e4d03439e44af367282e85c57c"
+    },
+    {
+      "name": "lean-build",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/lean-build/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/lean-build/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/lean-build/SKILL.md",
+      "blob_sha": "2f7ff32e28ef1f7a426af75e270f10d1dc6b13dd"
+    },
+    {
+      "name": "safe-refactor",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/safe-refactor/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/safe-refactor/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/safe-refactor/SKILL.md",
+      "blob_sha": "0d492db7d302e87f5bf01738fee6a7543984a787"
+    },
+    {
+      "name": "surgical-patch",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/surgical-patch/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/surgical-patch/SKILL.md",
+      "category": "Development & other",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/surgical-patch/SKILL.md",
+      "blob_sha": "1c06cb1436efd87f5641270cef3c2a27a71442ed"
+    },
+    {
+      "name": "verify-and-stop",
+      "source": "juliusbrussee/caveman",
+      "path": "skills/verify-and-stop/SKILL.md",
+      "url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/verify-and-stop/SKILL.md",
+      "category": "Testing & quality",
+      "status": "reference",
+      "upstream_url": "https://github.com/juliusbrussee/caveman/blob/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97/skills/verify-and-stop/SKILL.md",
+      "blob_sha": "58a9cd7bbf500bc2905260f908dbcd03f107fa93"
     }
   ],
   "policy": "Link-only entries are indexed, not installed or tested. Identical SKILL.md blobs are deduplicated and alternate origins kept; the large expansion also excludes repeated normalized names and noncanonical layouts."

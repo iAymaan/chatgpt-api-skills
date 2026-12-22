@@ -1,6 +1,6 @@
 # Catalog sources | مصادر الفهرس
 
-**10,412 entries** across 72 upstream GitHub repositories and this project.
+**10,478 entries** across 80 upstream GitHub repositories and this project.
 
 Source counts exclude exact duplicate SKILL.md blobs and verified copies of the same skill across distributions; alternate origins are recorded in the JSON.
 Reference-only entries carry no claim of license review, runtime compatibility, or safety to install.
@@ -80,3 +80,11 @@ Reference-only entries carry no claim of license review, runtime compatibility, 
 | [renky1025/agent-skills](https://github.com/renky1025/agent-skills) | 30 | 0 | [e15ba90](https://github.com/renky1025/agent-skills/tree/e15ba9063a909bb5d2b393d21df5ee2309c6fb88) |
 | [sanky369/vibe-building-skills](https://github.com/sanky369/vibe-building-skills) | 35 | 0 | [e9714d8](https://github.com/sanky369/vibe-building-skills/tree/e9714d8decbc9a76eaab3bd85866117b8010e9bc) |
 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | 1 | 0 | [bbae0f1](https://github.com/HKUDS/Game-Anything/tree/bbae0f1e1d4c1fdb67d4365a8f23475aff572d6d) |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | 1 | 0 | [d466dd7](https://github.com/vercel-labs/skills/tree/d466dd73a430742e69b57acca1e97a91f72bf5a3) |
+| [designed-by-ai/skills](https://github.com/designed-by-ai/skills) | 1 | 0 | [f47b51b](https://github.com/designed-by-ai/skills/tree/f47b51b1bccec1eb6394709edd0230db0c32863f) |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 1 | 0 | [29ba3cc](https://github.com/heygen-com/hyperframes/tree/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa) |
+| [google/agents-cli](https://github.com/google/agents-cli) | 7 | 0 | [e5b94d7](https://github.com/google/agents-cli/tree/e5b94d765ea5e5e5596eb1d6cbfce1ed5d89b30d) |
+| [emilkowalski/skills](https://github.com/emilkowalski/skills) | 13 | 0 | [82d613b](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95) |
+| [leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) | 1 | 0 | [bada7b7](https://github.com/leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) |
+| [prime-skills/runcomfy-agent-skills](https://github.com/prime-skills/runcomfy-agent-skills) | 26 | 0 | [fca19ae](https://github.com/prime-skills/runcomfy-agent-skills/tree/fca19ae084c2ae4667f5c8affbb99da5103d5832) |
+| [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | 16 | 0 | [c5fea1e](https://github.com/juliusbrussee/caveman/tree/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97) |

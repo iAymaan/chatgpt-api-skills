@@ -30,7 +30,7 @@ See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to
 
 ## GitHub skills reference | مرجع المهارات
 
-The [live catalog](./skill-catalog.html) lists **10,412 entries**: **17 project skills**, **5 licensed mirrors**, and **10,390 upstream links**. The [research notes](./CATALOG.md) describe an earlier snapshot.
+The [live catalog](./skill-catalog.html) lists **10,478 entries**: **17 project skills**, **5 licensed mirrors**, and **10,456 upstream links**. The [research notes](./CATALOG.md) describe an earlier snapshot.
 
 - [Search the Arabic/English catalog online](https://iaymaan.github.io/chatgpt-api-skills/) or [download the offline HTML](./skill-catalog.html).
 - [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md) · [Earlier 10,417-entry toolkit snapshot](./Skill-Catalog-Toolkit.zip)
