@@ -6,7 +6,7 @@
 <meta name="description" content="A bilingual library of AI skills, prompts, templates, workflows and agent profiles.">
 <meta name="theme-color" content="#f8f7f2">
 <title>AI Workkit | Skills, prompts, templates, workflows and agents</title>
-<link rel="icon" href="./skills-logo.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="./skills-logo.png?v=3" type="image/png">
 <style>
 :root{color-scheme:light;--paper:#f8f7f2;--white:#fffefa;--ink:#152f28;--muted:#4a6158;--line:#d4ded5;--green:#0c5948;--light:#e9f2e9}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}a{color:var(--green);text-underline-offset:4px}button,input{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #067c65;outline-offset:3px}.wrap{width:min(100% - 2rem,64rem);margin-inline:auto}
@@ -15,28 +15,28 @@ header{border-block-end:1px solid var(--line)}.top{display:flex;justify-content:
 h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{display:flex;gap:.5rem;flex-wrap:wrap}.chip{padding:.42rem .78rem;background:var(--white);border:1px solid var(--line);border-radius:100px;text-decoration:none;color:var(--ink);font-size:.91rem}.chip:hover,.pick:hover{border-color:var(--green);background:var(--light)}
 .picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}.pick{display:block;padding:.75rem .9rem;background:var(--white);border:1px solid var(--line);border-radius:12px;text-decoration:none}.pick strong{display:block}.pick small{display:block;color:var(--muted);margin-block-start:.15rem}footer{display:flex;gap:.65rem 1.25rem;flex-wrap:wrap;border-block-start:1px solid var(--line);padding-block:1rem 1.6rem;font-size:.9rem}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:36rem){.hero{margin-block:1rem 1.3rem;border-radius:18px}.picks{grid-template-columns:1fr}.section{margin-block-end:1.25rem}}
-.workkit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}@media(max-width:45rem){.workkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:24rem){.workkit-grid{grid-template-columns:1fr}}
+.library-count{display:block;font-size:.8rem;font-weight:750;color:var(--copper);margin-block:.15rem .28rem}.workkit-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem}@media(max-width:45rem){.workkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:24rem){.workkit-grid{grid-template-columns:1fr}}
 </style>
 
 <link rel="stylesheet" href="./workkit-theme.css?v=navy1">
 </head>
 <body class="home-page">
-<header><div class="wrap top"><a class="brand" href="./"><img class="mark" src="./skills-logo.svg?v=2" width="36" height="36" alt=""><bdi data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a><a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header>
+<header><div class="wrap top"><a class="brand" href="./"><img class="mark" src="./skills-logo.png?v=3" width="36" height="36" alt=""><bdi data-en="AI Workkit" data-ar="عُدّة AI">AI Workkit</bdi></a><a id="language" class="lang" href="?lang=ar" lang="ar">العربية</a></div></header>
 <main class="wrap">
 <section class="hero">
 <p class="eyebrow" data-t="eyebrow">Bilingual AI resource library</p>
 <h1 data-t="title">Find the right AI resource.</h1>
 <p class="lead" data-t="lead">Explore skills, prompts, fill-in templates, step-by-step workflows, and agent profiles in one place.</p>
-<form class="search" action="./skill-catalog.html" method="get" role="search">
+<form class="search" action="./search.html" method="get" role="search">
 <input type="hidden" name="lang" value="en">
-<label class="sr" for="q" data-t="label">Skill name</label>
-<input id="q" name="q" type="search" dir="auto" placeholder="Try Codex or Game-Anything">
-<button class="action" type="submit" data-t="search">Search skills</button>
+<label class="sr" for="q" data-t="label">Search all resources</label>
+<input id="q" name="q" type="search" dir="auto" placeholder="Try Codex or product photography">
+<button class="action" type="submit" data-t="search">Search all</button>
 </form>
 </section>
 <section class="section" aria-labelledby="workkit-sections">
 <h2 id="workkit-sections" data-t="library">Explore the workkit</h2>
-<nav class="workkit-grid" aria-label="Library"><a class="pick" data-local href="./skill-catalog.html"><strong data-en="Skills" data-ar="المهارات">Skills</strong><small data-en="Search the full bilingual directory." data-ar="ابحث في فهرس المهارات بالعربي والإنجليزي.">Search the full bilingual directory.</small></a><a class="pick" data-local href="./prompts.html"><strong  data-en="Prompts" data-ar="البرومبتات">Prompts</strong><small  data-en="Copy practical instructions you can adapt." data-ar="انسخ تعليمات عملية وعدّلها على مهمتك.">Copy practical instructions you can adapt.</small></a><a class="pick" data-local href="./image-prompts.html"><strong data-en="Image prompts" data-ar="برومبتات الصور">Image prompts</strong><small data-en="Explore visual styles, photography, illustrations and editing." data-ar="تصفّح التصوير والرسم والأنمي والتصميم وتعديل الصور.">Explore visual styles, photography, illustrations and editing.</small></a><a class="pick" data-local href="./templates.html"><strong data-en="Templates" data-ar="القوالب">Templates</strong><small data-en="Ready-to-copy files and forms you can fill in." data-ar="نماذج جاهزة للنسخ والتعبئة بدل البدء من الصفر.">Ready-to-copy files and forms you can fill in.</small></a><a class="pick" data-local href="./workflows.html"><strong data-en="Workflows" data-ar="مسارات العمل">Workflows</strong><small data-en="Follow a sequence with clear inputs, steps and completion checks." data-ar="خطوات مترتبة من المدخلات لحد النتيجة وطريقة التحقق.">Follow a sequence with clear inputs, steps and completion checks.</small></a><a class="pick" data-local href="./agents.html"><strong data-en="Agents" data-ar="الوكلاء">Agents</strong><small data-en="Editable instructions for setting up a specialized assistant. No agent runs from this page." data-ar="تعليمات قابلة للتعديل لإعداد مساعد متخصص؛ الموقع لا يشغّل الوكلاء بنفسه.">Editable instructions for setting up a specialized assistant. No agent runs from this page.</small></a></nav>
+<nav class="workkit-grid" aria-label="Library"><a class="pick" data-local href="./skill-catalog.html"><strong data-en="Skills" data-ar="المهارات">Skills</strong><span class="library-count" data-en="11,549 references" data-ar="11,549 مرجعًا">11,549 references</span><small data-en="Search the full bilingual directory." data-ar="ابحث في فهرس المهارات بالعربي والإنجليزي.">Search the full bilingual directory.</small></a><a class="pick" data-local href="./prompts.html"><strong  data-en="Prompts" data-ar="البرومبتات">Prompts</strong><span class="library-count" data-en="2,000 prompts" data-ar="2,000 برومبت">2,000 prompts</span><small  data-en="Copy practical instructions you can adapt." data-ar="انسخ تعليمات عملية وعدّلها على مهمتك.">Copy practical instructions you can adapt.</small></a><a class="pick" data-local href="./image-prompts.html"><strong data-en="Image prompts" data-ar="برومبتات الصور">Image prompts</strong><span class="library-count" data-en="2,000 image prompts" data-ar="2,000 برومبت صور">2,000 image prompts</span><small data-en="Explore visual styles, photography, illustrations and editing." data-ar="تصفّح التصوير والرسم والأنمي والتصميم وتعديل الصور.">Explore visual styles, photography, illustrations and editing.</small></a><a class="pick" data-local href="./templates.html"><strong data-en="Templates" data-ar="القوالب">Templates</strong><span class="library-count" data-en="2,000 templates" data-ar="2,000 قالب">2,000 templates</span><small data-en="Ready-to-copy files and forms you can fill in." data-ar="نماذج جاهزة للنسخ والتعبئة بدل البدء من الصفر.">Ready-to-copy files and forms you can fill in.</small></a><a class="pick" data-local href="./workflows.html"><strong data-en="Workflows" data-ar="مسارات العمل">Workflows</strong><span class="library-count" data-en="2,000 workflows" data-ar="2,000 مسار عمل">2,000 workflows</span><small data-en="Follow a sequence with clear inputs, steps and completion checks." data-ar="خطوات مترتبة من المدخلات لحد النتيجة وطريقة التحقق.">Follow a sequence with clear inputs, steps and completion checks.</small></a><a class="pick" data-local href="./agents.html"><strong data-en="Agents" data-ar="الوكلاء">Agents</strong><span class="library-count" data-en="2,000 profiles" data-ar="2,000 ملف تعليمات">2,000 profiles</span><small data-en="Editable instructions for setting up a specialized assistant. No agent runs from this page." data-ar="تعليمات قابلة للتعديل لإعداد مساعد متخصص؛ الموقع لا يشغّل الوكلاء بنفسه.">Editable instructions for setting up a specialized assistant. No agent runs from this page.</small></a></nav>
 </section>
 <section class="section" aria-labelledby="categories">
 <h2 id="categories" data-t="categories">Browse by category</h2>
@@ -58,19 +58,19 @@ h2{font-size:1.15rem;margin:0 0 .75rem}.section{margin:0 0 1.65rem}.chips{displa
 </div>
 </section>
 <footer>
-<a href="./ChatGPT-API-Skills-v0.5.0.zip" data-t="download">Download skills · v0.5.0</a>
+<a href="./ChatGPT-API-Skills-v0.6.0.zip" data-t="download">Download skills · v0.6.0</a>
 <a href="https://github.com/iAymaan/chatgpt-api-skills">GitHub</a>
 </footer>
 </main>
 <script>
-const t={library:"تصفّح العُدّة",eyebrow:'مكتبة موارد للذكاء الاصطناعي',title:'اعثر على المورد اللي تحتاجه.',lead:'مهارات وبرومبتات وقوالب جاهزة ومسارات عمل وتعليمات للوكلاء، كلها في مكان واحد.',label:'اسم المهارة',search:'ابحث عن مهارة',categories:'تصفّح الأقسام',ai:'الذكاء الاصطناعي والبيانات',dev:'التطوير',web:'الويب والتصميم',docs:'المستندات والمحتوى',testing:'الاختبار والجودة',edu:'التعليم والبحث',featured:'مهارات مختارة',codex:'توفير استهلاك كودكس',codexdesc:'قلّل الشغل غير الضروري في مهام البرمجة.',evals:'اختبار النتائج محليًا',evalsdesc:'قارن مخرجات النماذج من غير استدعاء الـ API.',lesson:'حوّل الدرس إلى لعبة',lessondesc:'جرّب درسًا قصيرًا وارجع عن اختيارك.',download:'نزّل المهارات · v0.5.0'};
+const t={library:"تصفّح العُدّة",eyebrow:'مكتبة موارد للذكاء الاصطناعي',title:'اعثر على المورد اللي تحتاجه.',lead:'مهارات وبرومبتات وقوالب جاهزة ومسارات عمل وتعليمات للوكلاء، كلها في مكان واحد.',label:'البحث في كل الموارد',search:'ابحث في الكل',categories:'تصفّح الأقسام',ai:'الذكاء الاصطناعي والبيانات',dev:'التطوير',web:'الويب والتصميم',docs:'المستندات والمحتوى',testing:'الاختبار والجودة',edu:'التعليم والبحث',featured:'مهارات مختارة',codex:'توفير استهلاك كودكس',codexdesc:'قلّل الشغل غير الضروري في مهام البرمجة.',evals:'اختبار النتائج محليًا',evalsdesc:'قارن مخرجات النماذج من غير استدعاء الـ API.',lesson:'حوّل الدرس إلى لعبة',lessondesc:'جرّب درسًا قصيرًا وارجع عن اختيارك.',download:'نزّل المهارات · v0.6.0'};
 if(new URLSearchParams(location.search).get('lang')==='ar'){
  document.documentElement.lang='ar'; document.documentElement.dir='rtl';
  document.querySelectorAll('[data-t]').forEach(el=>el.textContent=t[el.dataset.t]);
  document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset.ar);
  document.title='عُدّة AI | مهارات وبرومبتات وقوالب ومسارات ووكلاء';
  document.querySelector('[name=lang]').value='ar';
- document.getElementById('q').placeholder='جرّب Codex أو التعليم';
+ document.getElementById('q').placeholder='جرّب Codex أو تصوير المنتجات';
  const l=document.getElementById('language');l.textContent='English';l.lang='en';l.href='./';
  for(const link of document.querySelectorAll('a[href^="./skill-catalog.html"],a[data-local]')){
   const u=new URL(link.href);u.searchParams.set('lang','ar');link.href=u;

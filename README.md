@@ -30,12 +30,16 @@ See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to
 
 ## GitHub skills reference | مرجع المهارات
 
-The [live catalog](./skill-catalog.html) lists **10,549 entries**: **17 project skills**, **5 licensed mirrors**, and **10,527 upstream and registry links**. The [research notes](./CATALOG.md) describe an earlier snapshot.
+The [live catalog](./skill-catalog.html) lists **11,549 entries**: **17 project skills**, **5 licensed mirrors**, and **11,527 upstream and registry links**. The [research notes](./CATALOG.md) describe an earlier snapshot.
 
 - [Search the Arabic/English catalog online](https://iaymaan.github.io/chatgpt-api-skills/) or [download the offline HTML](./skill-catalog.html).
 - [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md) · [Earlier 10,417-entry toolkit snapshot](./Skill-Catalog-Toolkit.zip)
 
 Reference links are not bundled, installed, or tested. Mirrors preserve original license notices and are not enabled in the main plugin. A public GitHub repository does not by itself grant rights to republish its contents.
+
+## AI Workkit resource library
+
+[Search all six bilingual libraries](./search.html): 11,549 skill references; 2,000 prompts; 2,000 image prompts; 2,000 templates; 2,000 workflows; 2,000 agent instruction profiles. Search runs in the browser over public titles, summaries and categories. Identical prompts appearing in more than one section are grouped in combined results. To regenerate the index after library changes, run `python3 build-search-index.py`. Resources are templates or reference materials, not claims of model execution or validation.
 
 ## Install the Codex plugin
 
