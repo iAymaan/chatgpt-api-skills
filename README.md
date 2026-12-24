@@ -39,7 +39,7 @@ Reference links are not bundled, installed, or tested. Mirrors preserve original
 
 ## AI Workkit resource library
 
-[Search all six bilingual libraries](./search.html): 11,549 skill references; 2,000 prompts; 2,000 image prompts; 2,000 templates; 2,000 workflows; 2,000 agent instruction profiles. Search runs in the browser over public titles, summaries and categories. Identical prompts appearing in more than one section are grouped in combined results. To regenerate the index after library changes, run `python3 build-search-index.py`. Resources are templates or reference materials, not claims of model execution or validation.
+[Search all six bilingual libraries](./search.html): 11,549 skill references; 11,549 prompts; 11,549 image prompts; 11,549 templates; 11,549 workflows; 11,549 agent instruction profiles. Search runs in the browser over public titles, summaries and categories. Identical prompts appearing in more than one section are grouped in combined results. Each library uses a compressed searchable index and separate, lazily loaded data parts. The gzip archives contain ordinary JSON, and can be decompressed with Python or standard gzip tools. Search uses section-specific compressed indexes; identical cross-listed prompts are merged in combined results. To rebuild unified search indexes from the public library archives, run `python3 build-search-index.py`. The current search manifest is [search-manifest-v3.json](./search-manifest-v3.json); the former search-index.json is a previous release snapshot. Resources are templates or reference materials, not claims of model execution or validation.
 
 ## Install the Codex plugin
 

@@ -1,66 +1,59 @@
 #!/usr/bin/env python3
-"""Build the public cross-library search index from published resource pages."""
+"""Rebuild the split search indexes from public library archives + skill catalog."""
 from pathlib import Path
 from html.parser import HTMLParser
-import json, re
-ROOT = Path(__file__).resolve().parent
-PAGES = ['prompts', 'templates', 'workflows', 'agents', 'image-prompts']
-AR_CATEGORY = dict(zip(
-    ['Development & other','Cloud & operations','AI & data','Web & design','Testing & quality','Documents & content','Productivity','Security & privacy','Media & creative','Education & research'],
-    ['التطوير وأخرى','السحابة والتشغيل','الذكاء الاصطناعي والبيانات','الويب والتصميم','الاختبار والجودة','المستندات والمحتوى','الإنتاجية','الأمن والخصوصية','الوسائط والإبداع','التعليم والبحث']))
-class Cards(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.cards, self.card = [], None
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == 'article' and 'kit-card' in a.get('class','').split():
-            if self.card is not None: raise ValueError('nested card')
-            self.card = {'id':a['id']}
-        if self.card is None: return
-        if tag == 'h2':
-            self.card.update(title=[a['data-en'],a['data-ar']])
-        elif tag == 'p' and 'summary' not in self.card and a.get('data-en'):
-            self.card.update(summary=[a['data-en'],a['data-ar']])
-        elif 'ref-domain' in a.get('class','').split():
-            self.card.update(category=[a['data-en'],a['data-ar']])
-        elif 'resource-body' in a.get('class','').split() and a.get('data-en'):
-            self.card.update(body=[a['data-en'],a['data-ar']])
-    def handle_endtag(self, tag):
-        if tag == 'article' and self.card is not None:
-            assert all(self.card.get(k) for k in ['title','summary','category','body'])
-            self.cards.append(self.card); self.card=None
-def script(text, id):
-    return json.loads(re.search(r'<script[^>]+id="'+id+r'"[^>]*>(.*?)</script>',text,re.S).group(1))
-def build():
-    source=(ROOT/'skill-catalog.html').read_text()
-    entries=script(source,'catalog-data')['entries']; desc=script(source,'skill-descriptions')
-    rows=[]
-    for e in entries:
-        d=desc.get(e['source']+':'+e['path'],{})
-        # Exact publisher and file path remain distinct, including matching names.
-        rows.append({'types':['skills'],'id':e['name'],'t':[e['name'],e['name']],
-                     'c':[e['category'],AR_CATEGORY.get(e['category'],e['category'])],
-                     'd':[d.get('en',''),d.get('ar','')], 'source':e['source'],
-                     'path':e['path'], 'url':e['url'], 'aliases':e.get('aliases',[])})
-    prompt_by_id={}
-    for page in PAGES:
-        p=Cards(); p.feed((ROOT/(page+'.html')).read_text())
-        assert len({c['id'] for c in p.cards})==len(p.cards)
-        for c in p.cards:
-            r={'types':[page],'id':c['id'],'t':c['title'],'c':c['category'],'d':c['summary']}
-            if page=='image-prompts' and c['id'] in prompt_by_id:
-                old, body=prompt_by_id[c['id']]
-                if body==c['body']:
-                    old['types'].append(page)
-                    # Dedicated image section is canonical for cross-listed copies.
-                    old['c']=c['category']
-                    continue
-            rows.append(r)
-            if page=='prompts':prompt_by_id[c['id']]=(r,c['body'])
-    counts={page:sum(page in r['types'] for r in rows) for page in ['skills']+PAGES}
-    return {'schema':1,'counts':counts,'rows':rows}
-if __name__=='__main__':
-    data=build()
-    (ROOT/'search-index.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n')
-    print('Indexed', len(data['rows']), 'records; membership totals:',data['counts'])
+import gzip,json,re,hashlib
+ROOT=Path(__file__).resolve().parent
+PAGES=['prompts','templates','workflows','agents','image-prompts']
+AR_CATEGORY=dict(zip(
+ ['Development & other','Cloud & operations','AI & data','Web & design','Testing & quality','Documents & content','Productivity','Security & privacy','Media & creative','Education & research'],
+ ['التطوير وأخرى','السحابة والتشغيل','الذكاء الاصطناعي والبيانات','الويب والتصميم','الاختبار والجودة','المستندات والمحتوى','الإنتاجية','الأمن والخصوصية','الوسائط والإبداع','التعليم والبحث']))
+def read(name):
+ with gzip.open(ROOT/name,'rt',encoding='utf-8') as f:return json.load(f)
+def write(name,data):
+ with (ROOT/name).open('wb') as raw:
+  with gzip.GzipFile(filename='',mode='wb',fileobj=raw,mtime=0,compresslevel=9) as f:f.write(json.dumps(data,ensure_ascii=False,separators=(',',':')).encode())
+class Card(HTMLParser):
+ def __init__(self):super().__init__();self.card={}
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs);c=a.get('class','').split()
+  if tag=='article':self.card['id']=a['id']
+  elif tag=='h2' and 'data-en' in a:self.card['t']=[a['data-en'],a['data-ar']]
+  elif tag=='p' and 'data-en' in a and 'd' not in self.card:self.card['d']=[a['data-en'],a['data-ar']]
+  elif 'ref-domain' in c:self.card['c']=[a['data-en'],a['data-ar']]
+  elif 'resource-body' in c:self.card['body']=[a['data-en'],a['data-ar']]
+def script(text,id):return json.loads(re.search(r'<script[^>]+id="'+id+r'"[^>]*>(.*?)</script>',text,re.S).group(1))
+def parse(markup):
+ p=Card();p.feed(markup);return p.card
+def body_hash(body):return hashlib.sha256(json.dumps(body,ensure_ascii=False).encode()).digest()
+def rebuild():
+ source=(ROOT/'skill-catalog.html').read_text()
+ entries=script(source,'catalog-data')['entries']; desc=script(source,'skill-descriptions')
+ skills=[]
+ for e in entries:
+  d=desc.get(e['source']+':'+e['path'],{})
+  skills.append({'types':['skills'],'id':e['name'],'t':[e['name'],e['name']],'c':[e['category'],AR_CATEGORY.get(e['category'],e['category'])],'d':[d.get('en',''),d.get('ar','')],'source':e['source'],'path':e['path'],'url':e['url'],'aliases':e.get('aliases',[])})
+ lists={'skills':skills};prompt_index={};cross=0
+ for page in PAGES:
+  meta=read(f'library-{page}-v3.json.gz');assert meta['schema']==3 and meta['section']==page and meta['count']==len(meta['rows'])
+  rows=[];previous_part=None;cards=None
+  for rec in meta['rows']:
+   ident,cat,fmt,hay,part,offset=rec
+   if previous_part!=part:
+    data=read(f'library-{page}-v3-part-{part}.json.gz');assert data['schema']==3 and data['section']==page and data['part']==part
+    cards=data['cards'];previous_part=part
+   c=parse(cards[offset]);assert c['id']==ident
+   obj={'types':[page],'id':ident,'t':c['t'],'c':c['c'],'d':c['d']}
+   if page=='prompts':prompt_index[ident]=(obj,body_hash(c['body']))
+   elif page=='image-prompts' and ident in prompt_index:
+    old,hash_=prompt_index[ident]
+    if hash_==body_hash(c['body']):
+     old['types'].append(page);old['c']=c['c'];obj=old;cross+=1
+   rows.append(obj)
+  assert len({r['id'] for r in rows})==len(rows);lists[page]=rows
+ counts={page:len(rows) for page,rows in lists.items()}
+ for page,rows in lists.items():write(f'search-{page}-v3.json.gz',{'schema':3,'section':page,'rows':rows})
+ manifest={'schema':3,'counts':counts,'total':sum(counts.values())-cross,'crossListed':cross}
+ (ROOT/'search-manifest-v3.json').write_text(json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+'\n')
+ print(json.dumps(manifest,ensure_ascii=False))
+if __name__=='__main__':rebuild()
