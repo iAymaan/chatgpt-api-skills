@@ -35,12 +35,12 @@ def rebuild():
   skills.append({'types':['skills'],'id':e['name'],'t':[e['name'],e['name']],'c':[e['category'],AR_CATEGORY.get(e['category'],e['category'])],'d':[d.get('en',''),d.get('ar','')],'source':e['source'],'path':e['path'],'url':e['url'],'aliases':e.get('aliases',[])})
  lists={'skills':skills};prompt_index={};cross=0
  for page in PAGES:
-  meta=read(f'library-{page}-v3.json.gz');assert meta['schema']==3 and meta['section']==page and meta['count']==len(meta['rows'])
+  meta=read(f'library-{page}-v4.json.gz');assert meta['schema']==3 and meta['section']==page and meta['count']==len(meta['rows'])
   rows=[];previous_part=None;cards=None
   for rec in meta['rows']:
    ident,cat,fmt,hay,part,offset=rec
    if previous_part!=part:
-    data=read(f'library-{page}-v3-part-{part}.json.gz');assert data['schema']==3 and data['section']==page and data['part']==part
+    data=read(f'library-{page}-v4-part-{part}.json.gz');assert data['schema']==3 and data['section']==page and data['part']==part
     cards=data['cards'];previous_part=part
    c=parse(cards[offset]);assert c['id']==ident
    obj={'types':[page],'id':ident,'t':c['t'],'c':c['c'],'d':c['d']}
@@ -52,8 +52,8 @@ def rebuild():
    rows.append(obj)
   assert len({r['id'] for r in rows})==len(rows);lists[page]=rows
  counts={page:len(rows) for page,rows in lists.items()}
- for page,rows in lists.items():write(f'search-{page}-v3.json.gz',{'schema':3,'section':page,'rows':rows})
+ for page,rows in lists.items():write(f'search-{page}-v4.json.gz',{'schema':3,'section':page,'rows':rows})
  manifest={'schema':3,'counts':counts,'total':sum(counts.values())-cross,'crossListed':cross}
- (ROOT/'search-manifest-v3.json').write_text(json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+'\n')
+ (ROOT/'search-manifest-v4.json').write_text(json.dumps(manifest,ensure_ascii=False,separators=(',',':'))+'\n')
  print(json.dumps(manifest,ensure_ascii=False))
 if __name__=='__main__':rebuild()
