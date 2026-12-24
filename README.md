@@ -30,16 +30,18 @@ See [the GitHub research and selection notes](./CLAUDE-COMPARISON.md) and how to
 
 ## GitHub skills reference | مرجع المهارات
 
-The [live catalog](./skill-catalog.html) lists **11,549 entries**: **17 project skills**, **5 licensed mirrors**, and **11,527 upstream and registry links**. The [research notes](./CATALOG.md) describe an earlier snapshot.
+The [live catalog](./skill-catalog.html) lists **10,516 selected entries**. Project skills and licensed mirrors are distinct from external skill references. The [research notes](./CATALOG.md) describe an earlier snapshot.
 
 - [Search the Arabic/English catalog online](https://iaymaan.github.io/chatgpt-api-skills/) or [download the offline HTML](./skill-catalog.html).
-- [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md) · [Earlier 10,417-entry toolkit snapshot](./Skill-Catalog-Toolkit.zip)
+- [JSON index](./skills-index.json) · [Counts by repository](./CATALOG-SOURCES.md)
 
 Reference links are not bundled, installed, or tested. Mirrors preserve original license notices and are not enabled in the main plugin. A public GitHub repository does not by itself grant rights to republish its contents.
 
 ## AI Workkit resource library
 
-[Search all six bilingual libraries](./search.html): 11,549 skill references; 11,549 prompts; 11,549 image prompts; 11,549 templates; 11,549 workflows; 11,549 agent instruction profiles. Search runs in the browser over public titles, summaries and categories. Identical prompts appearing in more than one section are grouped in combined results. Each library uses a compressed searchable index and separate, lazily loaded data parts. The gzip archives contain ordinary JSON, and can be decompressed with Python or standard gzip tools. Search uses section-specific compressed indexes; identical cross-listed prompts are merged in combined results. To rebuild unified search indexes from the public library archives, run `python3 build-search-index.py`. The current search manifest is [search-manifest-v3.json](./search-manifest-v3.json); the former search-index.json is a previous release snapshot. Resources are templates or reference materials, not claims of model execution or validation.
+[Search all six bilingual libraries](./search.html): 10,516 skill references; 795 general prompts; 959 image prompts; 874 templates; 919 workflows; 944 agent instruction profiles. The current curated release prioritizes distinct practical use, clear instructions and bilingual editorial quality rather than identical section counts. Repeated matrix-style variants were screened as groups instead of presented as independent editorial reviews; independent standalone resources were reviewed separately, and confirmed overlaps were removed or consolidated. The dedicated image collection contains the image prompts formerly cross-listed in the general collection. Reference links are not installations, and editorial review does not imply execution or testing on every model.
+    
+Search is local in the browser using compressed JSON metadata and lazily loaded card data. The current manifest is [search-manifest-v4.json](./search-manifest-v4.json). Run `python3 build-search-index.py` to regenerate the unified indexes.
 
 ## Install the Codex plugin
 
