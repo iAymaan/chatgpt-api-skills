@@ -1,6 +1,6 @@
 # Catalog sources | مصادر الفهرس
 
-**10,549 entries** across 88 upstream sources and this project.
+**11,549 entries** across 106 upstream sources and this project.
 
 Source counts exclude exact duplicate SKILL.md blobs and verified copies of the same skill across distributions; alternate origins are recorded in the JSON.
 Reference-only entries carry no claim of license review, runtime compatibility, or safety to install.
@@ -96,5 +96,25 @@ Reference-only entries carry no claim of license review, runtime compatibility, 
 | [uizze/uizze](https://github.com/uizze/uizze) | 1 | 0 | [f313e57](https://github.com/uizze/uizze/tree/f313e5720d0f1c439f1733d66d48a5f71c6100c8) |
 | [flowkit-labs/skills](https://github.com/flowkit-labs/skills) | 1 | 0 | [90c852b](https://github.com/flowkit-labs/skills/tree/90c852bee7aaf90a914b0ac066264a12690ed8ac) |
 | [stablyai/orca](https://github.com/stablyai/orca) | 2 | 0 | [b2798e0](https://github.com/stablyai/orca/tree/b2798e07c26b91b03f904fa5131fb76ee8c831e7) |
+| [GarethManning/education-agent-skills](https://github.com/GarethManning/education-agent-skills) | 150 | 0 | [17b648e](https://github.com/GarethManning/education-agent-skills/tree/17b648edd3aeab085f3cae80c5c0d769b71cf7c1) |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 6 | 0 | [702dac3](https://github.com/addyosmani/agent-skills/tree/702dac3bb2282d8c88c003acb15070e21331cd08) |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 12 | 0 | [5f0a59a](https://github.com/google-labs-code/stitch-skills/tree/5f0a59a4b58fd4e1eac60b95447bfb8005412902) |
+| [WordPress/agent-skills](https://github.com/WordPress/agent-skills) | 20 | 0 | [e6d9f2b](https://github.com/WordPress/agent-skills/tree/e6d9f2b65f9d18c991c697423268418bf73cd498) |
+| [Kotlin/kotlin-agent-skills](https://github.com/Kotlin/kotlin-agent-skills) | 11 | 0 | [698af2d](https://github.com/Kotlin/kotlin-agent-skills/tree/698af2dc51df8052a29284f14e6494805c23989d) |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | 3 | 0 | [0e27bde](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin/tree/0e27bde2b55c5d3f6948532f4296aaa3654d8f4b) |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 32 | 0 | [52e78c7](https://github.com/coreyhaines31/marketingskills/tree/52e78c716af775e50b80f72025413872aa0b09b5) |
+| [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | 57 | 0 | [9af7bfd](https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef) |
+| [deanpeters/Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) | 88 | 0 | [222e27f](https://github.com/deanpeters/Product-Manager-Skills/tree/222e27f4101d38146583874a92720593679dd809) |
+| [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 65 | 0 | [abc0de7](https://github.com/Donchitos/Claude-Code-Game-Studios/tree/abc0de79d6ceb0b5d7aa693945849b3937afbe6a) |
+| [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 40 | 0 | [2edd54a](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/2edd54a2af7234030770e862b155057df79988be) |
+| [Orchestra-Research/AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) | 75 | 0 | [773a529](https://github.com/Orchestra-Research/AI-Research-SKILLs/tree/773a52944ba4747a18bd4ae9ade53fff041adcbc) |
+| [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 86 | 0 | [e4e38c1](https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d) |
+| [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills) | 76 | 0 | [790fa0e](https://github.com/tech-leads-club/agent-skills/tree/790fa0e270b08398d381de1d759c1883d7daf810) |
+| [rampstackco/claude-skills](https://github.com/rampstackco/claude-skills) | 96 | 0 | [9d281db](https://github.com/rampstackco/claude-skills/tree/9d281db6e7a5c4a0084ba89c91633a07f5f7e42b) |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 21 | 0 | [63e1a59](https://github.com/AgriciDaniel/claude-seo/tree/63e1a5905c709e2149f0143d6c29b67892baa140) |
+| [borghei/Claude-Skills](https://github.com/borghei/Claude-Skills) | 150 | 0 | [8af464d](https://github.com/borghei/Claude-Skills/tree/8af464db1719d78007b18bb60079f805ab857739) |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 12 | 0 | [88e768f](https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31) |
 
 **Skills.sh discovery, 22 Dec 2026:** 71 new distinct references (44 pinned source files and 27 registry listings), plus two canonical name corrections and four compatibility aliases. The 300 leaderboard positions represent 242 distinct names, discoverable through 238 catalog cards. Name matching does not assert byte-identical publisher distributions. Registry references may not have independent current upstream files and are flagged as such.
+
+**Expansion, 24 Dec 2026:** 1,000 added pinned GitHub SKILL.md references across 18 new repositories. Duplicate blob SHA and normalized names were excluded conservatively. Names derive from manifest directory names; reviewed frontmatter may supply aliases. 171 new bilingual descriptions were paraphrased from verified manifest frontmatter. The other 829 remain link-only pending description review. No skill was installed or run; safe runtime behavior is not claimed.
